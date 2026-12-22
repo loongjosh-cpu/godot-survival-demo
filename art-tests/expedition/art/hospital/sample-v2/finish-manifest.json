@@ -1,0 +1,15 @@
+{
+  "side_seats_source_sha256": "84c6ea6c9958317e27379ee4202c1902e68255d4ad461c98a4223aaf52735545",
+  "sizes": {
+    "three": [
+      48,
+      168
+    ],
+    "four": [
+      48,
+      216
+    ]
+  },
+  "scope": "three first-floor lobby/old-corridor vertical chairs and lobby/ER wall trim only; entrance door drawing only",
+  "layout_sha256": "a366b39bd2847f1e74ce7a46f1d6c05261460ee927852aec9d25328f4b2e992e"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "planter",
+    "source": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-26d9f7df-f955-4ac9-a1bd-0b56ef99e10a.png",
+    "copy": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\planter-source-v1.png",
+    "sha256": "0ccd32258dde1b0c24c58844f6cd112cf625a0cc47d85ee6fe3193d3a4669cbf",
+    "c_source_deleted_after_sha256_check": true,
+    "production": "GPT imagegen；静态；透明PNG"
+  },
+  {
+    "name": "kitchen",
+    "source": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-fefb8189-de9e-4556-a25f-6d86e379afef.png",
+    "copy": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\kitchen-source-v1.png",
+    "sha256": "220748e1f8afd93bd1410e6eba63dc1136647b210ce53313ee254134c6956ce0",
+    "c_source_deleted_after_sha256_check": true,
+    "production": "GPT imagegen；静态；透明PNG"
+  },
+  {
+    "name": "crop-atlas",
+    "source": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-ec00f616-585f-4cc3-985b-e1f8fd4b32eb.png",
+    "copy": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\crop-atlas-source-v1.png",
+    "sha256": "3d192ad87ad05712b84c1828f1fb3e90f67651aedaedcfa30bb62f7ab463da5c",
+    "c_source_deleted_after_sha256_check": true,
+    "production": "GPT imagegen；静态；透明PNG"
+  }
+]

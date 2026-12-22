@@ -1,0 +1,11 @@
+{
+  "status": "School B approved 2026-11-10: six unpaused seconds, two base energy progressively charged with existing modifiers; stable school tools are supplied by school_loot_rules points. Legacy name targets remain compatibility-only.",
+  "seconds": 6,
+  "energy": 2,
+  "targets": {
+    "教师文件柜": "crowbar",
+    "档案保险柜": "crowbar",
+    "实验器材柜": "crowbar",
+    "后勤补给箱": "bolt_cutters"
+  }
+}

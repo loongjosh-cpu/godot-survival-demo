@@ -1,0 +1,37 @@
+[
+  {
+    "id": "medical_table",
+    "path": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-2629ebdc-5d58-43d7-8b35-0379f167d65f.png",
+    "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\medical-chain\\medical_table-source-v1.png",
+    "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\medical_table-runtime-v1.png",
+    "sha256": "a7adf6aade42396d3c44e1d4e80b4d394fd328a6c9279dead78d45deade26dbd"
+  },
+  {
+    "id": "distiller",
+    "path": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-33c6631c-af3e-4cce-82ff-cca2262d4d7a.png",
+    "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\medical-chain\\distiller-source-v1.png",
+    "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\distiller-runtime-v1.png",
+    "sha256": "1ebef697e7d820285a61cb8dea2f478f3fdb6bb830edcb1ec7ad3a3aed4b3e47"
+  },
+  {
+    "id": "herb",
+    "path": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-2e096a76-cc49-4715-b68e-d926e9f636a0.png",
+    "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\medical-chain\\herb-source-v1.png",
+    "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\icons\\herb.png",
+    "sha256": "7482b7be9c7697e3fd97b851249a9ca206aef9450de87b17582b0f4550bc833c"
+  },
+  {
+    "id": "alcohol",
+    "path": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-e52d8798-3ac2-4730-bc46-58622f980227.png",
+    "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\medical-chain\\alcohol-source-v1.png",
+    "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\icons\\alcohol.png",
+    "sha256": "0f3e0094ac3a12db9722e29ea99e2727dcffaf6f2c6815db67831f3b1e942b17"
+  },
+  {
+    "id": "fermented_liquid",
+    "path": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-49fb1d26-ca9d-459e-acf6-b4613e633d2f.png",
+    "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\medical-chain\\fermented_liquid-source-v1.png",
+    "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\icons\\fermented_liquid.png",
+    "sha256": "96d55f9871c27d1c793542d6c3ca4a84e910c41445352e30dd70d736f1a7d402"
+  }
+]

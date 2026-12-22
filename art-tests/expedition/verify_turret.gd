@@ -1,0 +1,41 @@
+extends "res://expedition/verify_home_raid.gd"
+func verify():
+	await setup();var raid=arena.raids;var offset: Vector2=arena.home_site.GATE_POINT-Vector2(876,1248)
+	var battery:=make("small_battery",Vector2(600,1080));arena.power.charge=500
+	near("gate");raid.begin_gate();raid.advance_gate(1.49)
+	check(not raid.gate_open,"peace gate still takes 1.5 real seconds")
+	raid.advance_gate(0.01);check(raid.gate_open,"peace gate can open for exterior building")
+	var spec: Dictionary=arena.construction.spec("automatic_turret");arena.player.position=(Vector2(876,1296)+offset)
+	check(arena.construction.placement_issue(spec,(Vector2(936,1296)+offset))=="","turret is allowed outside gate with real access preserved")
+	check(arena.construction.placement_issue(arena.construction.spec("small_planter"),(Vector2(936,1296)+offset))!="","outside allowance does not expand other building types")
+	restore_body();arena.bag.entries.clear()
+	for item in spec.inputs:arena.bag.add(item,spec.inputs[item])
+	check(arena.construction.begin(spec.id,(Vector2(936,1296)+offset)),"real materials start exterior turret construction")
+	var id: String=arena.construction.projects.keys()[0];near(id);arena.construction.advance_project(id,15)
+	check(raid.turrets.has(id) and arena.home_durability.ledger.assets[id].health==150,"completed turret has controller and approved 150 HP")
+	check(arena.power.loads["load_"+id].watts==10,"turret idle requests ten watts")
+	raid.gate_open=false;raid.apply_gate();arena.player.position=Vector2(1104,1080);start_first()
+	var actor=raid.actors[0];actor.position=(Vector2(960,1392)+offset);raid.actors[1].position=(Vector2(1008,1440)+offset)
+	raid.prepare_turrets();arena.power.dispatch(arena.world_time)
+	check(raid.turret_target(id)==actor and arena.power.loads["load_"+id].watts==150,"nearest visible zombie selected and fire requests 150 watts")
+	var health: float=actor.health;raid.advance_turrets(0.01)
+	check(actor.health==health-10,"actual turret shot applies ten damage")
+	raid.advance_turrets(0.5);check(actor.health==health-10,"turret cannot fire before one second cooldown")
+	raid.advance_turrets(0.5);check(actor.health==health-20,"one second permits next shot")
+	actor.position=(Vector2(936,1200)+offset);raid.actors[1].position=(Vector2(1450,1450)+offset)
+	check(raid.turret_target(id)==null,"closed gate or fence blocks turret shots into compound")
+	actor.position=(Vector2(960,1392)+offset);raid.prepare_turrets();arena.power.charge=0;arena.power.dispatch(arena.world_time);health=actor.health
+	raid.advance_turrets(2);check(actor.health==health,"no power means no firing")
+	arena.power.charge=500;raid.prepare_turrets();arena.power.dispatch(arena.world_time);var before: float=arena.power.consumed
+	arena.homestead.advance_calendar(arena.world_time,arena.world_time+36)
+	check(is_equal_approx(arena.power.consumed-before,1.5),"150W firing consumes 1.5Wh per 36 game seconds")
+	actor.position=(Vector2(960,1356)+offset);actor.search_time=0;arena.set_phase("field")
+	var target: Dictionary=raid.target_for(actor,0)
+	check(target.get("id","")==id,"zombie attacks turret blocking route to gate")
+	arena.set_phase("home");arena.player.position=(Vector2(984,1356)+offset);target=raid.target_for(actor,0)
+	check(target.get("id","")=="player","visible player takes priority over blocking turret")
+	arena.home_durability.hit(id,150)
+	check(arena.home_site.stations[id].destroyed and not arena.power.loads.has("load_"+id),"destroyed turret disappears and leaves electric network")
+	arena.free();paused=false;await process_frame;print("TURRET: ",checks," checks; failed=",failed);quit(1 if failed else 0)
+
+

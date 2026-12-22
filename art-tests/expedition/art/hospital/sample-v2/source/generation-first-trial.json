@@ -1,0 +1,239 @@
+{
+  "seats": {
+    "prompt_id": "ed25691f-4dad-45e2-bf41-279fa6dea1f9",
+    "seconds": 21.58,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.45,
+          "strength_clip": 0.45
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art 2D survival RPG furniture sprite, one row of exactly THREE connected hospital waiting chairs, muted desaturated teal upholstered individual seats and backrests, brushed dark gray steel shared support rail and two legs, small arm rests, fine worn vinyl material, straight horizontal row, front and top visible, orthographic RPG slight overhead frontal view, symmetrical near front view, isolated object, entire object with generous blank margin, coherent small pixel clusters, convincing construction, soft upper left light, subdued colors, plain uniform warm ivory background, no floor or scene"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "people, room, floor, extra furniture, isometric diamond, diagonal front edge, perspective vanishing point, photorealistic, blurry, cartoon flat icon, vector illustration, heavy black outline, text, watermark, cropped object, complex background, glossy plastic"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "5",
+            0
+          ],
+          "seed": 20112026,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "sample/seats"
+        }
+      },
+      "5": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 768,
+          "height": 512,
+          "batch_size": 1
+        }
+      }
+    },
+    "gpu_samples": [
+      "45, 2280",
+      "45, 3284",
+      "47, 3917",
+      "46, 4249",
+      "46, 5252",
+      "47, 7296",
+      "51, 7379",
+      "63, 7330",
+      "64, 7307",
+      "65, 7355",
+      "53, 2041"
+    ]
+  },
+  "counter": {
+    "prompt_id": "3637e750-7b56-4d69-a0ac-997f597b32a9",
+    "seconds": 19.09,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.45,
+          "strength_clip": 0.45
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art 2D survival RPG furniture sprite, one long rectangular hospital reception counter, solid old ivory laminate worktop with rounded front corners, muted sage gray panelled front with drawers and brushed metal plinth, small dusty CRT computer monitor on top at the LEFT and a neatly stacked paper file at the RIGHT, aged fine laminate and steel texture, straight horizontal front edge, front and top visible, orthographic RPG slight overhead frontal view, symmetrical near front view, isolated whole object with generous blank margin, coherent small pixel clusters, convincing construction, soft upper left light, subdued colors, plain uniform warm ivory background, no floor or scene"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "people, room, floor, extra furniture, isometric diamond, diagonal front edge, perspective vanishing point, photorealistic, blurry, cartoon flat icon, vector illustration, heavy black outline, text, watermark, cropped object, complex background, glossy plastic"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "5",
+            0
+          ],
+          "seed": 20112123,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "sample/counter"
+        }
+      },
+      "5": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 768,
+          "height": 512,
+          "batch_size": 1
+        }
+      }
+    },
+    "gpu_samples": [
+      "53, 2043",
+      "51, 3247",
+      "52, 4980",
+      "52, 7335",
+      "56, 7385",
+      "66, 7357",
+      "64, 7345",
+      "66, 7352",
+      "66, 6287",
+      "54, 2140"
+    ]
+  }
+}

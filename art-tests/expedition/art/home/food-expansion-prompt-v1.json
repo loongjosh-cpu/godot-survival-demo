@@ -1,0 +1,13 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Transparent pixel-art game inventory atlas EXACT4 equal columns by2 equal rows, ample transparent padding per cell, seven separate centered objects. Top row left to right: one dark-green cucumber; two ripe red tomatoes with green stems; a small pair of red strawberries with leaves; a green-striped watermelon and one red cut wedge together. Bottom row left to right: rustic bowl of red tomato stew with tomato chunks; pale bowl of leafy vegetable salad showing tomato cabbage carrot; clear glass of red watermelon juice; final bottom-right cell entirely transparent empty. Muted earthy post-apocalyptic game palette but appetizing fresh vegetables, crisp deliberate pixel clusters and dark outlines, front slightly top-down, readable at28x28 pixels each. No text, labels, grid lines, frames, characters, utensils crossing cell borders, shadows/background. True transparent alpha. Exact equal cell centers, no object crossing between cells.",
+  "atlas": "4x2; seven icons; last empty",
+  "runtime": [
+    32,
+    32
+  ],
+  "body": [
+    28,
+    28
+  ]
+}

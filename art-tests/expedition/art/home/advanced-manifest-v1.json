@@ -1,0 +1,58 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				72,
+				38
+			],
+			"runtime": "res://expedition/art/home/electric-kitchen-runtime-v1.png",
+			"sha256": "28e482036c57175ccc97513c160af0aa2257306a47df5dd458f0ffaeb9260014"
+		},
+		{
+			"body": [
+				28,
+				23
+			],
+			"runtime": "res://expedition/art/icons/polymer.png",
+			"sha256": "a023502cd31da53b67f5c9a1dde5172fe01e2b178b32b66424aa64c9216b180e"
+		},
+		{
+			"body": [
+				28,
+				21
+			],
+			"runtime": "res://expedition/art/icons/carbon_plate.png",
+			"sha256": "c3055a109dccef22bc4c6180b3a373993aa43034691e5fdd6f830657cc20b6ae"
+		},
+		{
+			"body": [
+				28,
+				23
+			],
+			"runtime": "res://expedition/art/icons/advanced_container.png",
+			"sha256": "183b2b8a2e86a8ac19387e10a3d2bb73b6dbf4d1d53a1ebd79397b637be5d833"
+		},
+		{
+			"body": [
+				28,
+				28
+			],
+			"runtime": "res://expedition/art/icons/tactical_pack.png",
+			"sha256": "4da6254a08602c34ae3e0a8eaea0710c67c210ee8feae3936f84c35888ec64a7"
+		},
+		{
+			"body": [
+				28,
+				28
+			],
+			"runtime": "res://expedition/art/icons/expedition_pack.png",
+			"sha256": "5e8d33600e81acf9932eda127761753027f87eeef7d351e98543ba06be223261"
+		}
+	],
+	"processing": "alpha .38; atlas 3x2 equal cells; tight crop; proportional nearest; 4px canvas padding",
+	"sources": {
+		"advanced-icons-source-v1.png": "b6eeeb256459369674c25151f65817371a5c15336492ba0a412d881d467207e9",
+		"electric-kitchen-source-v1.png": "865ee0da0ad197779fc87539165db2ac7679479fd45e9f1ade0eba2aae0e3108"
+	}
+}

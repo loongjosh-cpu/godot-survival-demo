@@ -1,0 +1,278 @@
+{
+  "丧尸种类与密度方案.md": {
+    "sha256": "e4d08cd9b3b97f60619d134951364e3bbc56f23114510e09d57c9c86d8ffcdd8",
+    "bytes": 6286,
+    "lines": 58,
+    "tables": 21
+  },
+  "主角动画资源规格.md": {
+    "sha256": "d684226ea486263e0d39536261d6ce2e19640f3a2fbc6808cdc88eff0dad124c",
+    "bytes": 2930,
+    "lines": 26,
+    "tables": 0
+  },
+  "交易与贵重品设计.md": {
+    "sha256": "0b44f445f6a9ccc5c01834592cad038dd09d572fc0a1cc11e095d85f9281c462",
+    "bytes": 22703,
+    "lines": 295,
+    "tables": 81
+  },
+  "人物状态系统设计.md": {
+    "sha256": "f3bd72d8ace05228cd258da3cbd64d57f2c2c71dabe7d9830c085e69b408404e",
+    "bytes": 16016,
+    "lines": 265,
+    "tables": 102
+  },
+  "剩余系统设计Agent任务说明.md": {
+    "sha256": "600452d33c943e2a35986cb28b5859df8e7dca3f2086e8ce0c4321cae0261211",
+    "bytes": 13027,
+    "lines": 122,
+    "tables": 11
+  },
+  "剩余系统设计进度.md": {
+    "sha256": "cd4b36cf24e33ec202e416dfd40c5350b76934f23bc7ef27113a9bfdcdb984f5",
+    "bytes": 8166,
+    "lines": 53,
+    "tables": 22
+  },
+  "参考游戏调研.md": {
+    "sha256": "398566b2dd8d8b8a2dae34f3e255bbccf7e799eb990927e7ca4a63c9db79fe9b",
+    "bytes": 7839,
+    "lines": 79,
+    "tables": 6
+  },
+  "四项机制修订建议.md": {
+    "sha256": "4498a4b99fa7c0c1070eb8317a4efdfc6a89bf395cfc21b481bfbfa55a7e5348",
+    "bytes": 8393,
+    "lines": 60,
+    "tables": 8
+  },
+  "学校地图与战斗UI改进.md": {
+    "sha256": "23cd616113b3d3c90cbb8d54f83a69c4708af8d7e0a9c18d7dc4c57bec2949bd",
+    "bytes": 8309,
+    "lines": 76,
+    "tables": 16
+  },
+  "学校容器类型与外观.md": {
+    "sha256": "98620dd5a258adc31b8c06728a03aeb3b46c111f6ef7749465a006ffc9a642d8",
+    "bytes": 4803,
+    "lines": 28,
+    "tables": 11
+  },
+  "家园建造参数.md": {
+    "sha256": "e61df6985b451d090a4dcb06e1337acab1987b28a42077a390ca07f99800a659",
+    "bytes": 17692,
+    "lines": 250,
+    "tables": 106
+  },
+  "家园设施清单.md": {
+    "sha256": "7e4256934f434bbf1db8108c1a229dfa69300ee5f13aa2b3db2be4d694e8bb45",
+    "bytes": 21545,
+    "lines": 284,
+    "tables": 114
+  },
+  "家园防御设计.md": {
+    "sha256": "f0e3bbecf4157176d6a551cd222fc9f4ca11461b251755ef8a32ecadb4a78eda",
+    "bytes": 23837,
+    "lines": 257,
+    "tables": 54
+  },
+  "容器类型与外貌清单.md": {
+    "sha256": "f37a2b5cda585b6da956714cfe0a42278b7543481a2023bc8ccafcb09a6c4e79",
+    "bytes": 1204,
+    "lines": 18,
+    "tables": 11
+  },
+  "工作时长与加速修订方案.md": {
+    "sha256": "4faccaa2fa554d12d232673af16f33bfeff38333cff90de751429e5c854d2c48",
+    "bytes": 4836,
+    "lines": 47,
+    "tables": 11
+  },
+  "工具系统设计.md": {
+    "sha256": "67b3304e11ea125eb2baa221b44684fd78ecd0b2e10fdfe8faef1d265e9c04b2",
+    "bytes": 18484,
+    "lines": 366,
+    "tables": 104
+  },
+  "建筑与楼层设计.md": {
+    "sha256": "455ac364962276bed64334274a7b717c1c590a0c62436523eed5e86dc2a5da34",
+    "bytes": 3978,
+    "lines": 32,
+    "tables": 0
+  },
+  "开发状态-近战历史.md": {
+    "sha256": "443944c0ecc73121765ac3b461e1941b7108cd8bbc523d970e838220be37aa32",
+    "bytes": 6308,
+    "lines": 61,
+    "tables": 0
+  },
+  "开发状态.md": {
+    "sha256": "b25e3cd44ddd01727a9dd9fe639f153ec5b6755e91ea279da7533b03c0c1f344",
+    "bytes": 87767,
+    "lines": 565,
+    "tables": 14
+  },
+  "战斗与潜行设计.md": {
+    "sha256": "8645cfebc775a238923709333145e22fdab7a0931f5e198008bf5fb29a5d746f",
+    "bytes": 24606,
+    "lines": 233,
+    "tables": 20
+  },
+  "房间视野与交互门设计.md": {
+    "sha256": "46df93c0f8ef38192e0acabbf50f87746b30ad0326a9a82cb04900aa0bea133f",
+    "bytes": 12568,
+    "lines": 97,
+    "tables": 6
+  },
+  "教学楼地图设计.md": {
+    "sha256": "195843691d12cad3bfbef01c619e21dcf0ddd2f7f1cbeddec1d99b18d8e0c790",
+    "bytes": 10367,
+    "lines": 76,
+    "tables": 11
+  },
+  "教学楼美术资源规范.md": {
+    "sha256": "9b904934e4162fb0c17ecf5cee0b5134f50df28db28dc7206643f03de763a892",
+    "bytes": 6846,
+    "lines": 26,
+    "tables": 0
+  },
+  "既有配方出处与继承核对.md": {
+    "sha256": "dd20eb1302fab8df0df9484eeff344d3b6e451a2cf2e4aabc32ae54ff9fcfc6c",
+    "bytes": 4431,
+    "lines": 48,
+    "tables": 25
+  },
+  "材料加工与工具条件收口方案.md": {
+    "sha256": "34dd6ba7dc73285d3afa3b3328d8053fc03cc0d797611ac612ff11d3026c03d1",
+    "bytes": 4715,
+    "lines": 48,
+    "tables": 10
+  },
+  "材料系统交接.md": {
+    "sha256": "50607689862c89794ad456b89d92060f7f333791379bf0faecf0a19abf777fac",
+    "bytes": 3079,
+    "lines": 34,
+    "tables": 0
+  },
+  "游戏规则.md": {
+    "sha256": "31f86ff63310d2844fb2bcfe5b0aec9bc116fb34a931c5498075c4c5d6fd7ba4",
+    "bytes": 111902,
+    "lines": 865,
+    "tables": 71
+  },
+  "游戏设计范式与验收.md": {
+    "sha256": "885ac6a2a5510d0154653d2cdf3c61b99cee6a9d7938d62513d1762236e5dc1b",
+    "bytes": 5648,
+    "lines": 53,
+    "tables": 12
+  },
+  "物品与交互设计.md": {
+    "sha256": "f54d758005eee9c11f69a7ae9d74325f501ff9d74ccdcafa8e7a129ad2f892b7",
+    "bytes": 23043,
+    "lines": 171,
+    "tables": 33
+  },
+  "物品与材料扩展草案-v0.1历史.md": {
+    "sha256": "3ce5bdf80abf6a818e9dae090e079b28acc1f2fcd2ac13767a6c48380f1547f9",
+    "bytes": 9398,
+    "lines": 121,
+    "tables": 68
+  },
+  "物品与材料扩展草案.md": {
+    "sha256": "408d15a206e8d08817a3eb8c3c9bbe91c15747d521feeaec94aaf5c6bd24f97a",
+    "bytes": 15914,
+    "lines": 159,
+    "tables": 49
+  },
+  "物品品质与颜色规范.md": {
+    "sha256": "f5d7ef47c9ad6c462c0dc4c2b9f9713a0dbb337204e557371cbdd926c05f114e",
+    "bytes": 6598,
+    "lines": 134,
+    "tables": 44
+  },
+  "物品统一目录.md": {
+    "sha256": "e6698cace4a35740588f7514a445e45e36b7893589e93f094e35a2cd4a08591b",
+    "bytes": 4414,
+    "lines": 71,
+    "tables": 41
+  },
+  "狩猎与诱捕设计.md": {
+    "sha256": "ae13a6a5f1b92a02ca62675f7f25e0ad8efcaf326b057fa9a68751e5d4b5219c",
+    "bytes": 13361,
+    "lines": 236,
+    "tables": 94
+  },
+  "现行规则总表.md": {
+    "sha256": "742b33c05581017ca620c01f222c86cbefc2605694d015fda707c024a5cafadb",
+    "bytes": 9916,
+    "lines": 55,
+    "tables": 26
+  },
+  "疾病与伤口设计.md": {
+    "sha256": "874308c9e88c9da295d9bc499a10ed556c5d1ab5d2eb9323d5aa9270e28d5401",
+    "bytes": 21039,
+    "lines": 311,
+    "tables": 117
+  },
+  "短刀与斧头美术规范.md": {
+    "sha256": "f2820e192397da7946d37ccc889118baa19ada69299c37cf65a9264a9304ab3b",
+    "bytes": 3602,
+    "lines": 19,
+    "tables": 0
+  },
+  "种植与烹饪设计.md": {
+    "sha256": "bd63d3bdc275809642d2dbf2761600e19fb64131b9a7cf387898f72738d36e63",
+    "bytes": 37657,
+    "lines": 469,
+    "tables": 201
+  },
+  "精力与工作设计.md": {
+    "sha256": "37271ee507a61c91563709bd75f592cfb664c6b0d488ef20e0af40cf04755a05",
+    "bytes": 30445,
+    "lines": 416,
+    "tables": 98
+  },
+  "系统初步设计.md": {
+    "sha256": "1382e3c7a2e700941f1d0dc7a1ac2a714ab7f5e50ac1c49fd116bfcd1911f174",
+    "bytes": 6574,
+    "lines": 71,
+    "tables": 19
+  },
+  "系统设计优化审阅.md": {
+    "sha256": "dd0ccd99fa703d160d6527d3e2fc27d95fcdb676e4a9d268b9ced5d756977613",
+    "bytes": 59762,
+    "lines": 526,
+    "tables": 33
+  },
+  "素材包候选.md": {
+    "sha256": "e2228d62d78fd573e3c2ec286796139de9c79f998c0b4434d426a33eebfe7bfb",
+    "bytes": 6086,
+    "lines": 110,
+    "tables": 25
+  },
+  "能源系统设计.md": {
+    "sha256": "bf9428504ce476d560e95779b36d660c1c7b6b5f2772e9db4e151dd190110b75",
+    "bytes": 9870,
+    "lines": 210,
+    "tables": 60
+  },
+  "规则书收口审查.md": {
+    "sha256": "66f33262cc0e2a272b2188d6e94b62f2489a413ccbc648ea0ccbdfe24727d3bc",
+    "bytes": 10542,
+    "lines": 68,
+    "tables": 14
+  },
+  "设计审查与优化建议.md": {
+    "sha256": "a0be8f39d4bb26ffef867c86f8e5c02026ae9c3b4aa985f200946afdb9fdcd8a",
+    "bytes": 12828,
+    "lines": 78,
+    "tables": 20
+  },
+  "道具与装备表.md": {
+    "sha256": "41cfde0db7270005cf43be0674bb20c354d74b5464668fe26dd59620fac8b176",
+    "bytes": 16655,
+    "lines": 277,
+    "tables": 121
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "prompt": "Use case: stylized-concept. Asset: transparent game sprite atlas, exactly 5 columns by 2 rows equal-sized cells, no visible grid, no text. Same coarse muted painterly pixel art as food reference, slightly top-down frontal game view, dark outlines, upper-left light, simple silhouettes readable at 28 pixels. Ten fully separated objects, each centered in its own cell with broad empty transparent margins (at least 15% of cell). Row1 left to right: 1 tied golden wheat ears bundle, 2 three short green sugarcane stalks bound together, 3 open flour cloth sack with white flour, 4 small brown bowl of white sugar crystals, 5 golden scored bread loaf. Row2 left to right: 6 stack of three square golden biscuits, 7 shallow white bowl of red tomato wedges dusted white sugar, 8 closed small strawberry jam jar with red check cloth lid, 9 brown bowl of vegetable stew with cabbage carrot potato pieces (different from reference red tomato stew), 10 stationary manual STONE GRAIN MILL: two horizontal stone mill discs on low square wooden support, short upright wooden handle, muted stone gray and olive brown. Mill is a facility, slightly top-down matching survival game furniture, frontal symmetric, not an isometric diagonal block. No backgrounds/shadows extending outside objects, no guides or borders, no blur or gradients, no labels, no other objects. The final mill body will fit 26x50 pixels; all other nine items will fit 28x28 pixels. Maintain consistent game style across all cells.",
+  "reference": "food-expansion-source-v1.png",
+  "generations": 1,
+  "PixelSprite": 0,
+  "view": "slightly top-down frontal",
+  "grid": [
+    5,
+    2
+  ],
+  "icons_max": [
+    28,
+    28
+  ],
+  "mill_max": [
+    26,
+    50
+  ]
+}

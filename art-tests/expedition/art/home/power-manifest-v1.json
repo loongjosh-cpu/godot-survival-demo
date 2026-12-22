@@ -1,0 +1,39 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				30,
+				48
+			],
+			"processing": "alpha .38; used region; proportional nearest-neighbor fit",
+			"runtime": "res://expedition/art/home/solar-runtime-v1.png",
+			"runtime_sha256": "069242b9375e217c7d14e5b72ff23ec554c48c65117ef5cf5eeedd8c7cbd42a2",
+			"source": "res://expedition/art/home/solar-source-v1.png",
+			"source_sha256": "2038d5ac56f8e0bbe99af04edd4217b01d51bf42240318fcb0679ae46aa417a5"
+		},
+		{
+			"body": [
+				37,
+				36
+			],
+			"processing": "alpha .38; used region; proportional nearest-neighbor fit",
+			"runtime": "res://expedition/art/home/battery-runtime-v1.png",
+			"runtime_sha256": "1fa988b892429bc40242ff5e621a47a92ff80702f7bebff1abc6dde94319a6da",
+			"source": "res://expedition/art/home/battery-source-v1.png",
+			"source_sha256": "16c95b5acf5aa4af2299e72ef0e69225d378b6be526e02d628f0c9a9ba30059e"
+		},
+		{
+			"body": [
+				24,
+				24
+			],
+			"processing": "alpha .38; used region; proportional nearest-neighbor fit",
+			"runtime": "res://expedition/art/home/grow-lamp-runtime-v1.png",
+			"runtime_sha256": "a9d7b0ac9ef303b224575c4449b789a21d611b4602738b4cb137be86a52fe48f",
+			"source": "res://expedition/art/home/grow-lamp-source-v1.png",
+			"source_sha256": "fcbefd648ed95a5906436f0b7a5095dd68a9c05a994f3e1727abed0c9a524b01"
+		}
+	],
+	"mode": "built-in image_gen"
+}

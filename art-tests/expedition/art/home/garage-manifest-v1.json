@@ -1,0 +1,56 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				96,
+				96
+			],
+			"runtime": "res://expedition/art/home/garage-damaged-v1.png",
+			"sha256": "c2ab437014012ab903bf39df66e2070a59f421d610cd51a947a87e0bfcbb12c9"
+		},
+		{
+			"body": [
+				96,
+				98
+			],
+			"runtime": "res://expedition/art/home/garage-repaired-v1.png",
+			"sha256": "7babe985882b90ade2a5c4d92d2a0e6d6c425987c2d9b0f14c5395ebe5b1cdcb"
+		},
+		{
+			"body": [
+				56,
+				33
+			],
+			"runtime": "res://expedition/art/home/bicycle-garage-v1.png",
+			"sha256": "f86c03dd6fd6d3dea96bdbbbb7989ae4ce27da5409a45900886ac73ae33073ff"
+		},
+		{
+			"body": [
+				56,
+				35
+			],
+			"runtime": "res://expedition/art/home/motorcycle-garage-v1.png",
+			"sha256": "c804b3435d7da2c1702d33b5a06b4791196fe0192aab0a133a7ac4a98e4d4d5d"
+		},
+		{
+			"body": [
+				56,
+				28
+			],
+			"runtime": "res://expedition/art/home/gas_car-garage-v1.png",
+			"sha256": "6c24115fd2a5a626696e723eff4e6671245d1aefd0195bd96d0a256232949e18"
+		},
+		{
+			"body": [
+				56,
+				30
+			],
+			"runtime": "res://expedition/art/home/electric_car-garage-v1.png",
+			"sha256": "ff20619db4069d4e7584dd7ba943a82d850bfd855875f8dcfefd33ff9b22873b"
+		}
+	],
+	"processing": "inspected6 individual regions to exclude adjacent garage floor; alpha .38; tight crop; nearest proportional fit;4px pad",
+	"sha256": "9debebc8fc0ca1b42453ec12d8066f397af165a7b7308f7723a71bfd037366c2",
+	"source": "res://expedition/art/home/garage-alpha-source-v1.png"
+}

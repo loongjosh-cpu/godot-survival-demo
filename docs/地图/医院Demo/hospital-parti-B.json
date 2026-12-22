@@ -1,0 +1,907 @@
+{
+  "status": "B_parti_massing_study_unapproved",
+  "date": "2026-11-16",
+  "canvas_tiles": [
+    144,
+    112
+  ],
+  "tile_pixels": 24,
+  "masses": [
+    {
+      "id": "old",
+      "name": "旧砖门诊楼",
+      "floors": [
+        1,
+        2
+      ],
+      "kind": "old",
+      "polygon": [
+        [
+          20,
+          38
+        ],
+        [
+          46,
+          38
+        ],
+        [
+          46,
+          64
+        ],
+        [
+          68,
+          64
+        ],
+        [
+          68,
+          82
+        ],
+        [
+          20,
+          82
+        ]
+      ],
+      "label": [
+        40,
+        74
+      ]
+    },
+    {
+      "id": "porch",
+      "name": "前厅 / 红雨棚",
+      "floors": [
+        1
+      ],
+      "kind": "old",
+      "polygon": [
+        [
+          42,
+          82
+        ],
+        [
+          58,
+          82
+        ],
+        [
+          58,
+          90
+        ],
+        [
+          42,
+          90
+        ]
+      ],
+      "label": [
+        50,
+        86
+      ]
+    },
+    {
+      "id": "diagnostic",
+      "name": "检验短翼",
+      "floors": [
+        1
+      ],
+      "kind": "new",
+      "polygon": [
+        [
+          46,
+          22
+        ],
+        [
+          66,
+          22
+        ],
+        [
+          66,
+          34
+        ],
+        [
+          46,
+          34
+        ]
+      ],
+      "label": [
+        56,
+        28
+      ]
+    },
+    {
+      "id": "northlink",
+      "name": "检查连接廊",
+      "floors": [
+        1,
+        2
+      ],
+      "kind": "link",
+      "polygon": [
+        [
+          40,
+          34
+        ],
+        [
+          76,
+          34
+        ],
+        [
+          76,
+          42
+        ],
+        [
+          40,
+          42
+        ]
+      ],
+      "label": [
+        56,
+        38
+      ]
+    },
+    {
+      "id": "ward",
+      "name": "住院 / 手术新楼",
+      "floors": [
+        1,
+        2,
+        3
+      ],
+      "kind": "ward",
+      "polygon": [
+        [
+          66,
+          8
+        ],
+        [
+          118,
+          8
+        ],
+        [
+          118,
+          40
+        ],
+        [
+          98,
+          40
+        ],
+        [
+          98,
+          26
+        ],
+        [
+          66,
+          26
+        ]
+      ],
+      "label": [
+        94,
+        17
+      ]
+    },
+    {
+      "id": "stairC",
+      "name": "后勤梯C",
+      "floors": [
+        1,
+        2,
+        3
+      ],
+      "kind": "ward",
+      "polygon": [
+        [
+          68,
+          24
+        ],
+        [
+          80,
+          24
+        ],
+        [
+          80,
+          38
+        ],
+        [
+          68,
+          38
+        ]
+      ],
+      "label": [
+        74,
+        30
+      ]
+    },
+    {
+      "id": "er",
+      "name": "急诊低翼",
+      "floors": [
+        1
+      ],
+      "kind": "new",
+      "polygon": [
+        [
+          76,
+          40
+        ],
+        [
+          118,
+          40
+        ],
+        [
+          118,
+          68
+        ],
+        [
+          76,
+          68
+        ]
+      ],
+      "label": [
+        98,
+        54
+      ]
+    },
+    {
+      "id": "erporch",
+      "name": "救护雨棚",
+      "floors": [
+        1
+      ],
+      "kind": "new",
+      "polygon": [
+        [
+          118,
+          44
+        ],
+        [
+          128,
+          44
+        ],
+        [
+          128,
+          60
+        ],
+        [
+          118,
+          60
+        ]
+      ],
+      "label": [
+        123,
+        52
+      ]
+    },
+    {
+      "id": "street1",
+      "name": "医疗街",
+      "floors": [
+        1
+      ],
+      "kind": "link",
+      "polygon": [
+        [
+          42,
+          60
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          60,
+          68
+        ],
+        [
+          42,
+          68
+        ]
+      ],
+      "label": [
+        51,
+        64
+      ]
+    },
+    {
+      "id": "street2",
+      "name": "医疗街",
+      "floors": [
+        1
+      ],
+      "kind": "link",
+      "polygon": [
+        [
+          54,
+          54
+        ],
+        [
+          62,
+          54
+        ],
+        [
+          62,
+          66
+        ],
+        [
+          54,
+          66
+        ]
+      ],
+      "label": [
+        58,
+        60
+      ]
+    },
+    {
+      "id": "street3",
+      "name": "医疗街",
+      "floors": [
+        1
+      ],
+      "kind": "link",
+      "polygon": [
+        [
+          58,
+          50
+        ],
+        [
+          78,
+          50
+        ],
+        [
+          78,
+          58
+        ],
+        [
+          58,
+          58
+        ]
+      ],
+      "label": [
+        68,
+        54
+      ]
+    },
+    {
+      "id": "service",
+      "name": "旧后勤房",
+      "floors": [
+        1
+      ],
+      "kind": "service",
+      "polygon": [
+        [
+          4,
+          14
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          20,
+          42
+        ],
+        [
+          4,
+          42
+        ]
+      ],
+      "label": [
+        12,
+        28
+      ]
+    }
+  ],
+  "nodes": {
+    "E0": {
+      "p": [
+        55,
+        103
+      ],
+      "name": "南街抵达 / 撤离",
+      "purpose": "先辨认门诊入口，再决定深入方向"
+    },
+    "F": {
+      "p": [
+        50,
+        85
+      ],
+      "name": "凹角门诊前厅",
+      "purpose": "低压观察：旧砖、红雨棚、折角挂号台"
+    },
+    "W": {
+      "p": [
+        33,
+        57
+      ],
+      "name": "旧诊廊与普通药窗",
+      "purpose": "小尺度诊间与视线转折，普通医疗目标"
+    },
+    "M": {
+      "p": [
+        58,
+        63
+      ],
+      "name": "折线医疗街",
+      "purpose": "连接新旧楼，经过转角重新判断巡逻"
+    },
+    "G": {
+      "p": [
+        61,
+        46
+      ],
+      "name": "偏置银杏院",
+      "purpose": "回看旧门、观察急诊侧门，提供外部绕行"
+    },
+    "R": {
+      "p": [
+        95,
+        57
+      ],
+      "name": "急诊大开间",
+      "purpose": "压力峰候选：岛式分诊台与侧向退路"
+    },
+    "B": {
+      "p": [
+        124,
+        70
+      ],
+      "name": "救护车回转场",
+      "purpose": "大空间但不预设安全，能换室外撤离方向"
+    },
+    "D": {
+      "p": [
+        55,
+        28
+      ],
+      "name": "检验短翼",
+      "purpose": "与主公共路不同的可选支线"
+    },
+    "T": {
+      "p": [
+        90,
+        19
+      ],
+      "name": "病区首层 / 后两层入口",
+      "purpose": "普通楼梯连接住院与高阶医疗"
+    },
+    "S": {
+      "p": [
+        12,
+        28
+      ],
+      "name": "后勤院与旧后勤房",
+      "purpose": "维护身份与可选后路"
+    },
+    "E1": {
+      "p": [
+        12,
+        6
+      ],
+      "name": "北后勤撤离",
+      "purpose": "第二撤离方向，不要求先穿急诊"
+    }
+  },
+  "edges": [
+    [
+      "E0",
+      "F"
+    ],
+    [
+      "F",
+      "W"
+    ],
+    [
+      "W",
+      "M"
+    ],
+    [
+      "M",
+      "R"
+    ],
+    [
+      "R",
+      "B"
+    ],
+    [
+      "B",
+      "E0"
+    ],
+    [
+      "W",
+      "G"
+    ],
+    [
+      "G",
+      "R"
+    ],
+    [
+      "W",
+      "D"
+    ],
+    [
+      "D",
+      "T"
+    ],
+    [
+      "T",
+      "R"
+    ],
+    [
+      "W",
+      "S"
+    ],
+    [
+      "S",
+      "E1"
+    ],
+    [
+      "D",
+      "S"
+    ]
+  ],
+  "routes": [
+    {
+      "id": "inside",
+      "name": "内线：公共医疗街",
+      "color": "#a94f3b",
+      "nodes": [
+        "E0",
+        "F",
+        "W",
+        "M",
+        "R",
+        "B"
+      ]
+    },
+    {
+      "id": "court",
+      "name": "外线：银杏院换路",
+      "color": "#52785c",
+      "nodes": [
+        "W",
+        "G",
+        "R"
+      ]
+    },
+    {
+      "id": "back",
+      "name": "支线：检验与后勤",
+      "color": "#4e6d94",
+      "nodes": [
+        "W",
+        "D",
+        "T",
+        "R"
+      ]
+    },
+    {
+      "id": "service",
+      "name": "后路：后勤北门",
+      "color": "#766789",
+      "nodes": [
+        "W",
+        "S",
+        "E1"
+      ]
+    }
+  ],
+  "centerlines": {
+    "inside": [
+      [
+        55,
+        103
+      ],
+      [
+        55,
+        95
+      ],
+      [
+        50,
+        90
+      ],
+      [
+        50,
+        77
+      ],
+      [
+        33,
+        68
+      ],
+      [
+        33,
+        57
+      ],
+      [
+        33,
+        64
+      ],
+      [
+        50,
+        64
+      ],
+      [
+        58,
+        64
+      ],
+      [
+        58,
+        54
+      ],
+      [
+        80,
+        54
+      ],
+      [
+        95,
+        57
+      ],
+      [
+        117,
+        60
+      ],
+      [
+        124,
+        70
+      ]
+    ],
+    "court": [
+      [
+        44,
+        46
+      ],
+      [
+        52,
+        46
+      ],
+      [
+        61,
+        46
+      ],
+      [
+        72,
+        46
+      ],
+      [
+        80,
+        46
+      ],
+      [
+        95,
+        57
+      ]
+    ],
+    "back": [
+      [
+        33,
+        57
+      ],
+      [
+        33,
+        43
+      ],
+      [
+        44,
+        38
+      ],
+      [
+        56,
+        38
+      ],
+      [
+        56,
+        28
+      ],
+      [
+        56,
+        38
+      ],
+      [
+        74,
+        38
+      ],
+      [
+        74,
+        22
+      ],
+      [
+        90,
+        19
+      ],
+      [
+        108,
+        26
+      ],
+      [
+        108,
+        44
+      ],
+      [
+        95,
+        57
+      ]
+    ],
+    "service": [
+      [
+        33,
+        57
+      ],
+      [
+        33,
+        42
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        12,
+        40
+      ],
+      [
+        12,
+        28
+      ],
+      [
+        12,
+        6
+      ]
+    ]
+  },
+  "checks": [
+    {
+      "ok": true,
+      "label": "old nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "old inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "porch nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "porch inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "diagnostic nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "diagnostic inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "northlink nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "northlink inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "ward nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "ward inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "stairC nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "stairC inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "er nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "er inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "erporch nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "erporch inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "street1 nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "street1 inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "street2 nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "street2 inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "street3 nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "street3 inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "service nonzero functional mass"
+    },
+    {
+      "ok": true,
+      "label": "service inside study canvas"
+    },
+    {
+      "ok": true,
+      "label": "concept graph connected to initial arrival"
+    },
+    {
+      "ok": true,
+      "label": "alternate clinic-to-ER route without M"
+    },
+    {
+      "ok": true,
+      "label": "alternate clinic-to-ER route without G"
+    }
+  ],
+  "runtime_hashes_unchanged": {
+    "art-tests\\expedition\\data\\armor_salvage.json": "66023a7cbb6da39218a35d65ce46d08683972c999786655c4e9d7426c9fee6eb",
+    "art-tests\\expedition\\data\\black_market.json": "196f18328ab3043c850ca5b396dca81cf87f097b7f8075706510eced69215ede",
+    "art-tests\\expedition\\data\\brewing_recipes.json": "d4fc08b82440b794d53de9a3398a6004d207d7cd28ea71e65ecfa6cc944b7baf",
+    "art-tests\\expedition\\data\\butcher_recipes.json": "03b08f2ef220d914b336be053f0973eb8a0578c9255448e8e7e4a294ab9bd5d9",
+    "art-tests\\expedition\\data\\canteen_rules.json": "3ec8880755f9b4e6cc4a40674a90d76bde194a4274278a5344750b038b9b9a29",
+    "art-tests\\expedition\\data\\compost_recipes.json": "23cb095b41984ad9ef992e16a3c84cfed9990413bd918cd4c766def0277034e6",
+    "art-tests\\expedition\\data\\container_gate_rules.json": "323b954eaed0461149c59865afc3f62a17d63227ef92d96b15bbec0aa74bfdd0",
+    "art-tests\\expedition\\data\\crop_catalog.json": "40c5cbab13544d32280568b0440a94e95843c0d6b8caf67aba15158248f90a9c",
+    "art-tests\\expedition\\data\\distiller_recipes.json": "435127a504e4cc8b45867f581c7977087475e203d72d20ef0661faa4390eb324",
+    "art-tests\\expedition\\data\\drone_recipes.json": "55a11a9ad3e6fd15e957c9a1e28628c7a41805cd708d88633723fe96065906ba",
+    "art-tests\\expedition\\data\\drying_recipes.json": "3648db47a536723d7c69544910f2bcdf89f9c3907dcd35cfbfa051119e58c8a6",
+    "art-tests\\expedition\\data\\fire_defense.json": "b9b10c4c6425cc55b754497d01ad53ae3838d874be9dc83b419d59ceb1ec8cb0",
+    "art-tests\\expedition\\data\\fire_items.json": "3f876f62db76140cfb6e1bd67f03ed56bdbcfc5461476d3896e2f242e8c7dffc",
+    "art-tests\\expedition\\data\\garage.json": "9d2e5a9165c00a91f351f13f2a92575626facfc7f1607030a9d9065d45fa9d60",
+    "art-tests\\expedition\\data\\gate_builds.json": "e9848ab41dc6045f85975e0e32616d098cc7fda8dd6a32efb6aadc97f004b49a",
+    "art-tests\\expedition\\data\\grow_lamp.json": "59df7d2ac1afa8779ae557180b9deec22668474179fbbaac4164bfefe7b8fec9",
+    "art-tests\\expedition\\data\\grow_lamps.json": "9bc02e6049a564bec1a25b2860cf52a340c87ad338c12f67a3cb32cf361619f0",
+    "art-tests\\expedition\\data\\homestead_builds.json": "a0f1a206f1a4e12775c6565262fa7ff825f580d5dcaae2cc1994448f5e8a2cf4",
+    "art-tests\\expedition\\data\\home_defense_rules.json": "041d0925fa8f614c51d03222955971d47d7385e9052d893e3f530d0e1206005c",
+    "art-tests\\expedition\\data\\home_merchant.json": "8ed47f3d2ae90fa38f6355114cad50390cf6f514acd2fc475206d9db3ee18cce",
+    "art-tests\\expedition\\data\\hunting_animals.json": "eb2e834ad4792e78389277e6aa948b651aec2d79ca718f166fcaee17122d8179",
+    "art-tests\\expedition\\data\\items.json": "72e147bf309b21ff4104f10a510a62bd00279666200ba4e67c4a8ef0bd57bfcf",
+    "art-tests\\expedition\\data\\item_quality.json": "3518c470af7b6424ace8944d90fce5788a12ad148729836edf83f8f95a623410",
+    "art-tests\\expedition\\data\\kitchen_recipes.json": "8a9ad5ac3b1a701e254c44f43b25b38d2d1be506bc8a22a65c616a347ec5e745",
+    "art-tests\\expedition\\data\\medical_recipes.json": "af12873362386e7acfc49d5271787896e0786586c13e9b7f22f6f459d1b33715",
+    "art-tests\\expedition\\data\\mill_recipes.json": "8092f5ab53b1d0ad6e42e004c248d652924fbe3559f3cd43d2e2751bd004407b",
+    "art-tests\\expedition\\data\\pickling_recipes.json": "084060e9885df5a8a65e6f1376e5830c0b0cafa4f8b2ef6587494d7954f2b263",
+    "art-tests\\expedition\\data\\plant_climate.json": "eef5272416d889ca06a6a946d41b1f6bd565b83133ade5b9526217d4e476aa46",
+    "art-tests\\expedition\\data\\school_demo.json": "9018f94702bb0fe188255edee05bc11962741d5f85bda1c692b6a7454f7af4d6",
+    "art-tests\\expedition\\data\\school_enemy_rules.json": "37a8771452f3a7eb97e37f375525d3790037f6dda2336fa4ded808a1b0d62b39",
+    "art-tests\\expedition\\data\\school_ground_loot.json": "0cf0aa9dcc20957980e7dccd990dfbd3dd553a98ae60b761eaba15b2f5b97ad2",
+    "art-tests\\expedition\\data\\school_loot_rules.json": "7653ae0eb33d80bee8f7a6a7d994dc79b637509a24c827b4aaeb9fd9be77c144",
+    "art-tests\\expedition\\data\\sewing_recipes.json": "6e8ba35fe908cded2434f0f56964076bd519cc530699425d7b4f46cc215ca1e4",
+    "art-tests\\expedition\\data\\storage_builds.json": "cd90a7e7bcaaaed092add44e10674f9925675616d8bdc039bff466cabb6cbc63",
+    "art-tests\\expedition\\data\\test_starting_supplies.json": "9ae887c07beded6bec87f798b5c11f81b0ac1d01b125e88d63e3cda9677cd5fe",
+    "art-tests\\expedition\\data\\trap_items.json": "85d0c31beea94086d96f1693e51888b57bca44cec7f2586e68aabc5e3f314ad2",
+    "art-tests\\expedition\\data\\workbench_recipes.json": "4f1b21c6b63ea03d26c23267f569b2e45a40fd0d2bc63efcf58b281ac9d3415b",
+    "art-tests\\expedition\\school_demo_run.gd": "d313cc779750e8cf0ecffc1c84f5a539d77b008a2bd5a0a9a95e3348741c0dd5",
+    "art-tests\\combat\\zombie.gd": "d3f3e1779acd955e67e76492021ee4bb0d448ccc29894c80be7750d9b10b5b4d"
+  },
+  "enemy_count": null,
+  "container_count": null,
+  "limits": [
+    "Concept graph and positive footprint checks only. No room ownership, net-width, collision, doors, patrol, LOS or engine validation claimed.",
+    "Concept route drawing crosses functional masses; exact room partitions must be designed around the intended circulation.",
+    "A88/A28 are rejected as defaults; old pool tables remain references, not approved hospital supply."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+	"door_open_closed_pairs": 6,
+	"failed": 0,
+	"physics_waypoints": 387,
+	"routes": 6,
+	"scope": "independent collision fixture, not game AI/visibility/door controller"
+}

@@ -1,0 +1,5 @@
+[
+  {"id":"BUILD-049","name":"木门","category":"wood_gate","inputs":{"wood":3,"iron":1},"minutes":10,"energy":2,"source":"docs/生产配方总表.md"},
+  {"id":"BUILD-050","name":"加固门","category":"reinforced_gate","inputs":{"sheet":1,"fasteners":1,"plank":1},"minutes":15,"energy":2,"source":"docs/生产配方总表.md"},
+  {"id":"BUILD-051","name":"装甲门","category":"armored_gate","inputs":{"reinforced_plate":1,"sheet":1,"fasteners":2},"minutes":30,"energy":4,"source":"docs/生产配方总表.md"}
+]

@@ -1,0 +1,17 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				38,
+				48
+			],
+			"runtime": "res://expedition/art/home/large-battery-runtime-v2.png",
+			"runtime_sha256": "df1e2b86783fe1c65a060805d46b458826e229e9b8fbb73d42c2250d50d80441",
+			"source": "res://expedition/art/home/large-battery-source-v2.png",
+			"source_sha256": "cefe6150b33db38e4e4548370b6b2c4653d57470801bea1b0801a31d3e4076c2"
+		}
+	],
+	"new_generations": 1,
+	"processing": "alpha .38, crop, proportional nearest; four pixel canvas padding"
+}

@@ -1,0 +1,10 @@
+{
+  "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\brewer-source-v1.png",
+  "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\brewer-runtime-v1.png",
+  "c_source": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-71ebad28-9433-40d9-829c-f109a9bc5242.png",
+  "sha256": "cdf1da1c8a5fbd0030e414357aa225291581e3e3c8de210248113c2b3ca0d74b",
+  "tool": "imagegen builtin",
+  "calls": 1,
+  "pixelsprite_calls": 0,
+  "spec": "2x2 footprint;48x52 world body;front-facing slightly top-down;transparent;olive/brown barrels on steel rack"
+}

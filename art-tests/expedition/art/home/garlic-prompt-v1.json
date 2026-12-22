@@ -1,0 +1,8 @@
+{
+  "tool": "built-in imagegen",
+  "prompt": "Create ONE garlic bulb inventory sprite for the existing post-apocalyptic top-down 2D cartoon pixel-art game. The attached sheet is STYLE REFERENCE ONLY: match its bold dark-brown contour, warm muted shading, chunky crisp pixel clusters, slightly elevated front view, upper-left light. Output a single whole ivory garlic bulb, 5 distinct rounded lobes, short dry brown stem bent slightly right, a tiny purple-tan crevice accent; recognizable silhouette at 28 pixels. Centered square canvas, about 75 percent occupied, generous transparent margins. No labels, no UI tile, no cast shadow, no ground, no additional separate objects, no sheet, no photographic rendering. Truly transparent background. This will be downscaled to 28x28 body on32x32 canvas.",
+  "reference": "staples-source-v1.png",
+  "purpose": "garlic crop inventory sprite",
+  "generations": 1,
+  "PixelSpriteCalls": 0
+}

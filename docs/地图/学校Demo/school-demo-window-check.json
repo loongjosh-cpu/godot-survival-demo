@@ -1,0 +1,111 @@
+{
+  "baseline_D": {
+    "1f": {
+      "single_enemy_blockers": {
+        "repair": [
+          "P04",
+          "P05"
+        ],
+        "clinic": [
+          "P07"
+        ]
+      },
+      "maxima": {
+        "repair": 0,
+        "clinic": 0
+      },
+      "found_common_phase": false,
+      "phase_seed": null,
+      "cases": {
+        "repair": {
+          "duration_seconds": 30.75,
+          "successful_departure_samples": 0,
+          "first_departure_seconds": null
+        },
+        "clinic": {
+          "duration_seconds": 25.5,
+          "successful_departure_samples": 0,
+          "first_departure_seconds": null
+        }
+      }
+    },
+    "2f": {
+      "single_enemy_blockers": {
+        "computer": []
+      },
+      "maxima": {
+        "computer": 119
+      },
+      "found_common_phase": true,
+      "phase_seed": 0,
+      "cases": {
+        "computer": {
+          "duration_seconds": 21.0,
+          "successful_departure_samples": 119,
+          "first_departure_seconds": 12.5
+        }
+      }
+    }
+  },
+  "assumptions": {
+    "step_seconds": 0.25,
+    "horizon_seconds": 180,
+    "sneak_speed": 50,
+    "aggro_radius": 45,
+    "enemy_speeds": [
+      75,
+      105,
+      55
+    ],
+    "door_seconds": 1.5,
+    "stop_seconds": 3,
+    "search_seconds": [
+      3,
+      5
+    ],
+    "scope": "unalerted, all doors LOS-open; static geometry clearance rays; no simultaneous door competition, attacks, equipment, rain, or persistent search"
+  },
+  "results": {
+    "1f": {
+      "single_enemy_blockers": {
+        "repair": [],
+        "clinic": []
+      },
+      "maxima": {
+        "repair": 16,
+        "clinic": 166
+      },
+      "found_common_phase": true,
+      "phase_seed": 9,
+      "cases": {
+        "repair": {
+          "duration_seconds": 30.75,
+          "successful_departure_samples": 16,
+          "first_departure_seconds": 44.5
+        },
+        "clinic": {
+          "duration_seconds": 25.5,
+          "successful_departure_samples": 135,
+          "first_departure_seconds": 11.0
+        }
+      }
+    },
+    "2f": {
+      "single_enemy_blockers": {
+        "computer": []
+      },
+      "maxima": {
+        "computer": 140
+      },
+      "found_common_phase": true,
+      "phase_seed": 6,
+      "cases": {
+        "computer": {
+          "duration_seconds": 21.0,
+          "successful_departure_samples": 140,
+          "first_departure_seconds": 0.5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "use": "static industrial generator, same palette and slightly top-down frontal view as small generator",
+  "reference": "generator-source-v1.png",
+  "runtime_body_max": [
+    70,
+    62
+  ],
+  "footprint_cells": [
+    3,
+    3
+  ],
+  "transparent": true,
+  "generations": 1,
+  "PixelSprite": 0,
+  "source_sha256": "74B093823FD29BB4C5FC86765538A3AC40FC5BF3D836C6DA40D1EE7E829F83D3"
+}

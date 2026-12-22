@@ -1,0 +1,1281 @@
+[
+  {
+    "id": "BUILD-001",
+    "name": "制造台",
+    "base": {
+      "木材": 4.0,
+      "铁料": 2.0
+    },
+    "base_count": 6.0,
+    "comparison_index": 8.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-002",
+    "name": "拆解台",
+    "base": {
+      "木材": 3.0,
+      "铁料": 3.0
+    },
+    "base_count": 6.0,
+    "comparison_index": 9.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-003",
+    "name": "熔炉",
+    "base": {
+      "铁料": 6.0,
+      "机械零件": 1.0
+    },
+    "base_count": 7.0,
+    "comparison_index": 15.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-004",
+    "name": "缝纫台",
+    "base": {
+      "木材": 3.0,
+      "丝线": 2.0
+    },
+    "base_count": 5.0,
+    "comparison_index": 9.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-005",
+    "name": "蒸馏器",
+    "base": {
+      "铜料": 3.0,
+      "玻璃": 2.0
+    },
+    "base_count": 5.0,
+    "comparison_index": 10.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-006",
+    "name": "酿酒装置",
+    "base": {
+      "木材": 4.0,
+      "玻璃": 1.0
+    },
+    "base_count": 5.0,
+    "comparison_index": 6.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-007",
+    "name": "石磨",
+    "base": {
+      "木材": 3.0,
+      "铁料": 1.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 5.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-008",
+    "name": "简易厨房",
+    "base": {
+      "木材": 3.0,
+      "铁料": 2.0
+    },
+    "base_count": 5.0,
+    "comparison_index": 7.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-009",
+    "name": "完善厨房",
+    "base": {
+      "铁料": 10.0,
+      "机械零件": 2.0
+    },
+    "base_count": 12.0,
+    "comparison_index": 26.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-010",
+    "name": "诱捕陷阱",
+    "base": {
+      "丝线": 2.0,
+      "木材": 1.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 7.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-011",
+    "name": "大型捕兽夹（限家园外圈）",
+    "base": {
+      "铁料": 2.0,
+      "机械零件": 2.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 10.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-012",
+    "name": "屠宰台",
+    "base": {
+      "木材": 4.0,
+      "铁料": 1.0
+    },
+    "base_count": 5.0,
+    "comparison_index": 6.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-013",
+    "name": "晾晒架",
+    "base": {
+      "木材": 2.0,
+      "丝线": 1.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 5.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-014",
+    "name": "腌制缸",
+    "base": {
+      "玻璃": 2.0,
+      "塑料": 1.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 6.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-015",
+    "name": "冰箱",
+    "base": {
+      "铁料": 6.0,
+      "铜料": 6.0,
+      "塑料": 2.0,
+      "贵金属": 1.0
+    },
+    "base_count": 15.0,
+    "comparison_index": 34.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-016",
+    "name": "冰柜",
+    "base": {
+      "铁料": 9.0,
+      "铜料": 8.0,
+      "塑料": 2.0,
+      "贵金属": 1.0
+    },
+    "base_count": 20.0,
+    "comparison_index": 44.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-017",
+    "name": "小型盆栽",
+    "base": {
+      "木材": 2.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 2.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-018",
+    "name": "大型盆栽",
+    "base": {
+      "木材": 4.0,
+      "布料": 1.0
+    },
+    "base_count": 5.0,
+    "comparison_index": 6.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-019",
+    "name": "温室",
+    "base": {
+      "玻璃": 3.0,
+      "塑料": 2.0,
+      "铁料": 6.0
+    },
+    "base_count": 11.0,
+    "comparison_index": 22.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-020",
+    "name": "堆肥箱",
+    "base": {
+      "木材": 2.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 2.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-021",
+    "name": "育苗箱",
+    "base": {
+      "木材": 2.0,
+      "塑料": 1.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 4.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-022",
+    "name": "菌床",
+    "base": {
+      "木材": 3.0,
+      "布料": 1.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 5.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-023",
+    "name": "生长灯",
+    "base": {
+      "玻璃": 1.0,
+      "铜料": 2.0,
+      "塑料": 1.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 8.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-024",
+    "name": "木床",
+    "base": {
+      "木材": 4.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 4.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-025",
+    "name": "铁架床",
+    "base": {
+      "铁料": 8.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 16.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-026",
+    "name": "舒适的床",
+    "base": {
+      "木材": 6.0,
+      "布料": 4.0
+    },
+    "base_count": 10.0,
+    "comparison_index": 14.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-027",
+    "name": "豪华双人床",
+    "base": {
+      "木材": 9.0,
+      "布料": 6.0,
+      "橡胶": 2.0
+    },
+    "base_count": 17.0,
+    "comparison_index": 25.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-028",
+    "name": "医疗台",
+    "base": {
+      "铁料": 3.0,
+      "玻璃": 1.0,
+      "布料": 4.0,
+      "生水": 2.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 16.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-029",
+    "name": "沙发",
+    "base": {
+      "布料": 5.0,
+      "木材": 2.0
+    },
+    "base_count": 7.0,
+    "comparison_index": 12.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-030",
+    "name": "雨水收集器",
+    "base": {
+      "塑料": 3.0,
+      "玻璃": 1.0,
+      "木材": 3.0,
+      "布料": 4.0,
+      "生水": 2.0
+    },
+    "base_count": 11.0,
+    "comparison_index": 19.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-031",
+    "name": "储水罐",
+    "base": {
+      "铁料": 14.0,
+      "塑料": 2.0,
+      "橡胶": 2.0
+    },
+    "base_count": 18.0,
+    "comparison_index": 36.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-033",
+    "name": "太阳能板（小）",
+    "base": {
+      "玻璃": 1.0,
+      "铜料": 1.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 4.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-034",
+    "name": "太阳能板（中）",
+    "base": {
+      "玻璃": 2.0,
+      "铜料": 2.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 8.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-035",
+    "name": "太阳能板（大）",
+    "base": {
+      "玻璃": 3.0,
+      "铜料": 4.0,
+      "塑料": 1.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 16.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-036",
+    "name": "小型发电机",
+    "base": {
+      "铁料": 6.0,
+      "铜料": 2.0,
+      "机械零件": 2.0
+    },
+    "base_count": 10.0,
+    "comparison_index": 22.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-037",
+    "name": "大型发电机",
+    "base": {
+      "铁料": 20.0,
+      "铜料": 4.0,
+      "机械零件": 3.0
+    },
+    "base_count": 27.0,
+    "comparison_index": 57.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-038",
+    "name": "跑步机",
+    "base": {
+      "铁料": 12.0,
+      "布料": 2.0
+    },
+    "base_count": 14.0,
+    "comparison_index": 28.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-039",
+    "name": "风力发电机",
+    "base": {
+      "铁料": 17.0,
+      "铜料": 4.0,
+      "机械零件": 3.0
+    },
+    "base_count": 24.0,
+    "comparison_index": 51.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-040",
+    "name": "蓄电箱（小）",
+    "base": {
+      "塑料": 5.0,
+      "铜料": 10.0,
+      "贵金属": 1.0
+    },
+    "base_count": 16.0,
+    "comparison_index": 36.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-041",
+    "name": "蓄电箱（大）",
+    "base": {
+      "塑料": 6.0,
+      "铜料": 12.0,
+      "贵金属": 1.0
+    },
+    "base_count": 19.0,
+    "comparison_index": 42.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-042",
+    "name": "木箱",
+    "base": {
+      "木材": 3.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 3.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-043",
+    "name": "铁柜",
+    "base": {
+      "铁料": 7.0
+    },
+    "base_count": 7.0,
+    "comparison_index": 14.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-044",
+    "name": "高级储物柜",
+    "base": {
+      "铁料": 20.0,
+      "塑料": 2.0,
+      "橡胶": 1.0
+    },
+    "base_count": 23.0,
+    "comparison_index": 46.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-045",
+    "name": "重型货架",
+    "base": {
+      "木材": 6.0,
+      "铁料": 19.0
+    },
+    "base_count": 25.0,
+    "comparison_index": 44.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-048",
+    "name": "围栏（每段）",
+    "base": {
+      "木材": 2.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 2.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-049",
+    "name": "门（木门 · 基础档）",
+    "base": {
+      "木材": 3.0,
+      "铁料": 1.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 5.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-050",
+    "name": "门 · 升级为加固门",
+    "base": {
+      "铁料": 5.0,
+      "木材": 3.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 13.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-051",
+    "name": "门 · 升级为装甲门",
+    "base": {
+      "木材": 6.0,
+      "铁料": 18.0
+    },
+    "base_count": 24.0,
+    "comparison_index": 42.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-052",
+    "name": "沙包（每个）",
+    "base": {
+      "布料": 2.0,
+      "木材": 1.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 5.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-053",
+    "name": "地刺（每个）",
+    "base": {
+      "木材": 2.0,
+      "铁料": 1.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 4.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-054",
+    "name": "铁丝网（每段）",
+    "base": {
+      "铁料": 5.0
+    },
+    "base_count": 5.0,
+    "comparison_index": 10.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-055",
+    "name": "绊索（每个）",
+    "base": {
+      "丝线": 1.0,
+      "机械零件": 1.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 6.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-056",
+    "name": "火焰喷射装置",
+    "base": {
+      "铁料": 17.0,
+      "铜料": 2.0,
+      "机械零件": 3.0
+    },
+    "base_count": 22.0,
+    "comparison_index": 47.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-057",
+    "name": "自动炮塔",
+    "base": {
+      "铁料": 17.0,
+      "机械零件": 3.0,
+      "铜料": 12.0,
+      "塑料": 4.0,
+      "贵金属": 3.0
+    },
+    "base_count": 39.0,
+    "comparison_index": 93.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-058",
+    "name": "电磁炮",
+    "base": {
+      "铜料": 20.0,
+      "塑料": 7.0,
+      "贵金属": 4.0,
+      "机械零件": 3.0,
+      "铁料": 11.0
+    },
+    "base_count": 45.0,
+    "comparison_index": 109.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-059",
+    "name": "隔音墙（每面）",
+    "base": {
+      "布料": 5.0,
+      "木材": 2.0,
+      "橡胶": 2.0
+    },
+    "base_count": 9.0,
+    "comparison_index": 16.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-060",
+    "name": "网络基站",
+    "base": {
+      "铁料": 6.0,
+      "铜料": 24.0,
+      "塑料": 7.0,
+      "贵金属": 4.0
+    },
+    "base_count": 41.0,
+    "comparison_index": 98.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-061",
+    "name": "地图台",
+    "base": {
+      "木材": 6.0,
+      "纸张": 3.0
+    },
+    "base_count": 9.0,
+    "comparison_index": 9.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-062",
+    "name": "简易气象装置",
+    "base": {
+      "铜料": 2.0,
+      "塑料": 1.0,
+      "玻璃": 1.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 8.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-063",
+    "name": "自行车",
+    "base": {
+      "铁料": 7.0,
+      "橡胶": 1.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 16.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-064",
+    "name": "摩托车",
+    "base": {
+      "铁料": 6.0,
+      "机械零件": 3.0,
+      "橡胶": 2.0
+    },
+    "base_count": 11.0,
+    "comparison_index": 25.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-065",
+    "name": "油车",
+    "base": {
+      "铁料": 23.0,
+      "玻璃": 1.0,
+      "橡胶": 2.0,
+      "机械零件": 3.0
+    },
+    "base_count": 29.0,
+    "comparison_index": 61.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-066",
+    "name": "电车",
+    "base": {
+      "铁料": 12.0,
+      "橡胶": 2.0,
+      "铜料": 20.0,
+      "塑料": 7.0,
+      "贵金属": 4.0
+    },
+    "base_count": 45.0,
+    "comparison_index": 106.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-067",
+    "name": "车库",
+    "base": {
+      "铁料": 41.0,
+      "木材": 12.0
+    },
+    "base_count": 53.0,
+    "comparison_index": 94.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "BUILD-068",
+    "name": "无人机平台",
+    "base": {
+      "铁料": 6.0,
+      "铜料": 20.0,
+      "塑料": 7.0,
+      "贵金属": 4.0
+    },
+    "base_count": 37.0,
+    "comparison_index": 90.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-001",
+    "name": "木板",
+    "base": {
+      "木材": 3.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 3.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-002",
+    "name": "铁皮",
+    "base": {
+      "铁料": 3.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 6.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-003",
+    "name": "紧固件",
+    "base": {
+      "铁料": 2.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 4.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-004",
+    "name": "铜导线",
+    "base": {
+      "铜料": 2.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 4.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-005",
+    "name": "绳索",
+    "base": {
+      "丝线": 3.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 9.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-006",
+    "name": "清洁布",
+    "base": {
+      "布料": 2.0,
+      "生水": 1.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 4.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-007",
+    "name": "木炭",
+    "base": {
+      "木材": 3.0
+    },
+    "base_count": 3.0,
+    "comparison_index": 3.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-008",
+    "name": "胶料",
+    "base": {
+      "橡胶": 2.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 4.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-009",
+    "name": "机械组件",
+    "base": {
+      "机械零件": 3.0,
+      "铁料": 11.0
+    },
+    "base_count": 14.0,
+    "comparison_index": 31.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-010",
+    "name": "控制板",
+    "base": {
+      "铜料": 12.0,
+      "塑料": 4.0,
+      "贵金属": 3.0
+    },
+    "base_count": 19.0,
+    "comparison_index": 50.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-011",
+    "name": "电源组件",
+    "base": {
+      "铜料": 8.0,
+      "塑料": 3.0,
+      "贵金属": 1.0
+    },
+    "base_count": 12.0,
+    "comparison_index": 28.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-012",
+    "name": "过滤组件",
+    "base": {
+      "木材": 3.0,
+      "布料": 4.0,
+      "生水": 2.0,
+      "塑料": 1.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 13.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-013",
+    "name": "加固板",
+    "base": {
+      "木材": 6.0,
+      "铁料": 11.0
+    },
+    "base_count": 17.0,
+    "comparison_index": 28.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-014",
+    "name": "电子元件",
+    "base": {
+      "铜料": 4.0,
+      "塑料": 2.0,
+      "贵金属": 1.0
+    },
+    "base_count": 7.0,
+    "comparison_index": 18.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-015",
+    "name": "高分子材料",
+    "base": {
+      "塑料": 4.0,
+      "橡胶": 4.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 16.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-016",
+    "name": "碳纤维板",
+    "base": {
+      "塑料": 8.0,
+      "橡胶": 8.0,
+      "木材": 6.0,
+      "布料": 2.0
+    },
+    "base_count": 24.0,
+    "comparison_index": 42.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MAT-017",
+    "name": "高级容器",
+    "base": {
+      "铁料": 14.0,
+      "塑料": 2.0,
+      "橡胶": 1.0
+    },
+    "base_count": 17.0,
+    "comparison_index": 34.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-001",
+    "name": "载重模块",
+    "base": {
+      "木材": 6.0,
+      "铁料": 11.0,
+      "塑料": 4.0,
+      "橡胶": 4.0
+    },
+    "base_count": 25.0,
+    "comparison_index": 44.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-002",
+    "name": "攻击模块",
+    "base": {
+      "机械零件": 3.0,
+      "铁料": 11.0,
+      "铜料": 12.0,
+      "塑料": 4.0,
+      "贵金属": 3.0
+    },
+    "base_count": 33.0,
+    "comparison_index": 81.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-003",
+    "name": "通讯模块",
+    "base": {
+      "铜料": 20.0,
+      "塑料": 7.0,
+      "贵金属": 4.0
+    },
+    "base_count": 31.0,
+    "comparison_index": 78.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-004",
+    "name": "投放模块",
+    "base": {
+      "机械零件": 3.0,
+      "铁料": 17.0
+    },
+    "base_count": 20.0,
+    "comparison_index": 43.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-005",
+    "name": "静音模块",
+    "base": {
+      "橡胶": 4.0,
+      "布料": 4.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 16.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-006",
+    "name": "布甲",
+    "base": {
+      "布料": 6.0,
+      "丝线": 3.0
+    },
+    "base_count": 9.0,
+    "comparison_index": 21.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-007",
+    "name": "铁片甲",
+    "base": {
+      "铁料": 24.0,
+      "布料": 4.0
+    },
+    "base_count": 28.0,
+    "comparison_index": 56.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-008",
+    "name": "复合甲",
+    "base": {
+      "塑料": 16.0,
+      "橡胶": 16.0,
+      "木材": 6.0,
+      "布料": 8.0
+    },
+    "base_count": 46.0,
+    "comparison_index": 86.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-009",
+    "name": "软底鞋",
+    "base": {
+      "布料": 4.0,
+      "橡胶": 2.0
+    },
+    "base_count": 6.0,
+    "comparison_index": 12.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-010",
+    "name": "战术靴",
+    "base": {
+      "布料": 4.0,
+      "橡胶": 4.0,
+      "铁料": 4.0
+    },
+    "base_count": 12.0,
+    "comparison_index": 24.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-011",
+    "name": "伪装斗篷",
+    "base": {
+      "布料": 8.0,
+      "丝线": 6.0
+    },
+    "base_count": 14.0,
+    "comparison_index": 34.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-012",
+    "name": "布袋",
+    "base": {
+      "布料": 8.0,
+      "丝线": 4.0
+    },
+    "base_count": 12.0,
+    "comparison_index": 28.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-013",
+    "name": "帆布背包",
+    "base": {
+      "布料": 12.0,
+      "铁料": 8.0,
+      "橡胶": 4.0
+    },
+    "base_count": 24.0,
+    "comparison_index": 48.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-014",
+    "name": "战术背包",
+    "base": {
+      "布料": 10.0,
+      "塑料": 6.0,
+      "木材": 12.0,
+      "铁料": 22.0
+    },
+    "base_count": 50.0,
+    "comparison_index": 88.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-015",
+    "name": "远征背包",
+    "base": {
+      "布料": 14.0,
+      "木材": 24.0,
+      "铁料": 33.0,
+      "塑料": 8.0,
+      "橡胶": 8.0
+    },
+    "base_count": 87.0,
+    "comparison_index": 150.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-016",
+    "name": "兴奋剂",
+    "base": {
+      "酒精": 1.0,
+      "塑料": 1.0
+    },
+    "base_count": 2.0,
+    "comparison_index": 2.0,
+    "unweighted_items": [
+      "酒精"
+    ]
+  },
+  {
+    "id": "GEAR-017",
+    "name": "燃烧瓶",
+    "base": {
+      "玻璃": 2.0,
+      "酒精": 1.0,
+      "布料": 1.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 6.0,
+    "unweighted_items": [
+      "酒精"
+    ]
+  },
+  {
+    "id": "GEAR-018",
+    "name": "撬棍",
+    "base": {
+      "铁料": 4.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 8.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-019",
+    "name": "断线钳",
+    "base": {
+      "铁料": 12.0
+    },
+    "base_count": 12.0,
+    "comparison_index": 24.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-020",
+    "name": "灭火器",
+    "base": {
+      "铁料": 6.0,
+      "橡胶": 1.0,
+      "塑料": 1.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 16.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-021",
+    "name": "诱饵装置",
+    "base": {
+      "铁料": 3.0,
+      "机械零件": 2.0
+    },
+    "base_count": 5.0,
+    "comparison_index": 12.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-022",
+    "name": "地雷",
+    "base": {
+      "铁料": 7.0,
+      "机械零件": 1.0
+    },
+    "base_count": 8.0,
+    "comparison_index": 17.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-023",
+    "name": "水壶",
+    "base": {
+      "铁料": 3.0,
+      "塑料": 1.0
+    },
+    "base_count": 4.0,
+    "comparison_index": 8.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "GEAR-024",
+    "name": "无人机",
+    "base": {
+      "铜料": 28.0,
+      "塑料": 11.0,
+      "贵金属": 4.0,
+      "机械零件": 3.0,
+      "铁料": 11.0
+    },
+    "base_count": 57.0,
+    "comparison_index": 133.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MOD-001",
+    "name": "后备箱改装1级",
+    "base": {
+      "木材": 12.0,
+      "铁料": 34.0
+    },
+    "base_count": 46.0,
+    "comparison_index": 80.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MOD-002",
+    "name": "后备箱改装2级",
+    "base": {
+      "木材": 30.0,
+      "铁料": 44.0,
+      "塑料": 8.0,
+      "橡胶": 8.0,
+      "布料": 2.0
+    },
+    "base_count": 92.0,
+    "comparison_index": 154.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MOD-003",
+    "name": "能耗改装1级",
+    "base": {
+      "铜料": 8.0,
+      "塑料": 2.0
+    },
+    "base_count": 10.0,
+    "comparison_index": 20.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MOD-004",
+    "name": "能耗改装2级",
+    "base": {
+      "铜料": 24.0,
+      "塑料": 4.0,
+      "贵金属": 3.0
+    },
+    "base_count": 31.0,
+    "comparison_index": 74.0,
+    "unweighted_items": []
+  },
+  {
+    "id": "MOD-005",
+    "name": "拖车装置改装1级",
+    "base": {
+      "木材": 18.0,
+      "铁料": 45.0
+    },
+    "base_count": 63.0,
+    "comparison_index": 108.0,
+    "unweighted_items": []
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "MAT-005",
+    "name": "绳索",
+    "inputs": {
+      "thread": 3
+    },
+    "outputs": {
+      "rope": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "facility": "缝纫台",
+    "approval": "保留历史比例；设施/精力草案，价格另统一"
+  },
+  {
+    "id": "GEAR-012",
+    "name": "布袋",
+    "inputs": {
+      "cloth": 8,
+      "thread": 4
+    },
+    "outputs": {
+      "cloth_bag": 1
+    },
+    "minutes": 40,
+    "energy": 6,
+    "facility": "缝纫台",
+    "approval": "原记录状态继承，未冻结；作用与来源保留在道具专项；本次不扩大确认范围。；本轮设施/作业能源已确认，其余未定字段保持；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "GEAR-013",
+    "name": "帆布背包",
+    "inputs": {
+      "cloth": 12,
+      "fasteners": 4,
+      "adhesive": 2
+    },
+    "outputs": {
+      "canvas_pack": 1
+    },
+    "minutes": 60,
+    "energy": 8,
+    "facility": "缝纫台",
+    "approval": "原记录状态继承，未冻结；作用与来源保留在道具专项；本次不扩大确认范围。；本轮设施/作业能源已确认，其余未定字段保持；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "GEAR-014",
+    "name": "战术背包",
+    "inputs": {
+      "cloth": 10,
+      "plastic": 6,
+      "reinforced_plate": 2
+    },
+    "outputs": {
+      "tactical_pack": 1
+    },
+    "minutes": 90,
+    "energy": 10,
+    "facility": "缝纫台",
+    "approval": "原记录状态继承，未冻结；作用与来源保留在道具专项；本次不扩大确认范围。；本轮设施/作业能源已确认，其余未定字段保持；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "GEAR-015",
+    "name": "远征背包",
+    "inputs": {
+      "cloth": 12,
+      "reinforced_plate": 2,
+      "carbon_plate": 1
+    },
+    "outputs": {
+      "expedition_pack": 1
+    },
+    "minutes": 90,
+    "energy": 10,
+    "facility": "缝纫台",
+    "approval": "用户确认本次材料调整（2026-10-14）；原工时保留，原未定精力/能源/其它字段不自动冻结；本轮设施/作业能源已确认，其余未定字段保持；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "GEAR-006",
+    "name": "布甲",
+    "inputs": {
+      "cloth": 6,
+      "thread": 3
+    },
+    "outputs": {
+      "cloth_armor": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "facility": "缝纫台",
+    "approval": "2026-10-24用户确认保留原配方；效果见道具专项；设施/作业能源已确认；适用公共补值规则R0"
+  },
+  {
+    "id": "GEAR-007",
+    "name": "铁片甲",
+    "inputs": {
+      "sheet": 4,
+      "fasteners": 6,
+      "cloth": 4
+    },
+    "outputs": {
+      "iron_armor": 1
+    },
+    "minutes": 60,
+    "energy": 8,
+    "facility": "缝纫台",
+    "approval": "2026-10-24用户确认保留原配方；效果见道具专项；设施/作业能源已确认；适用公共补值规则R0"
+  },
+  {
+    "id": "GEAR-008",
+    "name": "复合甲",
+    "inputs": {
+      "carbon_plate": 1,
+      "polymer": 2,
+      "cloth": 6
+    },
+    "outputs": {
+      "composite_armor": 1
+    },
+    "minutes": 90,
+    "energy": 10,
+    "facility": "缝纫台",
+    "approval": "2026-10-24用户确认保留原配方；效果见道具专项；设施/作业能源已确认；适用公共补值规则R0"
+  },
+  {
+    "id": "GEAR-009",
+    "name": "软底鞋",
+    "inputs": {
+      "cloth": 4,
+      "rubber": 2
+    },
+    "outputs": {
+      "soft_shoes": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "facility": "缝纫台",
+    "approval": "2026-10-25用户整组确认保留原配方；效果见道具专项；设施/作业能源已确认；适用公共补值规则R0"
+  },
+  {
+    "id": "GEAR-010",
+    "name": "战术靴",
+    "inputs": {
+      "cloth": 4,
+      "rubber": 4,
+      "fasteners": 2
+    },
+    "outputs": {
+      "tactical_boots": 1
+    },
+    "minutes": 40,
+    "energy": 6,
+    "facility": "缝纫台",
+    "approval": "2026-10-25用户整组确认保留原配方；效果见道具专项；设施/作业能源已确认；适用公共补值规则R0"
+  },
+  {
+    "id": "GEAR-011",
+    "name": "伪装斗篷",
+    "inputs": {
+      "cloth": 8,
+      "rope": 2
+    },
+    "outputs": {
+      "camouflage_cloak": 1
+    },
+    "minutes": 40,
+    "energy": 6,
+    "facility": "缝纫台",
+    "approval": "2026-10-25用户整组确认保留原配方；效果见道具专项；设施/作业能源已确认；适用公共补值规则R0"
+  },
+  {
+    "id": "GEAR-030",
+    "name": "皮甲",
+    "inputs": {
+      "leather": 4,
+      "cloth": 2,
+      "thread": 2
+    },
+    "outputs": {
+      "leather_armor": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "facility": "缝纫台",
+    "approval": "2026-10-24用户整组确认"
+  },
+  {
+    "id": "GEAR-031",
+    "name": "链甲",
+    "inputs": {
+      "iron": 8,
+      "fasteners": 4,
+      "cloth": 2
+    },
+    "outputs": {
+      "chain_armor": 1
+    },
+    "minutes": 60,
+    "energy": 8,
+    "facility": "缝纫台",
+    "approval": "2026-10-24用户整组确认"
+  },
+  {
+    "id": "GEAR-032",
+    "name": "插板甲",
+    "inputs": {
+      "sheet": 3,
+      "polymer": 2,
+      "cloth": 2
+    },
+    "outputs": {
+      "plate_armor": 1
+    },
+    "minutes": 60,
+    "energy": 8,
+    "facility": "缝纫台",
+    "approval": "2026-10-24用户整组确认"
+  },
+  {
+    "id": "GEAR-040",
+    "name": "基础修补料",
+    "inputs": {
+      "cloth": 2,
+      "thread": 1,
+      "adhesive": 1
+    },
+    "outputs": {
+      "basic_armor_patch": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "facility": "缝纫台",
+    "approval": "2026-10-24用户整组确认；恢复量与使用费用见道具表"
+  },
+  {
+    "id": "GEAR-041",
+    "name": "高级修补料",
+    "inputs": {
+      "basic_armor_patch": 1,
+      "polymer": 1,
+      "adhesive": 1
+    },
+    "outputs": {
+      "advanced_armor_patch": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "facility": "缝纫台",
+    "approval": "2026-10-24用户整组确认；恢复量与使用费用见道具表"
+  }
+]

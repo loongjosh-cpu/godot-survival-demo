@@ -1,0 +1,398 @@
+[
+  {
+    "id": "wood",
+    "name": "木材",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "iron",
+    "name": "铁料",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "paper",
+    "name": "纸张",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "thread",
+    "name": "丝线",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "cloth",
+    "name": "布料",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "parts",
+    "name": "机械零件",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "seeds",
+    "name": "土豆种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "copper",
+    "name": "铜料",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "rubber",
+    "name": "橡胶",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "plastic",
+    "name": "塑料",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "glass",
+    "name": "玻璃",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "plank",
+    "name": "木板",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "fasteners",
+    "name": "紧固件",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "wire",
+    "name": "铜导线",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "clean_cloth",
+    "name": "清洁布",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "charcoal",
+    "name": "木炭",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "potato",
+    "name": "土豆",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "cabbage",
+    "name": "卷心菜",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "cabbage_seeds",
+    "name": "卷心菜种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "carrot",
+    "name": "胡萝卜",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "carrot_seeds",
+    "name": "胡萝卜种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "cooked_meal",
+    "name": "熟食",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "potato_cake",
+    "name": "土豆饼",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "fertilizer",
+    "name": "肥料",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "spoiled_food",
+    "name": "变质食物",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "cucumber",
+    "name": "黄瓜",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "cucumber_seeds",
+    "name": "黄瓜种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "tomato",
+    "name": "番茄",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "tomato_seeds",
+    "name": "番茄种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "strawberry",
+    "name": "草莓",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "strawberry_seeds",
+    "name": "草莓种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "watermelon",
+    "name": "西瓜",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "watermelon_seeds",
+    "name": "西瓜种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "tomato_stew",
+    "name": "番茄炖菜",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "salad",
+    "name": "蔬菜沙拉",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "watermelon_juice",
+    "name": "西瓜汁",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "wheat",
+    "name": "小麦",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "wheat_seeds",
+    "name": "小麦种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "sugarcane",
+    "name": "甘蔗",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "sugarcane_seeds",
+    "name": "甘蔗种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "sweet_tomato",
+    "name": "糖拌番茄",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "bread",
+    "name": "面包",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "biscuits",
+    "name": "饼干",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "vegetable_stew",
+    "name": "素烩",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "jam",
+    "name": "果酱",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "flour",
+    "name": "面粉",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "sugar",
+    "name": "糖",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "corn",
+    "name": "玉米",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "corn_seeds",
+    "name": "玉米种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "paddy",
+    "name": "稻谷",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "paddy_seeds",
+    "name": "水稻种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "pumpkin",
+    "name": "南瓜",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "pumpkin_seeds",
+    "name": "南瓜种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "corn_cake",
+    "name": "玉米饼",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "pumpkin_soup",
+    "name": "南瓜汤",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "pumpkin_cake",
+    "name": "南瓜饼",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "cooked_rice",
+    "name": "米饭",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "fried_rice",
+    "name": "炒饭",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "rice_porridge",
+    "name": "稀粥",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "pumpkin_porridge",
+    "name": "南瓜粥",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "rice",
+    "name": "米",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "garlic",
+    "name": "大蒜",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "garlic_seeds",
+    "name": "大蒜种子",
+    "old": 20,
+    "new": 3
+  },
+  {
+    "id": "commemorative_coin",
+    "name": "纪念币",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "mushroom",
+    "name": "蘑菇",
+    "old": 10,
+    "new": 3
+  },
+  {
+    "id": "mushroom_spawn",
+    "name": "蘑菇菌种",
+    "old": 20,
+    "new": 3
+  }
+]

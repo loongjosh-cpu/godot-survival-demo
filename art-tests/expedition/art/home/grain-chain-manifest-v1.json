@@ -1,0 +1,89 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				24,
+				28
+			],
+			"runtime": "res://expedition/art/icons/wheat.png",
+			"sha256": "cd487dc537dc1db715d294d2d6500cd7dfaefc971503d83d1603b68bcb70ca19"
+		},
+		{
+			"body": [
+				28,
+				28
+			],
+			"runtime": "res://expedition/art/icons/sugarcane.png",
+			"sha256": "8af949d61ba4d2a55c82abb0b7866b9301edac28a985a590ff9ad8c512c24f4c"
+		},
+		{
+			"body": [
+				28,
+				26
+			],
+			"runtime": "res://expedition/art/icons/flour.png",
+			"sha256": "f1434dccdbdc81d4937a5d7cbca0c1ca11d7a3baf76af04c909c4f1417c2bf49"
+		},
+		{
+			"body": [
+				28,
+				23
+			],
+			"runtime": "res://expedition/art/icons/sugar.png",
+			"sha256": "e633d59c718337df8a217700ec2670505979a33e15b33e44483a2d33e5f45b4a"
+		},
+		{
+			"body": [
+				28,
+				21
+			],
+			"runtime": "res://expedition/art/icons/bread.png",
+			"sha256": "48c4f59a15fc7630ae5538cd3d79046383d12db2fa812bc7ee5f37120d3eff22"
+		},
+		{
+			"body": [
+				27,
+				28
+			],
+			"runtime": "res://expedition/art/icons/biscuits.png",
+			"sha256": "4e28647a7f47c3d39ef29e9782468219d2daaecb4b779383d12797ac043e4e7d"
+		},
+		{
+			"body": [
+				28,
+				21
+			],
+			"runtime": "res://expedition/art/icons/sweet_tomato.png",
+			"sha256": "5b7687f02970f8ba8459b784f5bfa973c58be2335e6d8932baa471bd50759b8b"
+		},
+		{
+			"body": [
+				28,
+				25
+			],
+			"runtime": "res://expedition/art/icons/jam.png",
+			"sha256": "163f1f63c90fc28715d4ad41084fe2f0c35e36f47b9f5d9cd20be0234a7f2342"
+		},
+		{
+			"body": [
+				28,
+				24
+			],
+			"runtime": "res://expedition/art/icons/vegetable_stew.png",
+			"sha256": "b89bf3c2d6ccc24eb528c795d245894d20f5f525349f7b176cf19b236992af83"
+		},
+		{
+			"body": [
+				26,
+				28
+			],
+			"runtime": "res://expedition/art/home/stone-mill-runtime-v1.png",
+			"sha256": "ad552d724d0e4eeea7465db2b7dedf52d983027c78d342f9b9ce0055cf583f17"
+		}
+	],
+	"generations": 1,
+	"processing": "alpha .38; 5x2 equal cells,4px inset; tight crop/proportional nearest,4px padding",
+	"source": "res://expedition/art/home/grain-chain-source-v1.png",
+	"source_sha256": "5c741708bfb4c26f064da7c0d6fd064aeb37a072c2a4d68158b5695b2c0a71b3"
+}

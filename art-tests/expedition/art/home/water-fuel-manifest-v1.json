@@ -1,0 +1,32 @@
+{
+  "mode": "built-in imagegen",
+  "runtime_envelope": [
+    48,
+    56
+  ],
+  "pixelsprite_calls": 0,
+  "view": "front slightly top-down orthographic",
+  "sampling": "nearest",
+  "assets": [
+    {
+      "c_source_removed": true,
+      "c_source": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-d622f685-a4f2-4f39-b9ef-bba4e0bf3c80.png",
+      "id": "well",
+      "source": "well-source-v1.png",
+      "c_copy_verified": true,
+      "runtime": "well-runtime-v1.png",
+      "source_sha256": "E98120F1FDA65B843EEFE8A0459C1588327D3DF0B37700BA1FD4E878133BC32B"
+    },
+    {
+      "c_source_removed": true,
+      "c_source": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-bcb312ee-981d-4e8d-9463-2d83ed95230e.png",
+      "id": "furnace",
+      "source": "furnace-source-v1.png",
+      "c_copy_verified": true,
+      "runtime": "furnace-runtime-v1.png",
+      "source_sha256": "6481E13DE22D2B6C1944912F5763E0D8CEF11F25DF845A35FC45B18B706656A4"
+    }
+  ],
+  "alpha_threshold": 0.38,
+  "prompt_file": "water-fuel-prompts-v1.json"
+}

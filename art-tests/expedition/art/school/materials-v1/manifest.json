@@ -1,0 +1,491 @@
+{
+  "origin": "Local ComfyUI SDXL base and previously reviewed material composites; no new generation",
+  "ground_world_repeat": 384,
+  "ground_atlas_pixels": 1024,
+  "entrance_world_canvas": [
+    240,
+    96
+  ],
+  "entrance_pixels": [
+    720,
+    288
+  ],
+  "assets": [
+    {
+      "resource": "res://expedition/art/school/materials-v1/ground/concrete-atlas.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\outdoor-material-study-v1\\concrete-atlas.png",
+      "sha256": "0a906ff1b6f076523e66097962a247a8cafcd3feda366d7df1963943e97188bf",
+      "bytes": 1016709
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/ground/asphalt-atlas.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\outdoor-material-study-v1\\asphalt-atlas.png",
+      "sha256": "791f5e8bbdfc2687b4097331473eac914581453512c8923d098e36142fc353ae",
+      "bytes": 985276
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/ground/grass-atlas.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\outdoor-material-study-v1\\grass-atlas.png",
+      "sha256": "746442c0373455767409a25233a3c63f3db14343704d781ed99ceba179166b23",
+      "bytes": 1731914
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/ground/grass-fringe-n.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\outdoor-material-study-v1\\grass-fringe-n.png",
+      "sha256": "596b5f94682bb5217bdb364f57747bc2710f7826a89da37b0ddf00b589e53f52",
+      "bytes": 37558
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/ground/grass-fringe-s.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\outdoor-material-study-v1\\grass-fringe-s.png",
+      "sha256": "cdfa6d774aa2fceb42fae15a0d9fd60d46c4fc3a5040bbd3a4426cbf903aaaf2",
+      "bytes": 37832
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/ground/grass-fringe-e.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\outdoor-material-study-v1\\grass-fringe-e.png",
+      "sha256": "d410153d3cf14ce74870e866561d3e564031e15d294a2af3e3b8a807da7f3b68",
+      "bytes": 38019
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/ground/grass-fringe-w.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\outdoor-material-study-v1\\grass-fringe-w.png",
+      "sha256": "ace1c749e6fcd5a8c10c286c4bde27550984aa5cd9161539deec5dc7382edf3a",
+      "bytes": 37956
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/facade/plaster.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\school-entrance-study-v2\\plaster.png",
+      "sha256": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22",
+      "bytes": 77594
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/facade/stone.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\school-entrance-study-v2\\stone.png",
+      "sha256": "0ccf7ae23da597b4a4233fec07a425d91f91e47b089ae6c9d35354e2a97383aa",
+      "bytes": 63205
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/facade/window.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\school-entrance-study-v2\\window.png",
+      "sha256": "46047768ff12fa1d5ed40f4bac837b36554fceaf614aa72893abd789ad6aabc9",
+      "bytes": 18821
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/facade/window-contact.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\school-entrance-study-v2\\window-contact.png",
+      "sha256": "d746b8bee0ad545c67618d7e342b64a9b074efb03a54b00332d96d900ad7d36d",
+      "bytes": 170
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/facade/entrance.png",
+      "source": "D:\\AI-Art\\ComfyUI\\output\\school-entrance-study-v1\\entrance-composite.png",
+      "sha256": "bfa2a2320be46cb7dfe282f77f22fbb8a1aabb699f92eb4aa6768810cc025e6a",
+      "bytes": 130219
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/annex/canteen.png",
+      "sha256": "efe835d90f6bd78f29723371d6ebd3ce58d01d0aa3fcdd5c6aa9527f1d2b1300",
+      "bytes": 98328,
+      "world_canvas": [
+        240,
+        64
+      ],
+      "anchor_world": [
+        120,
+        64
+      ],
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\annex\\school_outdoor_metaldoor_v1_00001_.png": "2581729892f428d407885b30d8ba0b6a405c570c4c13495c40e4abc1ddfdd7f3",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_door_v1_00001_.png": "318030d3258ad8757d84a511daec11211da6a68680129af0703ed84bbd9c24ee",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_window_v1_00001_.png": "2f62ae7c8719b210f506dac7f650613317426fd21913b3e2925fa60e509c3733",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\plaster.png": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-canteen.png": "b440333b128b974eb319bfe5456ada3006193e341b491537da6f572469acfb20",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-loading.png": "285881708a1f3a27e35aaaf07cf3ee51deda592c29dffb2b01bcf8e6a6304e1c",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-gym.png": "90f4f6976f0fb2b05320737e783a552245d34baf44a6d256fd411f2a78e3d245",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-vents.png": "46c8f74043ea4da912f8e95290d31bd6fb201faaa20f689bc5aa0ac3906daece"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/annex/loading.png",
+      "sha256": "16a391f7c8ff06f8cf01554cd48419094874143312195b508ea3d2f2e99215fc",
+      "bytes": 103786,
+      "world_canvas": [
+        120,
+        132
+      ],
+      "anchor_world": [
+        60,
+        96
+      ],
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\annex\\school_outdoor_metaldoor_v1_00001_.png": "2581729892f428d407885b30d8ba0b6a405c570c4c13495c40e4abc1ddfdd7f3",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_door_v1_00001_.png": "318030d3258ad8757d84a511daec11211da6a68680129af0703ed84bbd9c24ee",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_window_v1_00001_.png": "2f62ae7c8719b210f506dac7f650613317426fd21913b3e2925fa60e509c3733",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\plaster.png": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-canteen.png": "b440333b128b974eb319bfe5456ada3006193e341b491537da6f572469acfb20",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-loading.png": "285881708a1f3a27e35aaaf07cf3ee51deda592c29dffb2b01bcf8e6a6304e1c",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-gym.png": "90f4f6976f0fb2b05320737e783a552245d34baf44a6d256fd411f2a78e3d245",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-vents.png": "46c8f74043ea4da912f8e95290d31bd6fb201faaa20f689bc5aa0ac3906daece"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/annex/gym.png",
+      "sha256": "b02d66397ca8217d8f09de12ace5f6c53e7b087cd9486a3d7a868d035788e85a",
+      "bytes": 145861,
+      "world_canvas": [
+        160,
+        144
+      ],
+      "anchor_world": [
+        80,
+        144
+      ],
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\annex\\school_outdoor_metaldoor_v1_00001_.png": "2581729892f428d407885b30d8ba0b6a405c570c4c13495c40e4abc1ddfdd7f3",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_door_v1_00001_.png": "318030d3258ad8757d84a511daec11211da6a68680129af0703ed84bbd9c24ee",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_window_v1_00001_.png": "2f62ae7c8719b210f506dac7f650613317426fd21913b3e2925fa60e509c3733",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\plaster.png": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-canteen.png": "b440333b128b974eb319bfe5456ada3006193e341b491537da6f572469acfb20",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-loading.png": "285881708a1f3a27e35aaaf07cf3ee51deda592c29dffb2b01bcf8e6a6304e1c",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-gym.png": "90f4f6976f0fb2b05320737e783a552245d34baf44a6d256fd411f2a78e3d245",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-vents.png": "46c8f74043ea4da912f8e95290d31bd6fb201faaa20f689bc5aa0ac3906daece"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/annex/vents.png",
+      "sha256": "cd44038721eb65f5a6db2739a57b9e72d839da958f76650b69e169f58efe1b3b",
+      "bytes": 48686,
+      "world_canvas": [
+        64,
+        128
+      ],
+      "anchor_world": [
+        32,
+        128
+      ],
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\annex\\school_outdoor_metaldoor_v1_00001_.png": "2581729892f428d407885b30d8ba0b6a405c570c4c13495c40e4abc1ddfdd7f3",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_door_v1_00001_.png": "318030d3258ad8757d84a511daec11211da6a68680129af0703ed84bbd9c24ee",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_window_v1_00001_.png": "2f62ae7c8719b210f506dac7f650613317426fd21913b3e2925fa60e509c3733",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\plaster.png": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-canteen.png": "b440333b128b974eb319bfe5456ada3006193e341b491537da6f572469acfb20",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-loading.png": "285881708a1f3a27e35aaaf07cf3ee51deda592c29dffb2b01bcf8e6a6304e1c",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-gym.png": "90f4f6976f0fb2b05320737e783a552245d34baf44a6d256fd411f2a78e3d245",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-vents.png": "46c8f74043ea4da912f8e95290d31bd6fb201faaa20f689bc5aa0ac3906daece"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/annex/metal-double.png",
+      "sha256": "9ef8f7df2db461cf4a32f12f773b0c68c6a4ca5cef6c0cf8d76587244e9e26d1",
+      "bytes": 25534,
+      "world_canvas": [
+        72,
+        54
+      ],
+      "anchor_world": [
+        36,
+        54
+      ],
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\annex\\school_outdoor_metaldoor_v1_00001_.png": "2581729892f428d407885b30d8ba0b6a405c570c4c13495c40e4abc1ddfdd7f3",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_door_v1_00001_.png": "318030d3258ad8757d84a511daec11211da6a68680129af0703ed84bbd9c24ee",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_window_v1_00001_.png": "2f62ae7c8719b210f506dac7f650613317426fd21913b3e2925fa60e509c3733",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\plaster.png": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-canteen.png": "b440333b128b974eb319bfe5456ada3006193e341b491537da6f572469acfb20",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-loading.png": "285881708a1f3a27e35aaaf07cf3ee51deda592c29dffb2b01bcf8e6a6304e1c",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-gym.png": "90f4f6976f0fb2b05320737e783a552245d34baf44a6d256fd411f2a78e3d245",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-vents.png": "46c8f74043ea4da912f8e95290d31bd6fb201faaa20f689bc5aa0ac3906daece"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/annex/metal-single.png",
+      "sha256": "6391b6e6f1079f05d27b3a7aa8be1bf0b763fdb732b6f1aa7a70deba87e9639e",
+      "bytes": 20649,
+      "world_canvas": [
+        36,
+        72
+      ],
+      "anchor_world": [
+        18,
+        72
+      ],
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\annex\\school_outdoor_metaldoor_v1_00001_.png": "2581729892f428d407885b30d8ba0b6a405c570c4c13495c40e4abc1ddfdd7f3",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_door_v1_00001_.png": "318030d3258ad8757d84a511daec11211da6a68680129af0703ed84bbd9c24ee",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_window_v1_00001_.png": "2f62ae7c8719b210f506dac7f650613317426fd21913b3e2925fa60e509c3733",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\plaster.png": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-canteen.png": "b440333b128b974eb319bfe5456ada3006193e341b491537da6f572469acfb20",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-loading.png": "285881708a1f3a27e35aaaf07cf3ee51deda592c29dffb2b01bcf8e6a6304e1c",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-gym.png": "90f4f6976f0fb2b05320737e783a552245d34baf44a6d256fd411f2a78e3d245",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-vents.png": "46c8f74043ea4da912f8e95290d31bd6fb201faaa20f689bc5aa0ac3906daece"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/annex/high-window.png",
+      "sha256": "1e2a319f1ee411fd1d3a4739aab08494b4569c2e5d8f8df7ef8c84c29f7e2801",
+      "bytes": 22616,
+      "world_canvas": [
+        36,
+        72
+      ],
+      "anchor_world": [
+        18,
+        72
+      ],
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\annex\\school_outdoor_metaldoor_v1_00001_.png": "2581729892f428d407885b30d8ba0b6a405c570c4c13495c40e4abc1ddfdd7f3",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_door_v1_00001_.png": "318030d3258ad8757d84a511daec11211da6a68680129af0703ed84bbd9c24ee",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\entrance\\school_outdoor_window_v1_00001_.png": "2f62ae7c8719b210f506dac7f650613317426fd21913b3e2925fa60e509c3733",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\plaster.png": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-canteen.png": "b440333b128b974eb319bfe5456ada3006193e341b491537da6f572469acfb20",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-loading.png": "285881708a1f3a27e35aaaf07cf3ee51deda592c29dffb2b01bcf8e6a6304e1c",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-gym.png": "90f4f6976f0fb2b05320737e783a552245d34baf44a6d256fd411f2a78e3d245",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-annex-materials\\original-vents.png": "46c8f74043ea4da912f8e95290d31bd6fb201faaa20f689bc5aa0ac3906daece"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/service/workshop.png",
+      "sha256": "f13b4d18fe75f14f1477e7675ad0a6d20bf2e66de9e0f08109c0d943d2e35e09",
+      "bytes": 90474,
+      "world_canvas": [
+        154,
+        96
+      ],
+      "anchor_world": [
+        77,
+        96
+      ],
+      "sources": {
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-service-materials\\original-workshop.png": "eba60a30115c1edd65be9db0301a3eb39dbf122953c866e5f9e7cc82ec854c5b",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\entrance.png": "bfa2a2320be46cb7dfe282f77f22fbb8a1aabb699f92eb4aa6768810cc025e6a",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\plaster.png": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/service/wood-double.png",
+      "sha256": "3b2243fe60e7bf368f56a3b9c34f5f1b4a6b7b33f640e899dcc3312246734155",
+      "bytes": 43256,
+      "world_canvas": [
+        72,
+        54
+      ],
+      "anchor_world": [
+        36,
+        54
+      ],
+      "sources": {
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\evidence\\school-service-materials\\original-workshop.png": "eba60a30115c1edd65be9db0301a3eb39dbf122953c866e5f9e7cc82ec854c5b",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\entrance.png": "bfa2a2320be46cb7dfe282f77f22fbb8a1aabb699f92eb4aa6768810cc025e6a",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\plaster.png": "11455d721eecf46bf4d6057cc30e97382aa5aa7071bbd4b26050f965417aba22"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/landscape/roof-flat.png",
+      "sha256": "4149fd1aa6fb1c79004d55375effeac7658f1444e57c672e648ad7e439eb8e54",
+      "bytes": 1015997,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "world_repeat": 384,
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\landscape\\school_outdoor_roof_v1_00001_.png": "b09671c2a73b516e5e290740eaf32f64cf00882d10d76a6b0ed48fc2aadf8435",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\outdoor-materials\\school_outdoor_grass_v2_00001_.png": "df6f152c45b523673337ab66ca943cefc97fabb502f73d37f53beb0f74e95cb4",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\landscape\\school_outdoor_grass_v3_00001_.png": "86bf15723673168891d355154c4bc9443a2a054509ef4dde9b03e8f0b9f61c39",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\ground\\concrete-atlas.png": "0a906ff1b6f076523e66097962a247a8cafcd3feda366d7df1963943e97188bf"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/landscape/roof-metal.png",
+      "sha256": "45b48f8dacc72c491767fa9340bd6d7d8c59a64236d6d1b147bab238979bf2d3",
+      "bytes": 260493,
+      "pixels": [
+        512,
+        512
+      ],
+      "world_repeat": 192,
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\landscape\\school_outdoor_roof_v1_00001_.png": "b09671c2a73b516e5e290740eaf32f64cf00882d10d76a6b0ed48fc2aadf8435",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\outdoor-materials\\school_outdoor_grass_v2_00001_.png": "df6f152c45b523673337ab66ca943cefc97fabb502f73d37f53beb0f74e95cb4",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\landscape\\school_outdoor_grass_v3_00001_.png": "86bf15723673168891d355154c4bc9443a2a054509ef4dde9b03e8f0b9f61c39",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\ground\\concrete-atlas.png": "0a906ff1b6f076523e66097962a247a8cafcd3feda366d7df1963943e97188bf"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/landscape/roof-metal-cross.png",
+      "sha256": "47eb48b9d78903ab2b4b69d3a13634ad8bfe88e27cdd7358f2b6cc8731705316",
+      "bytes": 271776,
+      "pixels": [
+        512,
+        512
+      ],
+      "world_repeat": 192,
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\landscape\\school_outdoor_roof_v1_00001_.png": "b09671c2a73b516e5e290740eaf32f64cf00882d10d76a6b0ed48fc2aadf8435",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\outdoor-materials\\school_outdoor_grass_v2_00001_.png": "df6f152c45b523673337ab66ca943cefc97fabb502f73d37f53beb0f74e95cb4",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\landscape\\school_outdoor_grass_v3_00001_.png": "86bf15723673168891d355154c4bc9443a2a054509ef4dde9b03e8f0b9f61c39",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\ground\\concrete-atlas.png": "0a906ff1b6f076523e66097962a247a8cafcd3feda366d7df1963943e97188bf"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/landscape/grass-atlas-v2.png",
+      "sha256": "e304bef711560b05f4db2d6e696f9b3685f8fc2946cfde4d7ee6850f6b9dc775",
+      "bytes": 6721031,
+      "pixels": [
+        2048,
+        2048
+      ],
+      "world_repeat": 768,
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\landscape\\school_outdoor_roof_v1_00001_.png": "b09671c2a73b516e5e290740eaf32f64cf00882d10d76a6b0ed48fc2aadf8435",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\outdoor-materials\\school_outdoor_grass_v2_00001_.png": "df6f152c45b523673337ab66ca943cefc97fabb502f73d37f53beb0f74e95cb4",
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\landscape\\school_outdoor_grass_v3_00001_.png": "86bf15723673168891d355154c4bc9443a2a054509ef4dde9b03e8f0b9f61c39",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\ground\\concrete-atlas.png": "0a906ff1b6f076523e66097962a247a8cafcd3feda366d7df1963943e97188bf"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/garden/planter-0.png",
+      "sha256": "b97ca011c02afedc78c150f541579a2ab777e4ff30944961b3ce49edfeea1798",
+      "bytes": 867546,
+      "world_canvas": [
+        288,
+        164
+      ],
+      "offset_world": [
+        0,
+        -20
+      ],
+      "density": 3,
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\garden\\school_outdoor_soil_v1_00001_.png": "055c5259ebb9d5f617b7c8547ebc04a58b2359e1d5e92a49477f85169f855bad",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\atrium-planter-v1.png": "e8417984b855abd02282c55ded37148fff8f2a9cd3d333a010deb58f099162b4",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\stone.png": "0ccf7ae23da597b4a4233fec07a425d91f91e47b089ae6c9d35354e2a97383aa",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\landscape\\roof-metal.png": "45b48f8dacc72c491767fa9340bd6d7d8c59a64236d6d1b147bab238979bf2d3"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/garden/planter-1.png",
+      "sha256": "406fa179f52da1d3517c1e676c6b639e4a92fadedf42e86273d2abe8e6b0988a",
+      "bytes": 867809,
+      "world_canvas": [
+        288,
+        164
+      ],
+      "offset_world": [
+        0,
+        -20
+      ],
+      "density": 3,
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\garden\\school_outdoor_soil_v1_00001_.png": "055c5259ebb9d5f617b7c8547ebc04a58b2359e1d5e92a49477f85169f855bad",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\atrium-planter-v1.png": "e8417984b855abd02282c55ded37148fff8f2a9cd3d333a010deb58f099162b4",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\stone.png": "0ccf7ae23da597b4a4233fec07a425d91f91e47b089ae6c9d35354e2a97383aa",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\landscape\\roof-metal.png": "45b48f8dacc72c491767fa9340bd6d7d8c59a64236d6d1b147bab238979bf2d3"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/garden/planter-2.png",
+      "sha256": "499fd377575b1470e54bf89926c62b945e8fda2c7f9006ad9e83be4119fb998c",
+      "bytes": 866271,
+      "world_canvas": [
+        288,
+        164
+      ],
+      "offset_world": [
+        0,
+        -20
+      ],
+      "density": 3,
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\garden\\school_outdoor_soil_v1_00001_.png": "055c5259ebb9d5f617b7c8547ebc04a58b2359e1d5e92a49477f85169f855bad",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\atrium-planter-v1.png": "e8417984b855abd02282c55ded37148fff8f2a9cd3d333a010deb58f099162b4",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\stone.png": "0ccf7ae23da597b4a4233fec07a425d91f91e47b089ae6c9d35354e2a97383aa",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\landscape\\roof-metal.png": "45b48f8dacc72c491767fa9340bd6d7d8c59a64236d6d1b147bab238979bf2d3"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/garden/planter-3.png",
+      "sha256": "45b9ef474501d6be4c00fe1fe1be6468570e32dbca94e9472b4d469a14877bbb",
+      "bytes": 862036,
+      "world_canvas": [
+        288,
+        164
+      ],
+      "offset_world": [
+        0,
+        -20
+      ],
+      "density": 3,
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\garden\\school_outdoor_soil_v1_00001_.png": "055c5259ebb9d5f617b7c8547ebc04a58b2359e1d5e92a49477f85169f855bad",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\atrium-planter-v1.png": "e8417984b855abd02282c55ded37148fff8f2a9cd3d333a010deb58f099162b4",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\stone.png": "0ccf7ae23da597b4a4233fec07a425d91f91e47b089ae6c9d35354e2a97383aa",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\landscape\\roof-metal.png": "45b48f8dacc72c491767fa9340bd6d7d8c59a64236d6d1b147bab238979bf2d3"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/garden/shelter.png",
+      "sha256": "aa13f5504c4049a12657d0c7f4457f5092fcd972b0809a7747e5d615a91d2f9a",
+      "bytes": 719413,
+      "world_canvas": [
+        216,
+        392
+      ],
+      "offset_world": [
+        0,
+        -32
+      ],
+      "density": 3,
+      "sources": {
+        "D:\\AI-Art\\ComfyUI\\output\\local-test\\garden\\school_outdoor_soil_v1_00001_.png": "055c5259ebb9d5f617b7c8547ebc04a58b2359e1d5e92a49477f85169f855bad",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\atrium-planter-v1.png": "e8417984b855abd02282c55ded37148fff8f2a9cd3d333a010deb58f099162b4",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\facade\\stone.png": "0ccf7ae23da597b4a4233fec07a425d91f91e47b089ae6c9d35354e2a97383aa",
+        "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\expedition\\art\\school\\materials-v1\\landscape\\roof-metal.png": "45b48f8dacc72c491767fa9340bd6d7d8c59a64236d6d1b147bab238979bf2d3"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/boundary/curb.png",
+      "sha256": "8c7971decb27b75e521aaba304e7b836590c91df6e0cae490596b1768781847f",
+      "bytes": 1822,
+      "world_tile": [
+        48,
+        6
+      ],
+      "density": 3,
+      "sources": {
+        "art-tests/expedition/art/school/materials-v1/facade/stone.png": "0ccf7ae23da597b4a4233fec07a425d91f91e47b089ae6c9d35354e2a97383aa",
+        "art-tests/expedition/art/school/materials-v1/landscape/roof-metal.png": "45b48f8dacc72c491767fa9340bd6d7d8c59a64236d6d1b147bab238979bf2d3"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/boundary/fence-horizontal.png",
+      "sha256": "23d44e0ba7d2177749bad6cc25ccc6eb506aa76d568204e2c34e6d84ee2e3886",
+      "bytes": 2305,
+      "world_tile": [
+        48,
+        12
+      ],
+      "density": 3,
+      "sources": {
+        "art-tests/expedition/art/school/materials-v1/facade/stone.png": "0ccf7ae23da597b4a4233fec07a425d91f91e47b089ae6c9d35354e2a97383aa",
+        "art-tests/expedition/art/school/materials-v1/landscape/roof-metal.png": "45b48f8dacc72c491767fa9340bd6d7d8c59a64236d6d1b147bab238979bf2d3"
+      }
+    },
+    {
+      "resource": "res://expedition/art/school/materials-v1/boundary/fence-vertical.png",
+      "sha256": "f60bdf7d249c46b48092427df89210393112e2cb51a81528ca8e8f5c186459a9",
+      "bytes": 2785,
+      "world_tile": [
+        12,
+        48
+      ],
+      "density": 3,
+      "sources": {
+        "art-tests/expedition/art/school/materials-v1/facade/stone.png": "0ccf7ae23da597b4a4233fec07a425d91f91e47b089ae6c9d35354e2a97383aa",
+        "art-tests/expedition/art/school/materials-v1/landscape/roof-metal.png": "45b48f8dacc72c491767fa9340bd6d7d8c59a64236d6d1b147bab238979bf2d3"
+      }
+    }
+  ],
+  "annex_source": "Local SDXL grey steel door, existing generated plaster/wood/window; original hoop and canopy geometry retained."
+}

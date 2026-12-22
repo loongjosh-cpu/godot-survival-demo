@@ -1,0 +1,15 @@
+{
+  "mode": "built-in image_gen edit",
+  "reference": "solar-source-v2.png",
+  "PixelSpriteCalls": 0,
+  "assets": [
+    [
+      "medium-solar",
+      "Edit the reference into a higher-tier solar-array sprite belonging to EXACTLY THE SAME game art family. Preserve muted blue-grey photovoltaic cells, weathered olive metal, restrained rust, dark outlines and chunky cartoon pixel clusters, orthographic elevated near-front view, horizontal front edges and vertical short supports. Entire isolated object, transparent background, no terrain, shadows, glow, words or border. The reference is the SMALL single-panel tier. New item must be recognizably more complex, not merely a scaled copy. Keep panel modules landscape horizontal. Make the MEDIUM tier: TWO distinct wide horizontal panel modules arranged front and back on ONE shared rectangular low metal frame, visible narrow gap between modules and visible shared side supports. Approximately 1.7:1 total width/height. Simple diagonal cross-brace underneath, a small teal cable junction box on the right. Two panels clearly countable. No elaborate industrial equipment. Intended final in-game body 72 by 48 pixels; use readable broad shapes rather than tiny texture."
+    ],
+    [
+      "large-solar",
+      "Edit the reference into a higher-tier solar-array sprite belonging to EXACTLY THE SAME game art family. Preserve muted blue-grey photovoltaic cells, weathered olive metal, restrained rust, dark outlines and chunky cartoon pixel clusters, orthographic elevated near-front view, horizontal front edges and vertical short supports. Entire isolated object, transparent background, no terrain, shadows, glow, words or border. The reference is the SMALL single-panel tier. New item must be recognizably more complex, not merely a scaled copy. Keep panel modules landscape horizontal. Make the LARGE tier: THREE distinct wide horizontal panel modules arranged front, middle and back as one low landscape array on a robust shared reinforced frame. Three rows of modules clearly countable with clean dark separating gaps. Approximately 1.8:1 total width/height. Four sturdy feet, reinforced dark cross-braces underneath and a single compact cable/control box at right with a tiny muted ochre safety corner. Industrial but restrained, no sci-fi glow. Visibly more robust and structured than a twin-panel medium array. Intended final in-game body 96 by 56 pixels; use readable broad shapes rather than tiny texture."
+    ]
+  ]
+}

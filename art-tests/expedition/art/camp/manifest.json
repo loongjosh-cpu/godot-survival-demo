@@ -1,0 +1,175 @@
+{
+  "pipeline": "build_camp_art.py (1:1 world texel grid + adaptive 1px outline + apocalyptic LUT)",
+  "sources": {
+    "medical-tent-source": {
+      "file": "source/medical-tent-source.jpg",
+      "sha256": "c770f4f053f7d6d6c25f1a0ad9abde8978e9bc4b2d796acaf0ee8732d3749945"
+    },
+    "medical-counter-source": {
+      "file": "source/medical-counter-source.jpg",
+      "sha256": "17fd1c2c1119c2fd516d9f757f6d6d183fdf2ec96e760de6a83f38afaa6a274f"
+    },
+    "campfire-source": {
+      "file": "source/campfire-source.jpg",
+      "sha256": "a03e00c5d5fea77d17fd8bb3422cd966837b2dea919fec399fc74735726ebde7"
+    },
+    "salvage-canopy-source": {
+      "file": "source/salvage-canopy-source.jpg",
+      "sha256": "64311ad170e322f96aa62e58b2232a982e29caeddd49e50fca29a9ef3e455e7e"
+    },
+    "npc-medic-world-source": {
+      "file": "source/npc-medic-world-source.jpg",
+      "sha256": "d656dcb1b673480ce70e36cba4608b0da7a80ce35b89917197b84bd118d609d7"
+    },
+    "npc-medic-portrait-source": {
+      "file": "source/npc-medic-portrait-source.jpg",
+      "sha256": "be1ae7c020d48d6fcac0a708282e3854c26fef472493c0e090e810986398609d"
+    }
+  },
+  "assets": {
+    "medical_tent": {
+      "file": "medical-tent.png",
+      "canvas": [
+        173,
+        128
+      ],
+      "body": [
+        169,
+        124
+      ],
+      "sha256": "d3008c94550f0dffe53af081e2f49f3afd9772b4ff4187835c266dad81ae59d7"
+    },
+    "medical_counter": {
+      "file": "medical-counter.png",
+      "canvas": [
+        100,
+        56
+      ],
+      "body": [
+        96,
+        52
+      ],
+      "sha256": "bc02481399f3680f14a7b2697b2a7a20a9a3690dfde5473c3b240561afb86106"
+    },
+    "salvage_canopy": {
+      "file": "salvage-canopy.png",
+      "canvas": [
+        159,
+        126
+      ],
+      "body": [
+        155,
+        122
+      ],
+      "sha256": "f996ef778e8c37ed63f556d8b7feaecc2a07238b287c7ed1ddd259b6fb54b984"
+    },
+    "campfire": [
+      {
+        "file": "campfire-0.png",
+        "canvas": [
+          70,
+          52
+        ],
+        "sha256": "ba204a1f3897a154ba54f05d86d2e03d7022c46a4d6431cb4e7e9700d532cb75"
+      },
+      {
+        "file": "campfire-1.png",
+        "canvas": [
+          70,
+          52
+        ],
+        "sha256": "af6ddb6b019a7060a84bc6d4c22ef88fe3431414bdca56e5f5fb843192974441"
+      },
+      {
+        "file": "campfire-2.png",
+        "canvas": [
+          70,
+          52
+        ],
+        "sha256": "67d98576ea9b1e3d3bdc2de5a4819b65b88ad82dd35cfc136a871f3ce85bfa95"
+      }
+    ],
+    "npc_medic_idle": [
+      {
+        "file": "npc-medic-idle-0.png",
+        "canvas": [
+          96,
+          88
+        ],
+        "feet": [
+          48,
+          80
+        ],
+        "body": [
+          20,
+          44
+        ],
+        "sha256": "e1b9262c8257ee0a197597f150147c4e1bc22d30d7a0d33466aa8f3b060e8400"
+      },
+      {
+        "file": "npc-medic-idle-1.png",
+        "canvas": [
+          96,
+          88
+        ],
+        "feet": [
+          48,
+          80
+        ],
+        "body": [
+          20,
+          44
+        ],
+        "sha256": "c235785f2c5685330b1516a47f7e59c0d032f220f420bd12401a1bb500b3824e"
+      },
+      {
+        "file": "npc-medic-idle-2.png",
+        "canvas": [
+          96,
+          88
+        ],
+        "feet": [
+          48,
+          80
+        ],
+        "body": [
+          20,
+          44
+        ],
+        "sha256": "12c63b31995459e1edba5145111b3a4a879196b429f2761cabad7bc79d6e603f"
+      },
+      {
+        "file": "npc-medic-idle-3.png",
+        "canvas": [
+          96,
+          88
+        ],
+        "feet": [
+          48,
+          80
+        ],
+        "body": [
+          20,
+          44
+        ],
+        "sha256": "e1b9262c8257ee0a197597f150147c4e1bc22d30d7a0d33466aa8f3b060e8400"
+      }
+    ],
+    "npc_medic_portrait": {
+      "file": "npc-medic-portrait.png",
+      "canvas": [
+        72,
+        72
+      ],
+      "sha256": "7d2f3dce95cf1fce8162ca62981aceb578cd1a5b5e2ac50df75f054082b46c7e"
+    },
+    "camp_tree": {
+      "file": "camp-tree.png",
+      "canvas": [
+        192,
+        264
+      ],
+      "sha256": "c90681170abe17f1b8aa323b80e463e1760b3f0e2150aeb685faf9555cf65716"
+    }
+  }
+}

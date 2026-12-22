@@ -1,0 +1,64 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				28,
+				28
+			],
+			"runtime": "res://expedition/art/icons/cucumber.png",
+			"sha256": "e821f8910be66e6b14d32e12bf48a3f6dbb33c9a2dc4395d4b80af6989220c27"
+		},
+		{
+			"body": [
+				28,
+				23
+			],
+			"runtime": "res://expedition/art/icons/tomato.png",
+			"sha256": "740d130a0955e8596847e5d228defc9a72bae83d20bf85c93fe02795d615eb25"
+		},
+		{
+			"body": [
+				28,
+				25
+			],
+			"runtime": "res://expedition/art/icons/strawberry.png",
+			"sha256": "909ecef195112ed7026a159bc11e3a78bc45e4f499549a5eaf84410ceba4dd16"
+		},
+		{
+			"body": [
+				28,
+				27
+			],
+			"runtime": "res://expedition/art/icons/watermelon.png",
+			"sha256": "9f2f5963b86a2d2216ce71ab1ab9b4ff076d1a2d33dd2cbe3f263f849dc72d7c"
+		},
+		{
+			"body": [
+				28,
+				25
+			],
+			"runtime": "res://expedition/art/icons/tomato_stew.png",
+			"sha256": "5a2120fd1a8a5d38facd6b02dc0f7d9e8d813bf2e94cae945012300f866147d3"
+		},
+		{
+			"body": [
+				28,
+				23
+			],
+			"runtime": "res://expedition/art/icons/salad.png",
+			"sha256": "5447fc7fd6552f8de1abfe815524690ebed353a85d79bfc1041c67f495da8cb9"
+		},
+		{
+			"body": [
+				18,
+				28
+			],
+			"runtime": "res://expedition/art/icons/watermelon_juice.png",
+			"sha256": "df99c46197028ee6ddb16612b017cd6e557d46ec4f446699fa1d032fc74b1028"
+		}
+	],
+	"processing": "alpha .38; 4x2 cells with8px inner crop to remove generated cell guides; proportional nearest; 32px canvas",
+	"source": "res://expedition/art/home/food-expansion-source-v1.png",
+	"source_sha256": "b9fb488e0cccd000cbbe7ea79bbd6b0938563a06d21a128ce281630fbbbc3bd5"
+}

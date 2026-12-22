@@ -1,0 +1,388 @@
+{
+  "seats": {
+    "prompt_id": "ed25691f-4dad-45e2-bf41-279fa6dea1f9",
+    "seconds": 21.58,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.45,
+          "strength_clip": 0.45
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art 2D survival RPG furniture sprite, one row of exactly THREE connected hospital waiting chairs, muted desaturated teal upholstered individual seats and backrests, brushed dark gray steel shared support rail and two legs, small arm rests, fine worn vinyl material, straight horizontal row, front and top visible, orthographic RPG slight overhead frontal view, symmetrical near front view, isolated object, entire object with generous blank margin, coherent small pixel clusters, convincing construction, soft upper left light, subdued colors, plain uniform warm ivory background, no floor or scene"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "people, room, floor, extra furniture, isometric diamond, diagonal front edge, perspective vanishing point, photorealistic, blurry, cartoon flat icon, vector illustration, heavy black outline, text, watermark, cropped object, complex background, glossy plastic"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "5",
+            0
+          ],
+          "seed": 20112026,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "sample/seats"
+        }
+      },
+      "5": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 768,
+          "height": 512,
+          "batch_size": 1
+        }
+      }
+    },
+    "gpu_samples": [
+      "45, 2280",
+      "45, 3284",
+      "47, 3917",
+      "46, 4249",
+      "46, 5252",
+      "47, 7296",
+      "51, 7379",
+      "63, 7330",
+      "64, 7307",
+      "65, 7355",
+      "53, 2041"
+    ]
+  },
+  "counter": {
+    "prompt_id": "1bd8cedd-8acd-4329-bb90-d55495a8d8d5",
+    "seconds": 19.05,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.28,
+          "strength_clip": 0.28
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art 2D survival RPG furniture sprite, one long rectangular hospital reception counter, solid old ivory laminate worktop with rounded front corners, muted sage gray panelled front with drawers and brushed metal plinth, small dusty CRT computer monitor on top at the LEFT and a neatly stacked paper file at the RIGHT, aged fine laminate and steel texture, straight horizontal front edge, front and top visible, orthographic RPG slight overhead frontal view, symmetrical near front view, isolated whole object with generous blank margin, coherent small pixel clusters, convincing construction, soft upper left light, subdued colors, plain uniform warm ivory background, no floor or scene"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "people, room, floor, extra furniture, isometric diamond, diagonal front edge, perspective vanishing point, photorealistic, blurry, cartoon flat icon, vector illustration, heavy black outline, text, watermark, cropped object, complex background, glossy plastic"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20112124,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.55
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "sample/counter"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "counter-structure.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "48, 2234",
+      "51, 3141",
+      "50, 4682",
+      "50, 7060",
+      "49, 7357",
+      "62, 7289",
+      "66, 7388",
+      "65, 7467",
+      "62, 7331",
+      "53, 2312"
+    ]
+  },
+  "side-seats": {
+    "prompt_id": "80c202ff-1a49-4958-8af4-4efd40f9ec5e",
+    "seconds": 38.59,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.28,
+          "strength_clip": 0.28
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art 2D survival RPG furniture sprite, one single connected column of THREE hospital waiting chairs, column aligned strictly vertically from top to bottom of image, chairs facing EAST to the right, LEFT narrow backrests and broad seats to their RIGHT, seen from high slightly overhead side view, muted teal vinyl cushions, gray steel frames, all three chairs connected by one long metal rail, coherent small pixel clusters, complete isolated object on warm ivory background, coherent small pixel clusters, convincing construction, soft upper left light, subdued colors, plain uniform warm ivory background, no floor or scene"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "people, room, floor, extra furniture, isometric diamond, diagonal front edge, perspective vanishing point, photorealistic, blurry, cartoon flat icon, vector illustration, heavy black outline, text, watermark, cropped object, complex background, glossy plastic"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20112319,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.52
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "sample/side-seats"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "side-seats-structure.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "45, 3552",
+      "48, 4206",
+      "49, 5237",
+      "48, 6005",
+      "51, 7217",
+      "54, 7112",
+      "51, 6891",
+      "52, 7167",
+      "51, 7179",
+      "54, 7166",
+      "55, 7179",
+      "57, 7190",
+      "60, 7191",
+      "53, 7215",
+      "58, 7248",
+      "59, 7262",
+      "58, 7327",
+      "61, 7323",
+      "57, 3186"
+    ]
+  }
+}

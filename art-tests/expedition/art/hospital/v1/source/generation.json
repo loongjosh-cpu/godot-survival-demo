@@ -1,0 +1,982 @@
+{
+  "terrazzo": {
+    "prompt_id": "3a4cdb7b-226d-458a-92eb-71b9119d4a13",
+    "seconds": 18.12,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.05,
+          "strength_clip": 0.05
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "flat overhead seamless light warm gray terrazzo floor texture, tiny sparse sand and stone chips, subtle age, uniform diffuse lighting, quiet low contrast, no grout, no shadows"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "photograph, glossy 3d render, perspective vanishing point, isometric diamond, dramatic shadow, thick black outline, extra objects, room, floor platform, vignette, text, watermark, people, blurry, excessive scratches, cropped object"
+        }
+      },
+      "5": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 512,
+          "height": 512,
+          "batch_size": 1
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "5",
+            0
+          ],
+          "seed": 17112026,
+          "steps": 22,
+          "cfg": 5.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "hospital/terrazzo"
+        }
+      }
+    },
+    "output": {
+      "filename": "terrazzo_00001_.png",
+      "subfolder": "hospital",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "id": "3ac579a2-b564-4950-a46a-0dd56465518c"
+    }
+  },
+  "linoleum": {
+    "prompt_id": "432073ff-3313-4f75-a57d-3d3c715026c9",
+    "seconds": 14.1,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.0,
+          "strength_clip": 0.0
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "Macro photograph material swatch of an unbroken smooth matte sage grey polymer sheet, subtle fine speckled imperfections, continuous homogeneous surface, flat albedo texture, uniform diffuse illumination"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "tile, panels, seam, grout, joints, grid, squares, rectangle, border, paving, pattern, shadows, bevel, relief, people, object, wall, text, watermark"
+        }
+      },
+      "5": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 512,
+          "height": 512,
+          "batch_size": 1
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "5",
+            0
+          ],
+          "seed": 17112127,
+          "steps": 22,
+          "cfg": 5.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "hospital/linoleum"
+        }
+      }
+    },
+    "output": {
+      "filename": "linoleum_00002_.png",
+      "subfolder": "hospital",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "id": "b8b3fd1d-8138-4842-92ee-ef081ca30914"
+    }
+  },
+  "plaster": {
+    "prompt_id": "f88134cd-16c1-4aa9-808b-5624c73d871d",
+    "seconds": 14.1,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.05,
+          "strength_clip": 0.05
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "flat seamless warm ivory painted plaster wall material texture, fine aged hospital paint, extremely subtle wear, smooth matte surface, quiet low contrast, uniformly lit, no fixtures, no peeling chunks"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "photograph, glossy 3d render, perspective vanishing point, isometric diamond, dramatic shadow, thick black outline, extra objects, room, floor platform, vignette, text, watermark, people, blurry, excessive scratches, cropped object"
+        }
+      },
+      "5": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 512,
+          "height": 512,
+          "batch_size": 1
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "5",
+            0
+          ],
+          "seed": 17112228,
+          "steps": 22,
+          "cfg": 5.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "hospital/plaster"
+        }
+      }
+    },
+    "output": {
+      "filename": "plaster_00001_.png",
+      "subfolder": "hospital",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "id": "5ec12590-edfe-437a-8829-f9ebe18cb1b6"
+    }
+  },
+  "bed": {
+    "prompt_id": "e1cae220-ab03-4077-a6f6-d3116ca595b5",
+    "seconds": 32.46,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.18,
+          "strength_clip": 0.18
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "Detailed pixel art game asset of a hospital stretcher bed with a white painted metal tubular frame, four small caster wheels, white pillow on the left and sage green cotton blanket, horizontal long bed, top and front face visible, orthographic front elevation slightly from above, professional hand drawn 2D survival RPG sprite, subtle realistic cloth creases and steel construction, uniform soft upper left light, isolated on plain ivory background, no floor, no room, whole object"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "photograph, glossy 3d render, perspective vanishing point, isometric diamond, dramatic shadow, thick black outline, extra objects, room, floor platform, vignette, text, watermark, people, blurry, excessive scratches, cropped object, wood, wooden bed, stripes, diagonal bed, isometric"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "5",
+            0
+          ],
+          "seed": 17112329,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "hospital/bed"
+        }
+      },
+      "5": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 768,
+          "height": 512,
+          "batch_size": 1
+        }
+      }
+    },
+    "output": {
+      "filename": "bed_00004_.png",
+      "subfolder": "hospital",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 768,
+        "height": 512
+      },
+      "id": "ee8e3333-48cd-49c4-9f88-d444cdc03c5f"
+    }
+  },
+  "cabinet": {
+    "prompt_id": "b77ce137-3928-4840-bd1e-4f8df94a9f9a",
+    "seconds": 26.13,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.35,
+          "strength_clip": 0.35
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "pixel art game sprite, single old hospital medicine cabinet, two frosted glass upper doors with medicine bottles, closed lower cupboard, muted sage gray painted metal, top and front visible, nearly front facing orthographic RPG view, straight horizontal front edge, restrained fine pixel clusters, isolated on plain warm ivory background, whole object, detailed hand painted pixel art, convincing three dimensional form, subtle material shading, rich carefully placed small pixel clusters, realistic construction details, high quality 2D survival RPG asset"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "photograph, glossy 3d render, perspective vanishing point, isometric diamond, dramatic shadow, thick black outline, extra objects, room, floor platform, vignette, text, watermark, people, blurry, excessive scratches, cropped object"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 17112430,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.78
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "hospital/cabinet"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "cabinet-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "output": {
+      "filename": "cabinet_00002_.png",
+      "subfolder": "hospital",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 768,
+        "height": 512
+      },
+      "id": "b456656c-1b2d-4d8f-8a35-c44fe0e6b702"
+    }
+  },
+  "ambulance": {
+    "prompt_id": "85495fac-9a92-4162-b2df-5fdc435dd119",
+    "seconds": 22.08,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.35,
+          "strength_clip": 0.35
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "pixel art game sprite, small old hospital ambulance van parked facing right, white cream body with muted red medical cross and stripe, dark gray tires, top and front side visible, slightly overhead orthographic side view, horizontal long body, readable details, isolated on plain warm ivory background, whole object, detailed hand painted pixel art, convincing three dimensional form, subtle material shading, rich carefully placed small pixel clusters, realistic construction details, high quality 2D survival RPG asset"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "photograph, glossy 3d render, perspective vanishing point, isometric diamond, dramatic shadow, thick black outline, extra objects, room, floor platform, vignette, text, watermark, people, blurry, excessive scratches, cropped object"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 17112531,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.78
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "hospital/ambulance"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "ambulance-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "output": {
+      "filename": "ambulance_00002_.png",
+      "subfolder": "hospital",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 768,
+        "height": 512
+      },
+      "id": "fda46d8c-3be2-4352-9e2c-a15667166ccb"
+    }
+  },
+  "bag": {
+    "prompt_id": "b4fc7ce2-f69b-4e0f-8d02-bc75171bb505",
+    "seconds": 20.07,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.35,
+          "strength_clip": 0.35
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "pixel art game sprite, a single worn olive canvas medical travel duffel bag, two handles, front pocket, canvas straps, top and front visible, slightly overhead front orthographic view, fine cloth texture, restrained muted colors, isolated on plain warm ivory background, whole object, detailed hand painted pixel art, convincing three dimensional form, subtle material shading, rich carefully placed small pixel clusters, realistic construction details, high quality 2D survival RPG asset"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "photograph, glossy 3d render, perspective vanishing point, isometric diamond, dramatic shadow, thick black outline, extra objects, room, floor platform, vignette, text, watermark, people, blurry, excessive scratches, cropped object"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 17112632,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.78
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "hospital/bag"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "bag-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "output": {
+      "filename": "bag_00002_.png",
+      "subfolder": "hospital",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 768,
+        "height": 512
+      },
+      "id": "64853d54-2a18-447f-a7ee-247ef138d57c"
+    }
+  },
+  "tree": {
+    "prompt_id": "92076236-7f3d-41f9-976a-fc8038bb937b",
+    "seconds": 22.15,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.35,
+          "strength_clip": 0.35
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "pixel art game sprite, single mature ginkgo tree, fan shaped small leaves, irregular natural broad canopy with ochre yellow and muted olive leaves, visible brown trunk at bottom, slightly overhead front orthographic RPG view, fine coherent leaf clusters, isolated on plain warm ivory background, whole object, detailed hand painted pixel art, convincing three dimensional form, subtle material shading, rich carefully placed small pixel clusters, realistic construction details, high quality 2D survival RPG asset"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "photograph, glossy 3d render, perspective vanishing point, isometric diamond, dramatic shadow, thick black outline, extra objects, room, floor platform, vignette, text, watermark, people, blurry, excessive scratches, cropped object"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 17112733,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.78
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "hospital/tree"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "tree-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "output": {
+      "filename": "tree_00002_.png",
+      "subfolder": "hospital",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 768,
+        "height": 512
+      },
+      "id": "2e91bc80-3276-44d2-a130-f763860b67eb"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				44,
+				20
+			],
+			"runtime": "res://expedition/art/home/acoustic_panel-runtime-v1.png",
+			"sha256": "1a6030f8a3e4181badd6bd4186807b889f3305f55fa37e02874b2884742ef898"
+		},
+		{
+			"body": [
+				44,
+				47
+			],
+			"runtime": "res://expedition/art/home/flamer-down-runtime-v1.png",
+			"sha256": "af9785b383fcc3e6366e08a204989dc06c384dbc7be884cf5310878698aa71d3"
+		},
+		{
+			"body": [
+				41,
+				52
+			],
+			"runtime": "res://expedition/art/home/flamer-up-runtime-v1.png",
+			"sha256": "9a0b4981d82ba44bb14631eb77ca9b5dc5a2b0a5e9c9324569f4f6d19e573f56"
+		},
+		{
+			"body": [
+				44,
+				32
+			],
+			"runtime": "res://expedition/art/home/flamer-left-runtime-v1.png",
+			"sha256": "34fcb97f01ddc5e297772b5185120b1d267992e4c27a752ca475c28853203b63"
+		},
+		{
+			"body": [
+				44,
+				31
+			],
+			"runtime": "res://expedition/art/home/flamer-right-runtime-v1.png",
+			"sha256": "0652cb32d82ba65d7e1504f76185f847ed0901bb8f435d7e265267f2e2df1aa5"
+		},
+		{
+			"body": [
+				12,
+				44
+			],
+			"runtime": "res://expedition/art/effects/flame-jet-0.png",
+			"sha256": "88c10005b67e736fd535e2903d2405b84bc8c9333822544118f1c332f0d886b4"
+		},
+		{
+			"body": [
+				21,
+				44
+			],
+			"runtime": "res://expedition/art/effects/flame-jet-1.png",
+			"sha256": "128f81aae9069ee69fc468569200c8f60e0b11784bd14052e4b7606806f190fc"
+		},
+		{
+			"body": [
+				25,
+				44
+			],
+			"runtime": "res://expedition/art/effects/flame-jet-2.png",
+			"sha256": "29d45085d1291c36411b9acfb49d69c52402f138784c6c09bb4b7b23aea1a435"
+		},
+		{
+			"body": [
+				28,
+				39
+			],
+			"runtime": "res://expedition/art/effects/flame-jet-3.png",
+			"sha256": "2503659bda7e565ef11fd231b942cea5814837b699de79d850d3d8bc3be1f03e"
+		},
+		{
+			"body": [
+				32,
+				19
+			],
+			"runtime": "res://expedition/art/effects/ground-fire-0.png",
+			"sha256": "638f1daa505d0208fbe8abfc6805f0a7c3aadf797970648d68b68840376766d1"
+		},
+		{
+			"body": [
+				32,
+				21
+			],
+			"runtime": "res://expedition/art/effects/ground-fire-1.png",
+			"sha256": "f079e34640caa20a1b3f57ab517b8c8122642e94d2b1e4bc03fdcf02c05bda41"
+		},
+		{
+			"body": [
+				32,
+				18
+			],
+			"runtime": "res://expedition/art/effects/ground-fire-2.png",
+			"sha256": "6eba4be6026bc2ad5f9641da5a4570953d0be1083db19c467fd3f618b8020b00"
+		},
+		{
+			"alias": "down-facing static catalogue body",
+			"runtime": "res://expedition/art/home/flamethrower-runtime-v1.png",
+			"sha256": "af9785b383fcc3e6366e08a204989dc06c384dbc7be884cf5310878698aa71d3"
+		}
+	],
+	"processing": "inspected4x3 gutters; alpha .38; flame jets remove source cap; nearest fit and4px padding",
+	"sha256": "5ca6062946d2b1170fb5866a943a3f9a61e7f31416ce635cf229a28dbabce6b9",
+	"source": "res://expedition/art/home/defense-finish-source-v1.png"
+}

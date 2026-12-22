@@ -1,0 +1,32 @@
+[
+  {
+    "a": "蓄电箱（小）",
+    "b": "蓄电箱（大）",
+    "base_quantity_ratio": 1.1875,
+    "legacy_weight_ratio": 1.1666666666666667
+  },
+  {
+    "a": "战术背包",
+    "b": "远征背包",
+    "base_quantity_ratio": 1.74,
+    "legacy_weight_ratio": 1.7045454545454546
+  },
+  {
+    "a": "自动炮塔",
+    "b": "电磁炮",
+    "base_quantity_ratio": 1.1538461538461537,
+    "legacy_weight_ratio": 1.1720430107526882
+  },
+  {
+    "a": "小型发电机",
+    "b": "大型发电机",
+    "base_quantity_ratio": 2.7,
+    "legacy_weight_ratio": 2.590909090909091
+  },
+  {
+    "a": "铁片甲",
+    "b": "复合甲",
+    "base_quantity_ratio": 1.6428571428571428,
+    "legacy_weight_ratio": 1.5357142857142858
+  }
+]

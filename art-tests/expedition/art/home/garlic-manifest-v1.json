@@ -1,0 +1,17 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				27,
+				28
+			],
+			"runtime": "res://expedition/art/icons/garlic.png",
+			"sha256": "219041573870b3a8c4e693eaaee1d75561adec6c3f3e8c23c3341f5042d57f42"
+		}
+	],
+	"generations": 1,
+	"processing": "alpha .38; tight crop; proportional nearest;28px body32canvas",
+	"source": "res://expedition/art/home/garlic-source-v1.png",
+	"source_sha256": "a1f52ebae8d5f26d6f44ab2d8b8e01f7997e5c2d60b62fe010b3363543bb6662"
+}

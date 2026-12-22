@@ -1,0 +1,38 @@
+{
+  "cover": {
+    "id": "cover",
+    "recipe": "BUILD-070",
+    "name": "种植保温罩",
+    "inputs": {
+      "plastic": 2,
+      "cloth": 1,
+      "fasteners": 1
+    },
+    "minutes": 20,
+    "energy": 3
+  },
+  "pad": {
+    "id": "pad",
+    "recipe": "BUILD-071",
+    "name": "恒温电热垫",
+    "inputs": {
+      "wire": 2,
+      "rubber": 1,
+      "electronics": 1
+    },
+    "minutes": 20,
+    "energy": 3
+  },
+  "shade": {
+    "id": "shade",
+    "recipe": "BUILD-072",
+    "name": "种植遮阳帘",
+    "inputs": {
+      "cloth": 2,
+      "rope": 1,
+      "fasteners": 1
+    },
+    "minutes": 20,
+    "energy": 3
+  }
+}

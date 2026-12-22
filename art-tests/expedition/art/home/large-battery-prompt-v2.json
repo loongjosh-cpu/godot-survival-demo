@@ -1,0 +1,14 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Reference image shows SMALL battery style. Create LARGE battery bank with TWO battery modules stacked VERTICALLY one above the other inside ONE sturdy olive steel rack. Critical composition: entire object square or slightly taller than wide, total aspect ratio width:height 0.9:1, NOT two modules side by side. Each module is broad and low, two horizontal tiers, upper and lower front access panels each cream meter, single rack four rubber feet, upper tier red black terminals. Front-facing slightly top-down orthographic, front horizontal edge, same pixel-art muted weathered olive metal/rust/charcoal/cream palette and crisp pixel clusters. Runtime48x48 pixel body on2x2 grid, clear large silhouette. Transparent alpha, no text, logos, scenery, trailing cables, ground slab. Preserve style; change structure only.",
+  "reference": "battery-source-v1.png",
+  "dimensions": [
+    48,
+    48
+  ],
+  "footprint": [
+    2,
+    2
+  ],
+  "reason": "v1 side-by-side silhouette became shorter than small battery at matching grid width; replace with vertically stacked modules"
+}

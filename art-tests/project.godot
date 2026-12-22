@@ -1,0 +1,18 @@
+config_version=5
+
+[application]
+config/name="末日求生 · 搜打撤原型"
+run/main_scene="res://expedition/expedition_demo.tscn"
+
+[display]
+window/size/viewport_width=480
+window/size/viewport_height=270
+window/size/window_width_override=960
+window/size/window_height_override=540
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+2d/snap/snap_2d_transforms_to_pixel=true
+textures/canvas_textures/default_texture_filter=0
+

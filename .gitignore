@@ -1,0 +1,36 @@
+# Godot 4+ 引擎缓存与导入产物
+.godot/
+
+# 导出产物
+/build/
+/export/
+*.exe
+*.pck
+*.zip
+
+# 引擎本体（绿色包，不入库，用 tools/fetch_godot.py 重新获取）
+/tools/godot/
+
+# 运行时缓存与下载缓存
+/tools/runtime/
+/tools/downloads/
+__pycache__/
+*.pyc
+
+# 历史验收截图（体量较大，本地保留不入库）
+/art-tests/evidence/
+
+# 本地存档与编辑器临时目录
+/art-tests/saves/
+.workbuddy/
+
+# 敏感配置与个人资料
+.env
+*.key
+*.pem
+/毕业设计/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,26 @@
+{
+  "mode": "built-in image_gen",
+  "prompts": [
+    {
+      "key": "electricKitchen",
+      "prompt": "Use case: precise-object-edit. Transparent isolated pixel-art game prop: advanced electric kitchen, same style and front-facing slightly top-down camera as reference simple kitchen. Wide horizontal counter, olive steel cabinets, twin electric hotplates on left with black pot, small oven door below, wooden chopping board on right, short backsplash and tiny switch. No chimney/no firewood: electrically powered kitchen. Weathered muted olive grey metal, wood brown, restrained rust, dark crisp pixel clusters. Horizontal front edge, not isometric. Runtime body72x50 logical pixels, base fits3x2 grid footprint, feet bottom aligned. No scenery/text/logos/trailing cables. Transparent alpha.",
+      "ref": "kitchen-source-v1.png"
+    },
+    {
+      "key": "advancedIcons",
+      "prompt": "Use case: stylized-concept. Game inventory pixel-art icon atlas, genuine transparent background, EXACT 3 columns by 2 rows of equal square cells. Five separate centered objects, substantial transparent padding each cell (25% cell margin), no touching across cells. TOP LEFT: pale grey stack of polymer composite sheets bound in olive strap. TOP MIDDLE: dark charcoal carbon-fibre flat panel with subtle woven diagonal texture and silver edge. TOP RIGHT: sealed reinforced olive metal component canister, small latches, no usable storage contents. BOTTOM LEFT: compact dark green tactical backpack with squared silhouette, front webbing, small tan pouches. BOTTOM MIDDLE: taller brown/olive expedition backpack with rolled bedroll on top, sturdy straps and larger side pouches. BOTTOM RIGHT entirely transparent blank. Same muted post-apocalyptic pixel art as reference backpack, crisp bold silhouette, front slightly top-down, readable at28x28 pixels per object, no labels/text/grid/borders/characters. Each object independent single icon. Reference sets style only.",
+      "ref": "canvas-pack-source-v1.png"
+    }
+  ],
+  "runtime_spec": {
+    "kitchen": [
+      72,
+      50
+    ],
+    "icons": [
+      28,
+      28
+    ],
+    "atlas": "3 columns x 2 rows, last cell empty"
+  }
+}

@@ -1,0 +1,1159 @@
+{
+  "date": "2026-10-25",
+  "purpose": "文档收口，不改玩法或代码",
+  "before": [
+    {
+      "original": "docs/丧尸种类与密度方案.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/丧尸种类与密度方案.md",
+      "sha256": "af7f36dfd1e45087092dcb5c74c0ff1b3a1375a67646e9c9a3e7eae3112c6da3"
+    },
+    {
+      "original": "docs/主角动画资源规格.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/主角动画资源规格.md",
+      "sha256": "e97b4b8a1e104d57aab0eab460ce67c8218a2c8dfee3feb50eb658d8ecf8c5d8"
+    },
+    {
+      "original": "docs/交易与贵重品设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/交易与贵重品设计.md",
+      "sha256": "ed3f4ee26a533c56d9b0515b3c0193877b4c671347aed7c05024c3332975c651"
+    },
+    {
+      "original": "docs/人物状态系统设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/人物状态系统设计.md",
+      "sha256": "57d771f59481c5584013a516dea10c226973d93f5baa46dac570e1d5799734af"
+    },
+    {
+      "original": "docs/修车院家园地图实施.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/修车院家园地图实施.md",
+      "sha256": "d219fc619a983036fd825486e925fdf6d00e003386bbd5c09538f781234484e7"
+    },
+    {
+      "original": "docs/剩余系统设计Agent任务说明.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/剩余系统设计Agent任务说明.md",
+      "sha256": "93026d9709fa0e5c5d2289050e9ccc5e866e9cb6eee2532133dcfec1a49bbbd0"
+    },
+    {
+      "original": "docs/剩余系统设计进度.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/剩余系统设计进度.md",
+      "sha256": "00d5b6fc8ff5180b279b5de8e3a3bcbd6e18eb9ff69e4e52fbe420ce7f29b29e"
+    },
+    {
+      "original": "docs/参考游戏调研.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/参考游戏调研.md",
+      "sha256": "d0ab69ea274f86d7afe77ec45ed72ecdddd80e625b8071243e33c6cd5724b118"
+    },
+    {
+      "original": "docs/四项机制修订建议.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/四项机制修订建议.md",
+      "sha256": "d1537665df0b111440e975674d67dd2b7907f66a765bc0974cae68d073b1e6b0"
+    },
+    {
+      "original": "docs/地面物品与拾取设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/地面物品与拾取设计.md",
+      "sha256": "39783022fe9f49a3e69ce56795e653ee07a23bdfec60570b3c7f653d77d814a4"
+    },
+    {
+      "original": "docs/场景美术校准规范.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/场景美术校准规范.md",
+      "sha256": "597afb86e0a0ce65a161afbc23e5f7d94c5b384147d623e8aaab72014f63f962"
+    },
+    {
+      "original": "docs/学校地图与战斗UI改进.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/学校地图与战斗UI改进.md",
+      "sha256": "955cb392987ab93edfc4ffb6012ee5d93a18d40337a423b2e95251028684c74a"
+    },
+    {
+      "original": "docs/学校容器类型与外观.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/学校容器类型与外观.md",
+      "sha256": "dc8226a9afef8676d2906085f587b0cfe4c894747c7a5445c9a6ef0227be591b"
+    },
+    {
+      "original": "docs/家园v5美术验收规格.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/家园v5美术验收规格.md",
+      "sha256": "e5bc1fba9e686f4d61f5b4bc7b85e3c1e45ed1ec58270ae027b445212f69370b"
+    },
+    {
+      "original": "docs/家园建造参数.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/家园建造参数.md",
+      "sha256": "c1da59c67dd9beeb855f4d1a35f5024d207ce3f8c52183a97ced2da995af864e"
+    },
+    {
+      "original": "docs/家园设施清单.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/家园设施清单.md",
+      "sha256": "24e8af9dc78331a55fd73aa3d05e63eee4920a50fe4a3314d832a2bb9ccfc2ee"
+    },
+    {
+      "original": "docs/家园防御设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/家园防御设计.md",
+      "sha256": "e77a50616f37f356b0ce47ebe2b76e279e0591b7f257b029605efc44f8b880ad"
+    },
+    {
+      "original": "docs/容器类型与外貌清单.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/容器类型与外貌清单.md",
+      "sha256": "f37a2b5cda585b6da956714cfe0a42278b7543481a2023bc8ccafcb09a6c4e79"
+    },
+    {
+      "original": "docs/工作时长与加速修订方案.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/工作时长与加速修订方案.md",
+      "sha256": "d237f2be60bc4e264ae8d0cbc9eaf170c9eaab83067d0a88628ac3461271dbe1"
+    },
+    {
+      "original": "docs/工具系统设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/工具系统设计.md",
+      "sha256": "e7b2d445cfd85aa70ffb3a4c68aa798c233f10a307f094990936137938ebb37f"
+    },
+    {
+      "original": "docs/建筑与楼层设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/建筑与楼层设计.md",
+      "sha256": "ee2c5fb536ecc435836a8a838c2781fd6146745de7cf600314a53a164eff0fa5"
+    },
+    {
+      "original": "docs/开发状态-近战历史.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/开发状态-近战历史.md",
+      "sha256": "443944c0ecc73121765ac3b461e1941b7108cd8bbc523d970e838220be37aa32"
+    },
+    {
+      "original": "docs/开发状态.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/开发状态.md",
+      "sha256": "ae088fac855a843d116bb4d6e40da7c3b1e2ab9bedce9da6d7b7f66fe5fbd868"
+    },
+    {
+      "original": "docs/战斗与潜行设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/战斗与潜行设计.md",
+      "sha256": "d42c75b14e76ea2411ebb37e180b45876d1208de5dab15361f36471985ba2bc1"
+    },
+    {
+      "original": "docs/房间视野与交互门设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/房间视野与交互门设计.md",
+      "sha256": "2d08619e44aaf49b5cef52149a0bc453a2724f192a10a95a3ca4aa26db295564"
+    },
+    {
+      "original": "docs/护甲底层验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/护甲底层验收-2026-10-25.md",
+      "sha256": "fda9d76f4dd42891cdcbe2926fdabc2934700dd3f62ce07bf868e54310ea9cff"
+    },
+    {
+      "original": "docs/护甲装备验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/护甲装备验收-2026-10-25.md",
+      "sha256": "ad98a07a552f1eff95bf18cf5d663809ae90a088330cfac6063b7c6f43051662"
+    },
+    {
+      "original": "docs/捕猎屠宰验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/捕猎屠宰验收-2026-10-25.md",
+      "sha256": "91937159c049840f8164be185d1125742947dfca8372cad8efdc3f2a9044ef2b"
+    },
+    {
+      "original": "docs/教学楼地图设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/教学楼地图设计.md",
+      "sha256": "495a80a2d95e605faf69191f5853b827beafacfcc31bbe5215b801f539c14498"
+    },
+    {
+      "original": "docs/教学楼美术资源规范.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/教学楼美术资源规范.md",
+      "sha256": "d6b04fc22768a0e914296fa9c5836508716d2632d53724b57f9a17422febe485"
+    },
+    {
+      "original": "docs/文档冲突与待定清单.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/文档冲突与待定清单.md",
+      "sha256": "eace3b15306c638a45ccd2395d73bf0c71d0372cecfd2983912b1bbbf02bbc13"
+    },
+    {
+      "original": "docs/文档整理记录.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/文档整理记录.md",
+      "sha256": "ce9385eed828e53ba9195a75f9e0522d9e8e833e65dade1c7ccf7e921655057c"
+    },
+    {
+      "original": "docs/文档索引.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/文档索引.md",
+      "sha256": "f2d7b7352934d7a70da6906f5ea1bc236c09fe996ca45d5965f517706c017fb4"
+    },
+    {
+      "original": "docs/既有配方出处与继承核对.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/既有配方出处与继承核对.md",
+      "sha256": "ad7b8a76a8fd857dae012404ea410a4741986226f1887a01b26ba89f0a00b147"
+    },
+    {
+      "original": "docs/材料与生产配方整组审查.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/材料与生产配方整组审查.md",
+      "sha256": "ef63d0976accc77f3784fd684a209176772c54ab5f4d76fe1a9a424be6e1869d"
+    },
+    {
+      "original": "docs/材料加工与工具条件收口方案.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/材料加工与工具条件收口方案.md",
+      "sha256": "e4537c0d118333c71bf25af20478d84ddb79c79748f8165a6e24d63dee90d7d5"
+    },
+    {
+      "original": "docs/材料加工配方.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/材料加工配方.md",
+      "sha256": "09866e83027925e16abdc42931864f451e2526604beb709ef4138ef6b31256db"
+    },
+    {
+      "original": "docs/材料系统交接.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/材料系统交接.md",
+      "sha256": "ec6f7320bd028fbe9a8e9942649ff89da1aba62771d44950e3df3627a5203233"
+    },
+    {
+      "original": "docs/游戏规则.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/游戏规则.md",
+      "sha256": "fdb5d075b6e50616e017b0e4773000fdcd4ae62db06b68a0f91eb4d329c6f55a"
+    },
+    {
+      "original": "docs/游戏设计范式与验收.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/游戏设计范式与验收.md",
+      "sha256": "15495624f86efe12580dccc0fd73f1a32337c9bf39a3b5e66ab7f37bebeb9d46"
+    },
+    {
+      "original": "docs/物品与交互设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/物品与交互设计.md",
+      "sha256": "c0e943404ed1e891bbf182b862b4567b0cc9e2e6be84bdfeff44caf4d5e7c530"
+    },
+    {
+      "original": "docs/物品与材料扩展草案-v0.1历史.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/物品与材料扩展草案-v0.1历史.md",
+      "sha256": "29e2e9a4ba6fa552b9e7fd9b86693988cc433acde262f1dcf9f9650c766698dc"
+    },
+    {
+      "original": "docs/物品与材料扩展草案.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/物品与材料扩展草案.md",
+      "sha256": "602c7c218dcf5be320c59b842d5fa935b9e6648ee2b3f828d2ae7d9e1b0749d4"
+    },
+    {
+      "original": "docs/物品品质与颜色规范.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/物品品质与颜色规范.md",
+      "sha256": "2650f85a01feec6fac3993c511157f0b6a3754028d27980b0a65ac547c2d8e98"
+    },
+    {
+      "original": "docs/物品统一目录.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/物品统一目录.md",
+      "sha256": "6f28b6a6cafba58648953939cc98cad7108e69fde23bf17e65a1a04191fe9265"
+    },
+    {
+      "original": "docs/状态闭环验收-2026-10-24.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/状态闭环验收-2026-10-24.md",
+      "sha256": "1aedc304f09852eaa386933c7b724ab02c0a801f671d06a1547660ee6541db91"
+    },
+    {
+      "original": "docs/狩猎与诱捕设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/狩猎与诱捕设计.md",
+      "sha256": "41e8f4e70ec654767c45eaf303343dc72a18df5ff61b4474a894f6a0c9286b97"
+    },
+    {
+      "original": "docs/现行规则总表.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/现行规则总表.md",
+      "sha256": "5c84080848ad47cc1592ea2e81871c2665b8ef536a5f92a0156ac76aa65c09d0"
+    },
+    {
+      "original": "docs/生产配方总表.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/生产配方总表.md",
+      "sha256": "28ac09c8dccdeaf16748b0a1bc3a53dfd0ede4cc2f791a3582b66d9ad1ca725e"
+    },
+    {
+      "original": "docs/生肉油脂与简介验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/生肉油脂与简介验收-2026-10-25.md",
+      "sha256": "5d6d0d0323121f7762bf8e4352ecab245ce5e76a6ad434c09565df06b445d245"
+    },
+    {
+      "original": "docs/疾病与伤口设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/疾病与伤口设计.md",
+      "sha256": "113aa8a826337dac0caed9cd9fa4f96188d544318da8cc9c91f5861247656de0"
+    },
+    {
+      "original": "docs/短刀与斧头美术规范.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/短刀与斧头美术规范.md",
+      "sha256": "f2820e192397da7946d37ccc889118baa19ada69299c37cf65a9264a9304ab3b"
+    },
+    {
+      "original": "docs/种植与烹饪设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/种植与烹饪设计.md",
+      "sha256": "d942b5534e61f4d28c12779e557796f005dd254cfbee9f5ade04cce3d61e8d69"
+    },
+    {
+      "original": "docs/精力与工作设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/精力与工作设计.md",
+      "sha256": "31826971f9da59929fc810194f6728a089b5596a5ac47486bbd6bb4fed3a6cc6"
+    },
+    {
+      "original": "docs/系统初步设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/系统初步设计.md",
+      "sha256": "04a1bc1edf865c324a30f592ccc706494367476e4ace829bcef691d4d00b46f5"
+    },
+    {
+      "original": "docs/系统联测验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/系统联测验收-2026-10-25.md",
+      "sha256": "fece5d07fa31c582be75053a8e20331832ebb4ba839cdbdd61a5b470babe1c6b"
+    },
+    {
+      "original": "docs/系统设计优化审阅.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/系统设计优化审阅.md",
+      "sha256": "747908848bc9ade832b84f44adaf417b75ce545182783231dd8b949f9238e617"
+    },
+    {
+      "original": "docs/素材包候选.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/素材包候选.md",
+      "sha256": "e2228d62d78fd573e3c2ec286796139de9c79f998c0b4434d426a33eebfe7bfb"
+    },
+    {
+      "original": "docs/肉食加工验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/肉食加工验收-2026-10-25.md",
+      "sha256": "14cd2d883907256853597bc37833618bcd8159bf0a4bf8b65167814045d7c508"
+    },
+    {
+      "original": "docs/能源系统设计.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/能源系统设计.md",
+      "sha256": "651635543ee4de4b5be171fd1b4e9d968938dac5094c49f27ada135889eac560"
+    },
+    {
+      "original": "docs/苜蓿种植与堆肥验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/苜蓿种植与堆肥验收-2026-10-25.md",
+      "sha256": "95622eacc5187d3b679c07be2b7350ae3f83230ef433de3c83be39e6e94fedb9"
+    },
+    {
+      "original": "docs/规则书收口审查.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/规则书收口审查.md",
+      "sha256": "da127cb9009089c0ecba5de0708c97be3d6f87aca5ed8329aff4a0d7c5a99278"
+    },
+    {
+      "original": "docs/规则实施准备与分组收口.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/规则实施准备与分组收口.md",
+      "sha256": "46ab38d8a023ca5165f65ec680365d7daddd2b5c46f292a2e68077ba018b9e32"
+    },
+    {
+      "original": "docs/规则文档去重报告.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/规则文档去重报告.md",
+      "sha256": "bc11938975def8cf87472cd7885e3aabf9365a0fabbed9ed2fd7eced5170bcf0"
+    },
+    {
+      "original": "docs/规则文档统一审计报告-2026-10-20.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/规则文档统一审计报告-2026-10-20.md",
+      "sha256": "23a9c6672cdc66a6d89cceaf04c29d67c16f3535a1b3547e446b649615b86f4d"
+    },
+    {
+      "original": "docs/设施维护验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/设施维护验收-2026-10-25.md",
+      "sha256": "ee3caaadb79c5a4fe68d5c2babf9ce383e33369f44f327941c1d9513b4b19741"
+    },
+    {
+      "original": "docs/设计审查与优化建议.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/设计审查与优化建议.md",
+      "sha256": "5207178f35d05cd8fc7660a502748596d4f642ac3e28aac38002130797b47f3d"
+    },
+    {
+      "original": "docs/跑步机验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/跑步机验收-2026-10-25.md",
+      "sha256": "36424e527b8bda2ef517e93e9a05ade76db9c10b5313b6a9ab072a77017ad7d7"
+    },
+    {
+      "original": "docs/道具与装备表.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/道具与装备表.md",
+      "sha256": "0fa75ede8836efe6c93a0eef572c16a81e56e3d14eb23ae592a76f82c3b253c9"
+    },
+    {
+      "original": "docs/配方来源冲突与重审.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/配方来源冲突与重审.md",
+      "sha256": "f9f35d2ee5d5ba2712d79da3b31118f09d118375e6fc4792ddb0341c24504851"
+    },
+    {
+      "original": "docs/鞋与隐蔽装备验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/鞋与隐蔽装备验收-2026-10-25.md",
+      "sha256": "f2e6e48fa05574e3b1c90e2d2f228aee986439b150eb1043e0d8e8b4863dfd59"
+    },
+    {
+      "original": "docs/首批生产闭环实施.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/首批生产闭环实施.md",
+      "sha256": "595ef657668477d5a47c4246149d2ec2532eef7ce914d5b164cdb85929a96f51"
+    },
+    {
+      "original": "docs/骨头堆肥验收-2026-10-25.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/骨头堆肥验收-2026-10-25.md",
+      "sha256": "e333b3401e23446eb91b0848e89b4cb6c1323df03c95a965122ad3cbc0b39f6b"
+    },
+    {
+      "original": "docs/地图/家园防御尺寸与坐标-v1.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/地图/家园防御尺寸与坐标-v1.md",
+      "sha256": "08a0d90940c315de9718cdbdf2d1ba35a3c80715d3837e506d0a2ffe95d328ea"
+    },
+    {
+      "original": "docs/地图/家园防御尺寸与坐标-v2.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/地图/家园防御尺寸与坐标-v2.md",
+      "sha256": "e67f29154ba7c58b9be426fcc217fb543891bef332818c5b936edadc2e018941"
+    },
+    {
+      "original": "docs/地图/家园防御尺寸与坐标-v3.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/docs/地图/家园防御尺寸与坐标-v3.md",
+      "sha256": "3225eb2c2df50afddf3368b1032c66e5308e993413f222cfc3acdc91e3780d3c"
+    },
+    {
+      "original": "AGENTS.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/AGENTS.md",
+      "sha256": "54e3a56cc43debc485d84393575f8f1cdd002e07926be15ee100c75628ba1100"
+    },
+    {
+      "original": "README.md",
+      "snapshot": "docs/archive/2026-10-25文档收口/原文/README.md",
+      "sha256": "bf92255018a79488105f2eda2a52e37ae100d92739fe8fc802621fc7a3b76eb0"
+    }
+  ],
+  "moves": [
+    {
+      "from": "docs/剩余系统设计Agent任务说明.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/剩余系统设计Agent任务说明.md"
+    },
+    {
+      "from": "docs/剩余系统设计进度.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/剩余系统设计进度.md"
+    },
+    {
+      "from": "docs/四项机制修订建议.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/四项机制修订建议.md"
+    },
+    {
+      "from": "docs/学校地图与战斗UI改进.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/学校地图与战斗UI改进.md"
+    },
+    {
+      "from": "docs/工作时长与加速修订方案.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/工作时长与加速修订方案.md"
+    },
+    {
+      "from": "docs/开发状态-近战历史.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/开发状态-近战历史.md"
+    },
+    {
+      "from": "docs/护甲底层验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/护甲底层验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/护甲装备验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/护甲装备验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/捕猎屠宰验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/捕猎屠宰验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/文档整理记录.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/文档整理记录.md"
+    },
+    {
+      "from": "docs/既有配方出处与继承核对.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/既有配方出处与继承核对.md"
+    },
+    {
+      "from": "docs/材料与生产配方整组审查.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/材料与生产配方整组审查.md"
+    },
+    {
+      "from": "docs/材料加工与工具条件收口方案.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/材料加工与工具条件收口方案.md"
+    },
+    {
+      "from": "docs/材料加工配方.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/材料加工配方.md"
+    },
+    {
+      "from": "docs/材料系统交接.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/材料系统交接.md"
+    },
+    {
+      "from": "docs/物品与材料扩展草案-v0.1历史.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/物品与材料扩展草案-v0.1历史.md"
+    },
+    {
+      "from": "docs/物品与材料扩展草案.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/物品与材料扩展草案.md"
+    },
+    {
+      "from": "docs/状态闭环验收-2026-10-24.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/状态闭环验收-2026-10-24.md"
+    },
+    {
+      "from": "docs/现行规则总表.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/现行规则总表.md"
+    },
+    {
+      "from": "docs/生肉油脂与简介验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/生肉油脂与简介验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/系统初步设计.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/系统初步设计.md"
+    },
+    {
+      "from": "docs/系统联测验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/系统联测验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/系统设计优化审阅.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/系统设计优化审阅.md"
+    },
+    {
+      "from": "docs/素材包候选.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/素材包候选.md"
+    },
+    {
+      "from": "docs/肉食加工验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/肉食加工验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/苜蓿种植与堆肥验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/苜蓿种植与堆肥验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/规则书收口审查.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/规则书收口审查.md"
+    },
+    {
+      "from": "docs/规则实施准备与分组收口.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/规则实施准备与分组收口.md"
+    },
+    {
+      "from": "docs/规则文档去重报告.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/规则文档去重报告.md"
+    },
+    {
+      "from": "docs/规则文档统一审计报告-2026-10-20.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/规则文档统一审计报告-2026-10-20.md"
+    },
+    {
+      "from": "docs/设施维护验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/设施维护验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/设计审查与优化建议.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/设计审查与优化建议.md"
+    },
+    {
+      "from": "docs/跑步机验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/跑步机验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/配方来源冲突与重审.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/配方来源冲突与重审.md"
+    },
+    {
+      "from": "docs/鞋与隐蔽装备验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/鞋与隐蔽装备验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/首批生产闭环实施.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/首批生产闭环实施.md"
+    },
+    {
+      "from": "docs/骨头堆肥验收-2026-10-25.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/骨头堆肥验收-2026-10-25.md"
+    },
+    {
+      "from": "docs/修车院家园地图实施.md",
+      "to": "docs/archive/2026-10-25文档收口/归档文件/修车院家园地图实施.md"
+    }
+  ],
+  "source_hashes": {
+    "art-tests/capture.gd": "0da9e3b0c7ea7d9555ec4b8797e9804ffb6d1c183825fb35be4ec8d7a5d4c6f1",
+    "art-tests/capture_advanced_batch.gd": "80f4158f5ff442752121e94edfe3681f697e1301feae28aaa7c8afe41b6cd8c0",
+    "art-tests/capture_brewing.gd": "b264c2410bda203ae13553b8c66a1ba8802c7e22d4c032389f9dff71a891aa0f",
+    "art-tests/capture_build_ui_v2.gd": "a48353f736fe219c36cad968e77eb608d4546b116ffae93c52c2caa386d0f1d8",
+    "art-tests/capture_cold.gd": "8abe3b634d7f0916b9a1fa7b8db4b0cb5fc5e61ee157789be533bbab788db26b",
+    "art-tests/capture_cold_garden.gd": "618306a2e0e5c87eefb0d5951d15269ab772907027680a84a3e3b5316eb5a9a6",
+    "art-tests/capture_compost.gd": "3c9ededc5d9dae6d0f38979efcc42643435ed402dc065b11d1ccdc1fc2372c94",
+    "art-tests/capture_construction.gd": "56de3b14de176f3fda93b868d23c660b2c13dcae8506a54c890b473c3d596d1b",
+    "art-tests/capture_food_expansion.gd": "df7461a534c67567892fd97b07d9f57ce914153e40ad8b867a8962e77a73d5d9",
+    "art-tests/capture_gardening.gd": "1eb8333c8e2a5e250f1d65278f6c9c96678aeea6d320307fd3bc227408de8cf0",
+    "art-tests/capture_garlic.gd": "6b2550fb7c70018aecfa51fb3e4643c1f95b8f4ea64afe9b2f36b28f4d182b05",
+    "art-tests/capture_generator.gd": "150473f0e944bd127d55c20655cc3910a9fe75334b699e2406da17fade30beb1",
+    "art-tests/capture_grain_chain.gd": "46ffef45fa723d14eeebd523bcdce8cb39ea3879a78cb551460bea57b42e2743",
+    "art-tests/capture_ground_loot.gd": "8d713897b9c77ab5684fc08c9aa45c77d7f2f4a7d96f72d8254c93cd118f8f16",
+    "art-tests/capture_gut_illness.gd": "3ca56745e5d1f1aaedd9708e3e778c51bd7ec705caef6349ed5e175fb0509287",
+    "art-tests/capture_home.gd": "de1eb8b7b45152815fcc2dd4285ed2f3c894497c4b6cbc093bd74f7f08bb7ec3",
+    "art-tests/capture_home_power.gd": "699b769ea051710a255aa3458c8832b908ec1d0d69b3f0e448ebad32637c52a2",
+    "art-tests/capture_home_v4.gd": "882da8553a02463cf5ef0554b08154d8c733f81163a53286dcca954c7481ab7b",
+    "art-tests/capture_home_v5.gd": "8c43d319b46a5a9f46f10c8bd7262778307f1999820998f31077e8ca70c9a9db",
+    "art-tests/capture_home_v6.gd": "470dd3caaa0b10cda055fa118b587d1b2c1a5e6ccb3d229b4f927f3adc17f451",
+    "art-tests/capture_hud_labels.gd": "09a06cfb5fbfccd53c948e14f9ac422b81f7489e8c4cbe901f829fa62ef79e8b",
+    "art-tests/capture_injuries.gd": "4b24b5495d79d2520c71deb493550947f19584f983673bf337f0958bb1cb680b",
+    "art-tests/capture_item_colors.gd": "c7cbd6d8536189ce0f74ee25b22dc6cd63580b5cd30c9a689a150a544a301fd6",
+    "art-tests/capture_large_battery.gd": "4ccea7c176480177bba015610ed31d4c18c7145597edc0788a9f4d8238fe0ca1",
+    "art-tests/capture_large_battery_v2.gd": "2b6258ee24a439fd4ff96ed9322fec3e3efb793bceebc451b38538dc120f0d0a",
+    "art-tests/capture_large_generator.gd": "7867764cdfa5253a5a9aa71e4ad3eda545db5491a499539863f9e7d0aa29fe17",
+    "art-tests/capture_medical_chain.gd": "f76001a11432309f510e229334333b5aa7271f222c2247d2868b2343947b6349",
+    "art-tests/capture_power_shortcut.gd": "278cefccfb91957b05bf764df073355f1f2054f9c792ff6d274b702263b8a591",
+    "art-tests/capture_preserved_food.gd": "18582502ed9a63c29693199ce460680592811195bce6394013a59872845d12c2",
+    "art-tests/capture_prop_calibration.gd": "aa7cc112896f4b262aa2cea64949712202e776d45975d519f8a92b4fcb9c072b",
+    "art-tests/capture_sewing.gd": "460a70cba2e73d1af3bec8c8416a099ac9b52c2464940fc6160637be92cdfa0a",
+    "art-tests/capture_solar_family.gd": "ad1f36141b2c38911216ed13ed06bcedca5f5c16426e832a2180a1e8a1de2324",
+    "art-tests/capture_special_medicine.gd": "09dbab7273665bc2d90a32fc0f7bcd31dded6778f9e901209ac7251769d4f219",
+    "art-tests/capture_stamina_hud.gd": "80a203ae2ea966e5098931a6b0781645b240229aaa4ea1090081d5584d99d6b8",
+    "art-tests/capture_staples.gd": "a7baed41b4c267fab07ed283685292b97e3a54df2cc974126aae7c8d6a4b7291",
+    "art-tests/capture_starting_supplies.gd": "d4f65a575e48ab86ea19aaabfcabf3e3cbd0ec03db2daa6e33bc1e150ea02e77",
+    "art-tests/capture_tool_backpack.gd": "851cf0376de50f88ac29dc8b901b8404b106c611f17bbfc2ea34d127e378af7d",
+    "art-tests/capture_trade_layout.gd": "5cba3c1585b21565962219d5a2bced0b7cab973f4b9b21822b09058d0f60b861",
+    "art-tests/capture_trade_slice.gd": "375de6431815c504a52d1ec48a059e7955a97f10c35a98061b631873fe2bb86b",
+    "art-tests/capture_water_fuel.gd": "bf599f7ae45be8f07d5b687b8343dfbe6a4f7d8b895136c83b9733071debc7b1",
+    "art-tests/capture_workbench.gd": "f9e2f7df9acf2aed07936f53c3d9ad1a80f11f1855b7255d27e5885df86d56b1",
+    "art-tests/capture_workbench_v5.gd": "2da206a4a9c22210339e91592637fa87849315ee26875ce7eac7167977e00588",
+    "art-tests/playable.gd": "eaf081f5fb5990ccfb8e5ead63ae348969f1733d0933817ce4d0420c7933e6b3",
+    "art-tests/playable.tscn": "ac0b63fa67a091f2c09ca42aad029c9c33a090e70d8ffe8133b6326be93f015a",
+    "art-tests/prepare_advanced.gd": "82e509b5920b32d570592358569ee50c9073ebb9e416ee1f53fa1922f4e6f2a1",
+    "art-tests/prepare_cold_garden.gd": "60a03860e797051c523ea538e2487d0d31af86fa9d7d68b972ca40e6d52d67f4",
+    "art-tests/prepare_farm_art.gd": "b8dc0bddf0ca7d5c4532890728ba65bdca7ecea49e2fcb995cf6cb8ef0d7dc5d",
+    "art-tests/prepare_field_tools.gd": "9f9e1ea48699ac7e8c69e10e0bcf012895518c5b5784dc4b79622a4557c4af6e",
+    "art-tests/prepare_food_expansion.gd": "2fc457700c6b963bc730abb358ae96724761f42ca1959c0c724eff60e9962890",
+    "art-tests/prepare_garlic.gd": "2062d57e2feed06c2a50ac5739f3c1a2498f8452b65ee12b80c437fa0ef30f55",
+    "art-tests/prepare_generator.gd": "51c33b9b28ce7c7ddd22b3f2d5a580d8d2f48595d94d573e7a4654ba263d5e1a",
+    "art-tests/prepare_grain_chain.gd": "1ebb583b7911bebd76d7fc195185e4527fa9eeabf483cc6c729b22d5eec976a1",
+    "art-tests/prepare_gut.gd": "a69aa670b46c2b69862fc7844ede8927d22d538359a37ef91788b59f8ed895de",
+    "art-tests/prepare_injury.gd": "340b2ebefd0537114fdce4d2614c9746392850299aed237a74392463e31dc667",
+    "art-tests/prepare_large_battery.gd": "bf4ffc86b520bf59a44e140643b87a417ba36caeec5b94767a7526340e9294d3",
+    "art-tests/prepare_large_battery_v2.gd": "2dee40cba05bdcc554cdc17a9d70bc9a7faa13d92e3ef3ceb0a7742464257347",
+    "art-tests/prepare_large_generator.gd": "eb2850f6dce3f8a525866dd920502ad12f9b585bd7a2990a51c066db66436f7d",
+    "art-tests/prepare_power_art.gd": "106e0b9f634bfd35c5fd373be8eb443abf8443564da31fdd0864f9b0531dd52e",
+    "art-tests/prepare_sewing_art.gd": "cc4b4e9debebb830d7eb3115484881b9357a308610acb431eaa024dd5eb73a13",
+    "art-tests/prepare_solar_family.gd": "4b0b148a5f4060b3249a1a6677b5c3fdf1f4e460cf4c8988126af8b24e03308c",
+    "art-tests/prepare_solar_v2.gd": "2b33df9de89b57108db53c74ffcdaf3ba0f6e95ece676e3590d1d76ac7ddfde6",
+    "art-tests/prepare_solar_v3.gd": "c12902d693a61dda0071086054bef1bc99c6fd6467b523d638f0acb4d0cdb359",
+    "art-tests/prepare_staples.gd": "4b570000ba93b0746a5291c031b63a7de69707cd0bb330bc88cc2663e31755fd",
+    "art-tests/prepare_storage_art.gd": "f8227629649757e818cebcffd443804317881984e76e0d6527b5a4c74df3fe0e",
+    "art-tests/prepare_supply_art.gd": "639b423442ece0ff066fe888584147b7d7d894681396d52aa8f01e4bbc1ed6b0",
+    "art-tests/prepare_trade.gd": "00b2aa1f3f43a9287c445e29c2bf0ae38e4e729020fd52e76f6e749b24fa8b0f",
+    "art-tests/preview.gd": "5739cad4f133a1b52717b85ff68f7dba23a898b8c2f207c86b157fa17cd32f9f",
+    "art-tests/preview.tscn": "d2a71803084e51e17ae8bc07eadd034024092f7e779d654f74f5e77880fad173",
+    "art-tests/verify_movement.gd": "3bc978706caedea6be6ad76263d163803fb9dd50527fe580958af24548315ac4",
+    "art-tests/verify_survivor_consistency.gd": "dc142033edbcf6d672c3892e3dff6e62eba1e8c93c6eb747ddb1cbdecb572175",
+    "art-tests/combat/arena.gd": "8533f1968b3a4da8f99649ed829680141c2f225b5f23b8df611fbb2d198a2a44",
+    "art-tests/combat/arena.tscn": "b304f5c7ffd1df446d79042cdf67875969148f57428cd7c57898beb9d3bfa148",
+    "art-tests/combat/hud.gd": "a6b3e683d791fa58fbeed97c48f5205ab8adbce52ad93e08c0a0610edfdfd0c5",
+    "art-tests/combat/verify.gd": "952efbf4c5b8d3f4888bd5d28d7d33ca42f3970f792ebae6e29425f0337eb9e8",
+    "art-tests/combat/wall_visual.gd": "617423043ac258a1eb6da348f5472bea7b32c795cb5c4c46f58d70687d4b836a",
+    "art-tests/combat/zombie.gd": "ffc796a79060a49e1c597c2df3b2e72f1062e65ea4a81ca38dea2e9b36e516cd",
+    "art-tests/combat/zombie_types.gd": "868e9005a633ce59e08e9c705c47d092b7d78f30dd34ac47d58020c0bd46e7a2",
+    "art-tests/expedition/activity_visual.gd": "c82a318f76d8dc638946ab1db390e6346015b2e377dec55ba053a069292a9cbb",
+    "art-tests/expedition/animation_lab.gd": "bd61945fc4391fa4a7c42776e9e40a35b314f567719c2e68443576f5a0786cce",
+    "art-tests/expedition/animation_lab.tscn": "306b8c0a0bcb0473f0b2ad54393545b5c01084e7aa6978b1fe57cd6afcadaa51",
+    "art-tests/expedition/animation_preview.gd": "4046cce93711ddd544ecf2a60cc72cc37b0c42e3d1aa56221f5385e7444f258a",
+    "art-tests/expedition/animation_preview.tscn": "1338ad29c559b5646be7af4bc177341aeae85acd0657e1994c259c779ca76c19",
+    "art-tests/expedition/armor_state.gd": "e159c936c2a7d5b32e616848e0105f632e7e783b211fa7169c2fe7966e3f9a69",
+    "art-tests/expedition/armor_work.gd": "d6b89574d859fa8a43396d278f2a0a0581b307a6dfe1e387c6804048da5ab571",
+    "art-tests/expedition/armor_work_menu.gd": "c7fabe7b857b9ca5d2ceb4c79eb8eb08fd716451941e9afc4f659ec98e2a05f6",
+    "art-tests/expedition/backpack_loadout.gd": "ddb4d31cce4b15c16bb5ece340b050929b6094de8ef233faebc7ff84324256ec",
+    "art-tests/expedition/backpack_slot.gd": "48383d789d7003b3bb4a1b23584c7eaf5de21495cf2361d940fec2169a8004eb",
+    "art-tests/expedition/bag.gd": "3684a7f231c70429c360eed1c8584135ab16f9801135b208387ba852f5b6298b",
+    "art-tests/expedition/brewing_panel.gd": "468bcaeb58d242e200db9a37389697c447f3e66dab3de7533ab3b8a7c9103a93",
+    "art-tests/expedition/butcher_panel.gd": "86e27097d570734e57f6e4782dd5f5cf4bbc13dec220d81c2e180be3957fed85",
+    "art-tests/expedition/capture_alfalfa.gd": "a4515aa7890dd8bc449187c2b92e6ca423defbc7bee59fd27f68042aa8ab844e",
+    "art-tests/expedition/capture_animation.gd": "185aa7f3e4d7409437a38055c7bb9ebdc582fe1ee69646fb5559adc6c39d57bc",
+    "art-tests/expedition/capture_armor.gd": "7029f4de343448a2f79710effbb91828b883cbb012e030a9a7ce5571c71dd95a",
+    "art-tests/expedition/capture_armor_equip.gd": "3ac8a8b7795fa7aa96741b57d5e405996d19fb0c2dc79dd4b12133c395231a15",
+    "art-tests/expedition/capture_beds.gd": "b4f59aa2dfdddb794d94ff43277daf25a1c6cb900684bafab81553d226f0f093",
+    "art-tests/expedition/capture_bone_compost.gd": "edc9d610ec2aa169c6833e7fa0b7e0f6bde14dcaf98c9f75f10bab952cdcc526",
+    "art-tests/expedition/capture_defense_expansion.gd": "fed3e49d0a5299e97c2fff1013b673526e91fb31460bdbd5e976a7a02e2ba91b",
+    "art-tests/expedition/capture_defense_permissions.gd": "95195c50705be6fc367fa77d16390f8727b45658c7b4e2df646e719e0e8ebbf1",
+    "art-tests/expedition/capture_field_tools.gd": "4b190df774de85c4e1577e0d35670a48c00cbafe614a227021e029cebfdf0c2e",
+    "art-tests/expedition/capture_gate_work.gd": "11a756ba32d35be79759b26550a601cb07caff3aeb9595c189e5330148a3f59f",
+    "art-tests/expedition/capture_guitar.gd": "3fd6da886d32ec77e848ae93fb816bebc727d1610a1877cc759abe8474a0b012",
+    "art-tests/expedition/capture_home_durability.gd": "f7ca3d4a9c900fad6af61131b87a5342d4d4776910d55898b12bf0e11de77dac",
+    "art-tests/expedition/capture_home_layout_v2.gd": "fad2ffc47ddd779ceabc1d268699fdd6877afd69bcecbc4e40c7176335893586",
+    "art-tests/expedition/capture_home_layout_v3.gd": "a4bd15450d966d0986fa25c7370319a1fe9005b62d20c66c2c0ec87703653b2a",
+    "art-tests/expedition/capture_home_raid.gd": "7e787670a083eff32d8993500046080e0ccffae89e0e974e90352d4ca8e1389f",
+    "art-tests/expedition/capture_hunting.gd": "2736aa67ba5080f25c98bc388636585ce599092f7bc3b5859b1f233b156a2d87",
+    "art-tests/expedition/capture_maintenance.gd": "e4eed257be76a193e01aed5286f496add2d6c407f805af58dbe17a078ac1c03c",
+    "art-tests/expedition/capture_meat_food.gd": "386163f8498f8ad1fb5f5fad0e1186f80a0ad3890c04726010b089ee496a2465",
+    "art-tests/expedition/capture_mushrooms.gd": "dbd5bf93ba93f0223ef4920e62c6f5f8d3d759b9d8dbcfc9244cad6225823ee7",
+    "art-tests/expedition/capture_raw_fuel.gd": "2b9513e67b0f82fc75cfc2eb4869eeded6bd7dda9bf91e0872f099587bed540f",
+    "art-tests/expedition/capture_repairs_report.gd": "b2b6696a08a6948e7522a083ec8fb377de147fcb7cd84451508cf7381bc2faed",
+    "art-tests/expedition/capture_sandbag.gd": "7d6fc45e8e9dd7b12c1a7b7e55559f149964eb48801d60d24e07b2232a2bbd43",
+    "art-tests/expedition/capture_status_batch.gd": "0f3f919c27aa3acf82028cbdb9b1679879bd1d8b04837fde20c44db95bba8b2b",
+    "art-tests/expedition/capture_stealth_gear.gd": "5ed091ff99bf7575ac67c6f28ea62cfc7db6d61a5216c714fe932c993962664a",
+    "art-tests/expedition/capture_treadmill.gd": "bf03b18ae6df712f4c96085a63aedc931c366e4306ae76b6eb985f051063b60f",
+    "art-tests/expedition/capture_turret.gd": "10d4a9350952329ebdd60a25d14806e91ec58e4f55d3ba6f011974db5b7e2559",
+    "art-tests/expedition/capture_turret_animation.gd": "32c3e2bb34c19a28f73611b6777f32af1c64f21792faee5b35f79178bcfa59bf",
+    "art-tests/expedition/capture_weapon_animation.gd": "b29d6e2d68e660a4f27b00bf318ea5ecd41b7c1dba44d341d76cc20706f9e5ae",
+    "art-tests/expedition/capture_zombie_animation.gd": "e10c53251ad188067c5cd5314ddb7183f4e9b0fd28a9e56916905be97b1b512b",
+    "art-tests/expedition/combat_feedback.gd": "8bab9b1b0f2f14247cb4a8493fc4ee99eb00c3ad1c656da23d3975ad66f1dc24",
+    "art-tests/expedition/compost_panel.gd": "caa10bce7d802dda5de5810320e835e61cc653f35996d80fbe95d1a2a484e4b8",
+    "art-tests/expedition/construction.gd": "e0f5f18ea0709ddd23185a35ec2c5f90ccf8b80090b0c328ab3cb2d10ef5cb22",
+    "art-tests/expedition/construction_menu.gd": "9512f57528e5b624145b4e57ffeaf636e888590674a74c1187d2da348c5fb149",
+    "art-tests/expedition/container_appearance.gd": "674f8370bc74eb124c03590d57339e985baf8fa6f80508f36fee694d53c0c0bd",
+    "art-tests/expedition/container_art_preview.gd": "ecd426a4515b89e6b2f8d60b72a266f2baaba032380c9b0673d223df6714a8a2",
+    "art-tests/expedition/container_art_preview.tscn": "8c9af270f368d1ca3ea708baf7ff5f3a8b74954e565767c4752a66acec2192d5",
+    "art-tests/expedition/container_gates.gd": "0f4ed5a14a6ea3ea3523383af7c0c6a7744c29743b64d5caedb59bc21cc01645",
+    "art-tests/expedition/corridor_art.gd": "986aee8934fd6900d1404357156e9a5cdb6924a90f2cbbb7b3f35bb5478d34d0",
+    "art-tests/expedition/distiller_panel.gd": "35625657ae8ac80d492c0b072c5dc1f950f1cc7db02ee6e336d7ca42c2777754",
+    "art-tests/expedition/drying_panel.gd": "6f0753994147cdb65e38d809641cd0d5ba5c90d22fd1d6f8555eaf3cc02daeff",
+    "art-tests/expedition/electric_kitchen_panel.gd": "222f0563459c422424ace3f874fe529b43822b097624172d6eefc55cdacbf7d2",
+    "art-tests/expedition/equipment_slot.gd": "f70a5b579040c48b28a76876999d68ee4927d79307b504f5ae2e2cf865ea7e3f",
+    "art-tests/expedition/export_home_plan.gd": "64feb86fba5483b398ad56b21f4e691666f3f700aa6f9b16b6523896a536b561",
+    "art-tests/expedition/export_school_layout.gd": "86bccc2717ccd7c6e01d80e51767c0bb8f25be074d8b12e0365f6127996b40f4",
+    "art-tests/expedition/facility_maintenance.gd": "ab56fa5c01a6e4d230ce40c64ca5b75201b08efd36ae7ef42ede1e9c0aa340c0",
+    "art-tests/expedition/facility_menu.gd": "9a3aa09e848ac437861be8898fac4f02f6d25ae591d14eca77f312388add4cdf",
+    "art-tests/expedition/first_floor_art.gd": "f4668377b28738442fedb36baa7d11d4dd1860104e5eb591f3ff2a8a86b187be",
+    "art-tests/expedition/furnace_panel.gd": "6abe907f1bd946751e8f2753c9d797f049f568dd795771c7b4f30fd7b1d68f8d",
+    "art-tests/expedition/gate_work.gd": "913db7619a8bb9168d4884737ca28ca50db4804e9a78c70e80dcc56bae3d8b7d",
+    "art-tests/expedition/gate_work_menu.gd": "e8a5e032d456e70a7275f9f24420fbc41bcd092d793587d85ec027e3600b9ba3",
+    "art-tests/expedition/ground_pickup.gd": "957b51afef6e6f6e6989a4f5ceb01a5e11ce012838b3a6913f36f7426ec0c84b",
+    "art-tests/expedition/health_menu.gd": "090158ee67471908b1773d85339664547e3878f47e8d169ca5145f6cf71c7786",
+    "art-tests/expedition/homestead_production.gd": "a246b9094ed3de324f50c61d21c4dcf4d44e054d3ebddfa23ddb9f6f386de16b",
+    "art-tests/expedition/home_durability.gd": "f16bb883d27fe92813b83d91d2379bdb50ed8085330bab4cc43c360475b69241",
+    "art-tests/expedition/home_merchant.gd": "fe73bff779a1f2cb6382a7ae35f32d45b62348d3b589cb6a40ad255e3c3c0af6",
+    "art-tests/expedition/home_power.gd": "fd714274546fb903782aebd962ad68af6e3a6ff7d9af5bda07e7afd7481fde4a",
+    "art-tests/expedition/home_raid.gd": "56e3b43b58880d2455eb06f9f4e94166a6072fc507cc4888f233645f4d169c0c",
+    "art-tests/expedition/home_repairs.gd": "ac558dbfa64ecda1e624c13e3c244aceff42ebbaa65259e81b8649352e54877a",
+    "art-tests/expedition/home_site.gd": "bf23bb491222b4c8ca3f170d50fa2064a2888c889f9d7098b5b1695448bf5ba4",
+    "art-tests/expedition/hunting.gd": "dcb7ff6cb58a0636bc26536bafd94a26609ea2cac79af8a09dabf3faf4aef520",
+    "art-tests/expedition/hunting_menu.gd": "d15d29d09381124b2d2d35497bb5ea74e447b1d28c51ffbd39196bf70d7342b6",
+    "art-tests/expedition/injury_hud.gd": "1d3ab55f6fb83779e645e8581a27973c8762f14455addb0b2e459e9b4da341b5",
+    "art-tests/expedition/injury_status_button.gd": "abbb1f40f32e146e727873ff6ef3234300c102072d5af0810cfa60eb6a34a06d",
+    "art-tests/expedition/interface.gd": "bd6c3eafd1eb1443d5c5af6b53989b496f9174fd980e88989c8d5fceb7c2dee6",
+    "art-tests/expedition/inventory_surface.gd": "5313d32acba79d162e8bdc74a118bc0043b5207358ebd34a947145ce3c714464",
+    "art-tests/expedition/inventory_test_base.gd": "bab4285863cf70f4cfc18b00e74ea25051a67459381399c53aee5727abad87e7",
+    "art-tests/expedition/items.gd": "8a940c14754885bf1b3f6e63bc69bffde4093e840543ff42d5c819e58f0001de",
+    "art-tests/expedition/item_name_button.gd": "bc3eab2fd172337c38c0f254dac88f3d032450215a6118285189fafa09e9110d",
+    "art-tests/expedition/item_name_picture.gd": "b160ddd85aea9fb4f7608a11acb183abfc2cce2235db092abc8a01beda88cfd2",
+    "art-tests/expedition/item_tooltip.gd": "49dedbd2d531de3272d4232e7bd8993df3b302d1423b59d13d44232695915366",
+    "art-tests/expedition/item_widget.gd": "ef496a39e44069360b7fe6ef48ec3aa1664b3eb314dd08682eaa879e5b6f9aab",
+    "art-tests/expedition/kitchen_panel.gd": "443319f11ca11424983d7f0dad2f667e94e5c79ea711ffe34343ff9f0f647e43",
+    "art-tests/expedition/local_minimap.gd": "7040453257f3acb943591403d542a41c268d83f85a857a59aedf0514a89279c7",
+    "art-tests/expedition/medical_panel.gd": "8ac57c371294144d1aa33e33b7ded088b649575f0ef323bd702d558d94048e78",
+    "art-tests/expedition/mill_panel.gd": "155ad6f660a7597f4ac306e9f5b9eb8944cdb45bdda09baacf422bc4f7020ea9",
+    "art-tests/expedition/pickling_panel.gd": "f62f90059796229e45cdaf27db0093219e54c46dbc0cc199246c137cf0d9f0c1",
+    "art-tests/expedition/power_menu.gd": "92a7a07081b07c7274191eb34bcdc3de80c82ffbe5f02bf0fd7b304b2ed6618e",
+    "art-tests/expedition/prepare_alfalfa_art.gd": "67811fa9b74b653d5d083b5dd2ea3ac7ab1e82e060ad6bd3e4d9d4ba00a5f720",
+    "art-tests/expedition/prepare_armor_art.gd": "6cc62c0d2ef852d498689729313da707e91ebfd091a72fb2660059b80efd5171",
+    "art-tests/expedition/prepare_beds.gd": "7f0cd81ecca7c8924ac04c47dc04fbec49a1c0c8c9bb624e0466fcfb335feecb",
+    "art-tests/expedition/prepare_defense_expansion.gd": "5e76df19235fda94cb98922b0fac31ba3bd6e8fc0e0345b5027686b3a1f4a5b8",
+    "art-tests/expedition/prepare_gate_art.gd": "cca742d13f6777f904bc5a7a4155c9e26caf936ce695e3eccec79c874948622d",
+    "art-tests/expedition/prepare_guitar_icon.gd": "00a34243059401ae36483c2e2f26b3000118e284f6fd369b8b0d42658037bda4",
+    "art-tests/expedition/prepare_hunting_art.gd": "7321264da4876e9b95506acb62887253e5503fd38b7a6730339a076fb4539647",
+    "art-tests/expedition/prepare_meat_art.gd": "9ca0c6f469fbf8f84002fb7235e247f61dd8491386c1e5aa3faa6a6ea4ae114d",
+    "art-tests/expedition/prepare_mushrooms.gd": "0c913c375ebb47ac8a6bf9304f0c77ff6f4b54a4385bc1f00ddf234b4905085f",
+    "art-tests/expedition/prepare_railgun_preview.gd": "3d6f930530ac6122db864e05c9465b1c4e50595638917168c44079457a277e53",
+    "art-tests/expedition/prepare_repair_icon.gd": "61df25dde47afe9d8194f6988d4ac3828c16cdb6ca3e94ac4582fae4306c52ae",
+    "art-tests/expedition/prepare_sandbag.gd": "a3b5e15361f7cb1cfe7b42e9b341e21900ea008fc43e6a291be8f5741410c3f4",
+    "art-tests/expedition/prepare_status_art.gd": "2677bea0eda19c9c2add3e770d564171f832f8577aeb9f90fec835ee757ab4f2",
+    "art-tests/expedition/prepare_stealth_art.gd": "eb7d3d111e80a32b30e8d00bf08182626447245f664e74a7ee1cd243b4b436e7",
+    "art-tests/expedition/prepare_treadmill_art.gd": "be69dddaae11929f0f71bfbd50aae6b9f1372f7d32301d2c5b07d7af829d72b2",
+    "art-tests/expedition/prepare_turret.gd": "d864774a45d3e029965f23cd76a5219a557b9d7d4901dda1c70535916dc0d68f",
+    "art-tests/expedition/prepare_turret_parts.gd": "d2bf1128e26aa83250a38066136e49f42425a1fcb6ef2e435b004f09a831e63f",
+    "art-tests/expedition/prepare_turret_preview.gd": "08e99858e8d70c62149b5f17d2428bf82918ef36d7b5560d5e77b4fde090b47c",
+    "art-tests/expedition/preview.gd": "b844e02d477b5c76e3a62bd0218f47184381a5ec7cf93660d1f3b1b1234c921d",
+    "art-tests/expedition/preview.tscn": "5d1ef5a906444d664e87bbe1918df4b2897b1c89b174eb1fe1335da8d953593a",
+    "art-tests/expedition/prop_calibration.gd": "f738433f099845459d351af32d323006658ec44fb86aa1da6105cddbc4b665c3",
+    "art-tests/expedition/prop_calibration.tscn": "6e421bd9c6f3f31c836c81bc306cea6909ffe1dd5d27c72f2b456c33dc4f6dae",
+    "art-tests/expedition/prop_grounding.gd": "e48e5f8fa4e06893effad63a1e45b5598ce2918a5e63452985443f610b43a573",
+    "art-tests/expedition/raid_enemy.gd": "80fc1b6bfe58672a4e6109da47fa82aaaa44071edb64bd83fbd1e5a8e49a9205",
+    "art-tests/expedition/raid_report_menu.gd": "0436768401d3317e74c3d977635214d3096866d8bcd7361457e79bac771c2ae2",
+    "art-tests/expedition/raid_test.gd": "5fed4b14a750763e512c404b06c623334bc5092bbf5b4872453e75eb97f09c3f",
+    "art-tests/expedition/raid_test.tscn": "1e8c03160aa299ade196f227f07f419fd9c3e5c7e409cb273ca8779523b567da",
+    "art-tests/expedition/railgun_visual.gd": "b733c86f0b79b4a93f3ead43df05dbf51678b973855cfcc40117f1cbb3303369",
+    "art-tests/expedition/recipe_catalog.gd": "1501716918c2cd04583d596491612b4f76c98b08b9e2dfab6772195c1467683d",
+    "art-tests/expedition/render_school_plan.py": "7243fdb346bfb893d1ba9e0f6119646c0a8b65d38b7863d7d193ba0e38eb9052",
+    "art-tests/expedition/repair_menu.gd": "dae249e90e51a7ebe6089bf869c3a01260d271bfc73dba76f8325079ccd0e536",
+    "art-tests/expedition/run.gd": "d73fdb749b46711b18d790f1010c8d488aff7c14934dedb7c3aec34dcbd2c8db",
+    "art-tests/expedition/run.tscn": "4992194bfca351fdccc1c5ed5cb7380d52aaa770544ea1202c14ed6e555e0a08",
+    "art-tests/expedition/save_store.gd": "1113d3f33dcab99027e94713163b1af3e16934179c423d674e34af3d57eab78d",
+    "art-tests/expedition/school.tscn": "81809907ae1979d80c3fcf6fcf4ebe0ce9e7e85f8860416607137c7bc958f390",
+    "art-tests/expedition/school_art.gd": "0d2d6863c13d1d78effd2266a706dcb2d5c9954330e0f10d2c792cc331aeb323",
+    "art-tests/expedition/school_container_types.gd": "ea1e5e7ed6cd047cd95bba863d2224127c40736b3d72d6f4391bcc40e519e803",
+    "art-tests/expedition/school_doors.gd": "0fb2db765f05b934d367c4fca03d3d8d32d39d198021df0897333dabf6d7c87a",
+    "art-tests/expedition/school_layout.gd": "ae56c0981d2f7f3439001d36eeea2d4e7f937529162240cab4cacf23754edf81",
+    "art-tests/expedition/school_preview.gd": "94aa89d24e6cbbfcf59c5249aee1a23cdb0d186ee79613debe0a6a38fcff22dc",
+    "art-tests/expedition/school_preview.tscn": "8b133ac27347174425e56ef1e00db71465707804eff638085a913b5782d21b57",
+    "art-tests/expedition/school_run.gd": "64f57523c599afc81bb1a3101653ae9af989e276ff2fb9d1dfce8280d9285597",
+    "art-tests/expedition/school_visibility.gd": "d313f56f774b1140c00c0fb8e897b1ea1b6464d6bbd74cab0e21fffe0abcbc8e",
+    "art-tests/expedition/school_wall_art.gd": "a3972e5ba9f5459f49367bd5863aca3dd40ee5c47c9e8f59c46a3a61fafbd767",
+    "art-tests/expedition/settings.gd": "5920d75ac490c329b03558118ce4f49b2a617b74e2135fe98bb1aa7f28e6d6f2",
+    "art-tests/expedition/sewing_panel.gd": "d25dd883b678a7c1d653df1108d5c9117a2ff5aaeb9fb1ddcd40095c327fe00f",
+    "art-tests/expedition/sleep_menu.gd": "70fd5ef1edec10d17d491634f421746343b09a1505c3def36f49e78d1175165c",
+    "art-tests/expedition/special_room_art.gd": "a096ab8ce2eadafbc216e5e4a018b8cc9680641efa328b2e6a82407c9bcdc67c",
+    "art-tests/expedition/status_hud.gd": "1b76800aa95ddb632cce02c0fbb9deeb983d236d6bd7701b4692d38598dc42ff",
+    "art-tests/expedition/test_starting_supplies.gd": "306b8f9d6020c4d1cc4b041ddb2053dc238cba86bbd182b8c3916714042382c6",
+    "art-tests/expedition/trade_grid.gd": "d59b9d9ecf1ce9c5203a01b7927c40a72ff0f46c2bb02ca8d1b8665bbbc68ccd",
+    "art-tests/expedition/trade_menu.gd": "7a92852575249c0ec8be1a578c2d0ef8eff88171dea2426886cfdf4c85208fcc",
+    "art-tests/expedition/treadmill.gd": "052976d09d0afef726f223ee4cab9dff0efde609386016deaaaaed5a7d9e2375",
+    "art-tests/expedition/turret_visual.gd": "2ae797d96d8a59fb8e085f268345189a0d87316f165dd2a6611f4ca13bd5332d",
+    "art-tests/expedition/ui_icon.gd": "f84ba73bff7c5cca0d5886885a502200c2b0b3bbd02122928a8278b63ca07f49",
+    "art-tests/expedition/verify.gd": "e8a16c544617c24276a3bbbefaeeb6c46f56b28711ad1144e2902ee42b7be39c",
+    "art-tests/expedition/verify_advanced_batch.gd": "f66adeef5fa936092fdcfe6366d9465761ade93a99b536aee83f90cec231ad20",
+    "art-tests/expedition/verify_alfalfa.gd": "64e2382b39316c4979fd6d0ed07f203936ca6a9880d20e2360d69de1f278ca8d",
+    "art-tests/expedition/verify_armor.gd": "d760d22b39b01ea91da8530f87edc6515bef1122236a1154ec2d07563b222a3b",
+    "art-tests/expedition/verify_armor_equip.gd": "92974d70759e17efe6a863a7e2f2ea15f4fb76949e33c1735845512569e949cf",
+    "art-tests/expedition/verify_beds_sleep.gd": "5239853efa070fd47626298a9b4de0ef1643129c784e55815a65f236ace22816",
+    "art-tests/expedition/verify_bone_compost.gd": "4cbaff872e61ab7bfff13722461b830776d2e2e9780f58a7fe322ca6e07908a7",
+    "art-tests/expedition/verify_brewing.gd": "40054a9d1150f34d0d89d60c6f6543ac048944195031d52b88108119785a7bf4",
+    "art-tests/expedition/verify_character_layout.gd": "e8534fd1accc6ba327e3b42a10fe587850ecc0bc15e99b60d0ffb7e788f34f48",
+    "art-tests/expedition/verify_cold_garden.gd": "cb3645e5823ab048a41a2d091e42dbfe46fc0ad5c3f4fe52e0dffdbd888e6bec",
+    "art-tests/expedition/verify_cold_remedy.gd": "f7ff983bed9c7f89072b2e4c00a43f8a8dee693aed88d66d2badda6fc5dd78bb",
+    "art-tests/expedition/verify_compost.gd": "19c2747c5c5db3029aa23592b88b2666f548867c3fb15758424fc881f520b10e",
+    "art-tests/expedition/verify_construction.gd": "ad4ee1e865f08e07da1fc141d720c21b884732fb1977b9b643dfff19499c593d",
+    "art-tests/expedition/verify_container_collision.gd": "5a7cb3747c8673d33b5f328808a48715594720ed78a03701d9395bf4c7ea61d5",
+    "art-tests/expedition/verify_container_open_session.gd": "5cf8a14824e30e9c27d3ada34d9db273d752755a0c55c8bbc8ff27df03620167",
+    "art-tests/expedition/verify_container_types.gd": "68f94e9e48a80dee7f4130fcca59df45d53decef3f61f77ade1649da32fdff43",
+    "art-tests/expedition/verify_corridor_art.gd": "ec9e2cfebb54c9a8bf2b9cf072a036ce95c350ef4ce38e1b1dbec39b882c9486",
+    "art-tests/expedition/verify_defense_expansion.gd": "bb9d2c26f646cc8acd78a1cdc725a45cfb3fc771a1a66eaa10d5d932b4562813",
+    "art-tests/expedition/verify_defense_permissions.gd": "fd0326cd7f0e2d3665e6c417eee744bb3a87a84b6669faca62d0074d4ed09f1f",
+    "art-tests/expedition/verify_doors_visibility.gd": "d6e9e452db1b4d6bc22bfa49fd469467cd8397555fc5683ddd9f67a9fad8fc1f",
+    "art-tests/expedition/verify_door_squeeze.gd": "225cab32f0ebe39dd07a66336fb27a616542fd8411327fad839794128f355adb",
+    "art-tests/expedition/verify_door_ui_revision.gd": "b57bfc4f1f5dbf634967a4efa6268889a057620958964278e6c24c80bb5f2a1a",
+    "art-tests/expedition/verify_feedback.gd": "596986e22164a210be3b81ac263566e461499adcd1bf6eae4b73541963aa7741",
+    "art-tests/expedition/verify_field_tools.gd": "e55e61970d291d77b824c20b6c7d40203a67d17211ef78c62dbe4a68fb39160a",
+    "art-tests/expedition/verify_first_floor_art.gd": "3126685ae799e5a8ae73fcbe589b9e5fa959caac4c0c892095300477f1a2246b",
+    "art-tests/expedition/verify_food_expansion.gd": "4a4df842d46a0ce4cba576b51ee02888bf1562ffc87b2573328bb1367a9e7f23",
+    "art-tests/expedition/verify_forty_pack.gd": "0571d630162a8d254462cd44a9adfaf16adcd11b3d9935fcd962248c11c90e9b",
+    "art-tests/expedition/verify_gardening.gd": "ed119be0a40831b4921640f97f7449ef9b32a4f6095f7095f34090fcb90d8884",
+    "art-tests/expedition/verify_garlic.gd": "13192efc0e6556abf02497527fcde819c0a8d03df8d084b7aeeb8f7474924c5b",
+    "art-tests/expedition/verify_gate_work.gd": "f8f26de02c81c432c5468be824d7fbdb3ac685bb36a70da06d4e4d7f1b103f7f",
+    "art-tests/expedition/verify_generator.gd": "d23db86b42cf8ff197ec7e4be97f48a5e09876af3985e22cbf3947caeb6a9d41",
+    "art-tests/expedition/verify_grain_chain.gd": "c29935cb7f0147aeb82377203963b2426c1b320d00bf3aa1631c84f94015af26",
+    "art-tests/expedition/verify_ground_loot.gd": "e1519a9514deda529f616f114d0f3ac6d29649492ad25a79a07602a0a7a27eb9",
+    "art-tests/expedition/verify_guitar.gd": "05989434326dbc2b3ea486701e6eb9869e5d2aaf7d49b836975dc7e3aca8a0b9",
+    "art-tests/expedition/verify_gut_illness.gd": "e6e3e9a6ea3819ccb58ea213d20f5491600ed43093d2363f7f99f8893d0a0769",
+    "art-tests/expedition/verify_hit_stun.gd": "43d2c454e0865e76654caf532b4db123b9ee6d40f6e1321d47263225b53ef07d",
+    "art-tests/expedition/verify_home.gd": "65140b58b8226517f46bbe3b0439c8ce8558b3723c23ef29850ad4c0309b05e0",
+    "art-tests/expedition/verify_home_appearance.gd": "88024e04701023bc70a35d5ad7b9576362963f95bc1160ecf50c1fcb3b9dc47b",
+    "art-tests/expedition/verify_home_durability.gd": "c44521b7cc21226047c59d9f43e16b7f065718f37a3c34a3676360e89a45bfcf",
+    "art-tests/expedition/verify_home_layout_v2.gd": "4cf710c2d8efde75b5466b60abb9945e7694904bdf3b76c14bb4782c2c30b4af",
+    "art-tests/expedition/verify_home_layout_v3.gd": "32ec44cddd3755dcc3e9f0f8e223b86530432f145f727292e2fc51b951838ca3",
+    "art-tests/expedition/verify_home_levels.gd": "a90d7bfeb94083460f24e464113869557d5aa397a68c6616b6ad82b27e4cb821",
+    "art-tests/expedition/verify_home_power.gd": "2c9c86c859505aceab12f6eff70958f06754acfe2a1b6147ae67d2872d0c2178",
+    "art-tests/expedition/verify_home_raid.gd": "caf784b8946f5a6468d60d0fe386424642f063b001c2d3ba4e99a5899dd2c624",
+    "art-tests/expedition/verify_hunting.gd": "1d9e2e69e1c123f40ccbb75827080edcbcf6f01c47e288fc6c2b3a1706b47619",
+    "art-tests/expedition/verify_injuries.gd": "1028de40d903ab31619417474512c6decbff034b647836128618924a945d2556",
+    "art-tests/expedition/verify_inventory.gd": "410dc4b7fafcf413eaf641ff8856b53dc70814554fa68b38b763ff41f3748984",
+    "art-tests/expedition/verify_inventory_pause.gd": "4778461ef2b406f761b0409c43edce10e838d44c7693d779f8e68f031eecca1f",
+    "art-tests/expedition/verify_item_colors.gd": "cd0210ae2714eb96a9816fcf3397d6f5404c88d1171c05698390afda122f43d2",
+    "art-tests/expedition/verify_large_battery.gd": "18687e0ab9fc86a9805b22756fbab98c25ab514c19a3af41f799975d37cc2c0d",
+    "art-tests/expedition/verify_large_generator.gd": "db0efd3b0a3228b05194f66eeab625d79dfe38227de2df3227991e3ea85a5af9",
+    "art-tests/expedition/verify_local_map_crafting.gd": "6f555c37bb44d3bd889dde0e6ecbe5b0e34a60cdf8d28c1658b09c15a4b2181b",
+    "art-tests/expedition/verify_maintenance.gd": "0ec92073d41da1813e23cde5d4b75cfe8eb42f417f2c405b85b1c0e65cae131a",
+    "art-tests/expedition/verify_meat_food.gd": "7fafbb60ca74dbfdc712b27fb41768356386b1b371b19f5915538586718a2a02",
+    "art-tests/expedition/verify_medical_chain.gd": "3bef816103e4426e6079da6c8dffa8c8b1325fed77203a8ea3680dfcf1ffae89",
+    "art-tests/expedition/verify_melee_contact.gd": "676b78d27d90648c6e493473c4a25f6eca38c0d66a1a73429e699229c2598b2e",
+    "art-tests/expedition/verify_mushrooms.gd": "a7f97fc9ba7efe8163f4083b9e6bf5e45a1d8815fc8c48335eec61d4bba2820d",
+    "art-tests/expedition/verify_pixel_camera.gd": "f57708e42c1502814c64149f5ce6379b5be72c7bc5cbe45cdb8680f5d9e263af",
+    "art-tests/expedition/verify_preserved_food.gd": "0d8bf04cccdefa0abff49bd08fa3e67a28babff83c8d69b6a7e79253888ae92f",
+    "art-tests/expedition/verify_prop_calibration.gd": "836373dbbca8f4e425cc520f9fe0fd9be26565d59bba1acdbb2fac8d294c6230",
+    "art-tests/expedition/verify_raid_batches.gd": "22136f46c175f2b24ec60d4521651fbc16fee89a81bc40e79c0f93cce7b1b865",
+    "art-tests/expedition/verify_raid_entry.gd": "a4e660b73334a9355aead30afe5675c390370617bec48ea8b1cd8579c9b05e52",
+    "art-tests/expedition/verify_raid_floors.gd": "2721ed4518b007bae6c8ebfde871ecda328e9edbdc78e9b7110ca720573dec30",
+    "art-tests/expedition/verify_raid_interaction.gd": "95e2605ca91065aa6f56aa5d927038ebbd724dc22a88e6a344d08806736543a0",
+    "art-tests/expedition/verify_raid_obstacles.gd": "050e1a92fc610973e64d60569640bdf7d417f92e0d4e721ddec234d9a25e17b4",
+    "art-tests/expedition/verify_raid_retarget.gd": "6b50eaff4274f99c9a0deb4fd726aec39ad7e17ed36ce425b11f0d9a7dd256e4",
+    "art-tests/expedition/verify_raw_fuel.gd": "e50dd8c4605c632dcab9fb9a3715aca7872bba784e3ad0cfb22aec7fe8407759",
+    "art-tests/expedition/verify_recipe_switch.gd": "7a274e76b39f052d057599f77733767329800e37402b1f39bef0f85c85bfbed1",
+    "art-tests/expedition/verify_recipe_ui.gd": "6bf89de23a39068cb8c2f3d23aa50c82569a83ec7d927a2d6f6e9072feba011c",
+    "art-tests/expedition/verify_repairs_report.gd": "464ba6174e7163d5ab8d0184858719c744fee45cd488a861abde7fc1d4a4fb23",
+    "art-tests/expedition/verify_run_boundaries.gd": "86f1ef066d8a0d34e91760d34a3d2856ec007cb8005cd30d63f16bd2e87713b1",
+    "art-tests/expedition/verify_sandbag.gd": "b65eeea4b4c3fcf2b02bd71911c6f669f5beee5b84c5762702ae63057496a380",
+    "art-tests/expedition/verify_school.gd": "ddbcc63435aaaeadcd6bea7a9be1426c342d393358b1bfc26df3f50555609538",
+    "art-tests/expedition/verify_school_art.gd": "09ef6e42e1341ecedcd364a0cf7d06f907dcaabfe3d0cc07a08beeead4072f09",
+    "art-tests/expedition/verify_school_design.gd": "b20139ffd3b358aec52efe0909c40b7501091d252d6fadeb3d615e742b159564",
+    "art-tests/expedition/verify_sewing.gd": "32b4059469c3b6c582345368a0993835a31305b2ffb50125a72cd18e3eb24a44",
+    "art-tests/expedition/verify_shortcuts.gd": "28817878c52f9e0a79125820fb01d6400001d33d77e99b2d24a744f82ea186ab",
+    "art-tests/expedition/verify_special_medicine.gd": "8ea5ddd3a1037e8e1741c1a96ddb54873b53fac20e025780a4d180226e879b6a",
+    "art-tests/expedition/verify_special_room_art.gd": "08641ccc5edb3d6907e4d019fb4d6348f52f7226d3395e9a011fea2f892c246a",
+    "art-tests/expedition/verify_split.gd": "4afc2dba27b37392ae9e53520923d857478e4c4d712377a52c7add97ea9c9679",
+    "art-tests/expedition/verify_stack_caps.gd": "268e5447a1339a870606d3fbc4e53846f4c25e2ed48479d78e1a5f7ed9fb0078",
+    "art-tests/expedition/verify_standby_worker.gd": "2f1a7d66c3f449c205398581b7e5cf8fe56c24cca32a5ae6cd1d7a5e706fa948",
+    "art-tests/expedition/verify_staples.gd": "a7672f3c4b05cf903b3595e40bd54c414bb42d528216cf5f869b7602f4c53452",
+    "art-tests/expedition/verify_starting_supplies.gd": "7042f77c6578b652c59cee954c0cd14f32c46727d2ca937f4472f7c766480db8",
+    "art-tests/expedition/verify_status_batch.gd": "b85cce04a84d610869f16595dcfe0b5f71e2906d9de78ece0684c3795b9e6015",
+    "art-tests/expedition/verify_stealth_gear.gd": "0d30eefc0367f778b36dc0965e2898a5d7a60023d28a563001caa81bf21a6dbf",
+    "art-tests/expedition/verify_storage_grid.gd": "7e8799a9e47cd063134002049f2306f8536c692dd9a0027a8f60b32f43b86a0a",
+    "art-tests/expedition/verify_survival_loop.gd": "c1bcedba61473f5da651ebded7973492cdc053e49dc1209033c4a7d8260fe94c",
+    "art-tests/expedition/verify_target_memory.gd": "b8614c0fb9b9df3127b8fb71ef1d75fc4ddb9383115aa072ce6d84b57a266d08",
+    "art-tests/expedition/verify_tool_backpack.gd": "0ed37eeb677dfc5c286bab55454f5028857224a678ca63a1cfdd2f083afcf3bf",
+    "art-tests/expedition/verify_trade_layout.gd": "3b1263a2e1abef01acffec19a2f087ad7ff1e06d37e081b86526208a015a6abc",
+    "art-tests/expedition/verify_trade_slice.gd": "cd53779f0a6667196a590b723ac4c84d653497cfbb453d118928b84b20de22e3",
+    "art-tests/expedition/verify_treadmill.gd": "993ad14a6fc5794b27757443a19da1fefa6f9dc7ddb8c9b83f7246f66aa0e7a5",
+    "art-tests/expedition/verify_turret.gd": "28c040bcdc55fdee07f82c52018a0d908bb3253f5f66a4926762ea3a958ddff0",
+    "art-tests/expedition/verify_ui.gd": "afcf55dd34b84d81fa718e152e0f1c913f980e850a427f4649f29f5db51fc8e5",
+    "art-tests/expedition/verify_wall_minimap.gd": "0564f372d19ee86517fa0e70ff771746dfc596a68ec61479e906251be1c2717e",
+    "art-tests/expedition/verify_water_fuel.gd": "80760f609cfb18d6e148512df59987da1ff14589812629c6bcc13c9485f105fc",
+    "art-tests/expedition/verify_weapon_art.gd": "b52acd7b82eb49954f7ccdaab0f3159b908d708eca1a6ae73a678aac1a9c7cac",
+    "art-tests/expedition/verify_weapon_fx.gd": "aaae76c652dc6cd7185d95d1994eaf00ce4bb46849cea452d9aea5819cc88324",
+    "art-tests/expedition/verify_zombie_types.gd": "48e44e4e0a4eb1fa8fb30d3426f53dfe466be028caacce6be81745f80f8cb9fb",
+    "art-tests/expedition/weapon_art_preview.gd": "f84edb2343cf28670eb326f05cad1a62b961219f83626e1f2fb1638503f8b013",
+    "art-tests/expedition/weapon_art_preview.tscn": "7d46c97c209064062c7984dac1bbd20a29e77e036acf96ac055882b2ddba7dab",
+    "art-tests/expedition/weapon_combat_preview.gd": "399497f3a5ed68047450b5e6aafa24f59d57602ee017e95ea712045bdde4418e",
+    "art-tests/expedition/weapon_combat_preview.tscn": "f46a5a4379e26bb004f7db3df04e11632094a00005438b5b85ffc3ca7fd167e1",
+    "art-tests/expedition/well_panel.gd": "3e920eefc986fa0cf43e9229ddd6d31b0ba75633df27573ed7955953d3869f74",
+    "art-tests/expedition/workbench_panel.gd": "95009823e287d6d34eab32e092b06a2450373d8fdf4a3da752ee56cd632e9f4a",
+    "art-tests/expedition/work_input.gd": "593d27abdbf865f5c1e1eab1086dff865eb3883d681e9d77863b82a595bcd6e9",
+    "art-tests/expedition/world_drops.gd": "8a2f709096d4c2595d37092ea156c961f0a11bc66c6538d6f99c76ee5298a54a",
+    "art-tests/expedition/zombie_art_preview.gd": "c58f69be446e9e13eb902ea699f8b0377fcf405ba7881c51510d2ceb10265e37",
+    "art-tests/expedition/zombie_art_preview.tscn": "242e28540906365ec4f864bdc3052f3d78c236baed0d9d79d10b2f8c93a93a57",
+    "art-tests/pixelsprite/import_zombie_exports.py": "929cd1d4b2d7e39fe790f59c8c03e66d8dd207fc65b8620311a715df9aa8a7d0",
+    "art-tests/pixelsprite/prepare_survivor.py": "dcc9aef7aa4a99e3a5dff583641af3c1f8170c8d8a1ad6782f2a44db543d3d19",
+    "art-tests/pixelsprite/prepare_weapon.py": "1d2c22cec9d9bf5dae6e8379703d17088c7fd3802755dcb2f4a89bfc4a5d3895",
+    "art-tests/pixelsprite/prepare_zombie_variants.py": "6b04c80f7b9b8940d7735e226a7eb0844f2b16efc9326783a410e8c2194edaa7",
+    "art-tests/pixelsprite/survivor-transfer-records.json": "590a2d4f2e927ba65ee678669ec055199579a1562a1f424aa510988e734f2c63",
+    "art-tests/pixelsprite/weapon-source-hashes.json": "a7ecea7a9d795a4a46347a112ad404d96a08d6debf9c40d2de56e95657d3bdaa",
+    "art-tests/saves/run.json": "8a3681f4accd368fadc9bf1a522c2ffdd1ec871b66343973924635e26656af0c",
+    "art-tests/systems/background_order.gd": "8aed4909beb2c79e255c867f922703007fd215ba07b9313aa082b89fb0e6f521",
+    "art-tests/systems/electric_order.gd": "07431da3055b8e3d5fc00b0a70a1d67e04caa8fb93c3a33c8d23d8e75d99846a",
+    "art-tests/systems/energy_grid.gd": "d45b45cc504de31a607061ecb53b1fac5dbe30c8db25f8e4ff75fac5cfb54beb",
+    "art-tests/systems/home_defense_state.gd": "523b0e8c34a4ff23f429807bbcdd514d8a9d7df575eb3254f24f187b5206b166",
+    "art-tests/systems/injury_state.gd": "f0863de30e15ad4ffb6cacbe854ccc86c46820d0abc43a0f3831f8616040ccfc",
+    "art-tests/systems/kitchen_order.gd": "896c5c578ba08ed3c52cd4cb12e5f65b22342b305ba04be3b0792b73d1835bc2",
+    "art-tests/systems/plant_state.gd": "9b26d2bfee102b7cf423c54c89277cb60c231bb693ce360298eb1be55133611b",
+    "art-tests/systems/raid_schedule.gd": "e8db893a1164ce02a78ed8f9a970e79bced19a89d58ab05ed43082843f439295",
+    "art-tests/systems/survival.gd": "d08deb5f3031eb85bb87b3155ec8d31da9288adafb07161589d272687f230447",
+    "art-tests/systems/trade_transaction.gd": "b0aa1d427a3509a944d736e2395cb8dac2cf029362ae4dfd45a3917e42303e4d",
+    "art-tests/systems/verify_defense_foundation.gd": "9ff1dca3c63e34afadfb92baa835083293adbcc3cbe60cfccdc6925c45c46858",
+    "art-tests/systems/verify_integration.gd": "e3b7b680752d1346b5aff9cc67259c33da46b64a4589beaa297c5bc038a80036",
+    "art-tests/systems/verify_material_loop.gd": "c28c78c2a2787f9e655f4d0a3580135b6f837ee923be046304bd368d4d9a190b",
+    "art-tests/systems/verify_systems.gd": "39ba1f1ce6a4c3a62bea47464d66eb217556c415e15451140cde4982c1a7488e",
+    "art-tests/systems/well_order.gd": "fe4529747716610cf447843cfe2281c752701af237cf1636723a145dd8367dba",
+    "art-tests/systems/work_order.gd": "809f7cf6f0109d61b563857cdb73c9baa61abf15fbb800a67382e4eceee06bf6",
+    "art-tests/reference/zombie-redesign/attack-preview.gd": "7c62de1926cd7d79c988cee8d02c879bd574262efad1349e7cc1054fce91a32f",
+    "art-tests/reference/zombie-redesign/attack-preview.tscn": "23333949d866485ae4ef70fef7964f264716da3544762223e40e4d14c548fe73",
+    "art-tests/reference/zombie-redesign/compare.gd": "391f940f9f855396c93d60a0207b08c23b3247b00866d1e7a565deec9fad57f5",
+    "art-tests/reference/zombie-redesign/compare.tscn": "7f0f2c55bac240b32850039c08a2bbdbc98e27f88a2ba75686a3a469beba96ad",
+    "art-tests/reference/zombie-redesign/occlusion-preview.gd": "6e5859eb8b345caac7571a201f50f23ed6bff0975621afcf2c8619275a85a25b",
+    "art-tests/reference/zombie-redesign/occlusion-preview.tscn": "e135d813fd1fc335a830d603dbfca32f7ec777d4a96861906016fb71c742c673",
+    "art-tests/reference/zombie-redesign/prepare_attack.py": "8811b9f4d07220e2acc4351839a0cf3ef3096b0f00478de201646341cd55bdfb",
+    "art-tests/reference/zombie-redesign/prepare_walk.py": "b733182bc1c8d62d577e19f6c253eeafa8ec60b4d50e212051f69dd8d0b485d0",
+    "art-tests/reference/zombie-redesign/split_sheet.py": "566de38223c70b60352ea59542ec02f709d21382045a17c69985299dcea5bad1",
+    "art-tests/reference/zombie-redesign/verify_walk.gd": "1c2015183655034c43ebafb3fda7aa0c9a7d885bafb37feef54425d7e6c97476",
+    "art-tests/reference/zombie-redesign/walk-preview.gd": "7da19c7b6445e72cb088eb3da17663004d6bc0e5ca1d8fa5724e350ef2fd0845",
+    "art-tests/reference/zombie-redesign/walk-preview.tscn": "0af7725449b234879c0950fa0d447c4202c8aa3567e481182bbb5005a5e95c32",
+    "art-tests/reference/zombie-variants/source-hashes.json": "717b55156e7a8e5a43b0838088363f151f94b93d2aa4576327a2eb26746376fe",
+    "art-tests/pixelsprite/survivor-activities/manifest.json": "80558b7d01a989dbcc37fd74166d2c9e0879f46422d64ecccdfc6787c27794e4",
+    "art-tests/pixelsprite/survivor-axe/selection.json": "3f96d74338dd41f033c5c3a0b8cabeb98345961663cc4f3462b5fcdfc0b06bdb",
+    "art-tests/pixelsprite/survivor-club/manifest.json": "846e45801995acd77f1b9fbcd81e500e644f14d5e206b2848e13c5b6bd02b1e9",
+    "art-tests/pixelsprite/survivor-club-raw/selection.json": "1157941c3100478963f8ff1cb82a2d12d0155dc700cbd606f0140380a278c5be",
+    "art-tests/pixelsprite/survivor-idle/manifest.json": "2d98c061ac0ee89a7d402e7a666b35fcb54d692f8a34a80395533547b8c409b2",
+    "art-tests/pixelsprite/survivor-knife/selection.json": "9df0cb7fe8715c79bbdf8740a3be7f4e5b8cf890a4add7fc0c9ebc15966af0ab",
+    "art-tests/pixelsprite/zombie-attack/manifest.json": "ef8895312eec53b2df89c980da66fcd801c24b5d018e4500004167b9a697acbb",
+    "art-tests/pixelsprite/zombie-brute/selection.json": "0df78e7f161070e9d4d7f3b8f693e64603592ea0830296ff29feea60fba5bc1c",
+    "art-tests/pixelsprite/zombie-brute-raw/hashes.json": "559fd3b0c2b5202bc3210b08a04bff1c1e4dc4b7809a0c301591e4e7a2a5e978",
+    "art-tests/pixelsprite/zombie-swift/selection.json": "ba392613a9ee589f5cea84550142439cd52a798b5d1144b3535c46ef58d6722b",
+    "art-tests/pixelsprite/zombie-swift-raw/hashes.json": "db36bf5813f4dc170714aba820e5a311a87d2e0d8f80dac31dd5bb310bb0e20a",
+    "art-tests/pixelsprite/zombie-walk/manifest.json": "65f69a6ff268cc215319f8528004b7efd9075f91283cceafdbf1637dbea6eee9",
+    "art-tests/expedition/art/prepare_assets.py": "6e4400235cd6b727d833780e9a26facdaa5a04668231411f4460cfc1b2a4510e",
+    "art-tests/expedition/data/armor_salvage.json": "66023a7cbb6da39218a35d65ce46d08683972c999786655c4e9d7426c9fee6eb",
+    "art-tests/expedition/data/brewing_recipes.json": "38efd4b53aece1837924c5da3a7ef3d143f284c2b8b8b4d8885b7a38085fffa2",
+    "art-tests/expedition/data/butcher_recipes.json": "03b08f2ef220d914b336be053f0973eb8a0578c9255448e8e7e4a294ab9bd5d9",
+    "art-tests/expedition/data/compost_recipes.json": "23cb095b41984ad9ef992e16a3c84cfed9990413bd918cd4c766def0277034e6",
+    "art-tests/expedition/data/container_gate_rules.json": "2d6f2762c2eebe6091071a587470ef9d448f9290532dec4c23d2c8624a9f2b96",
+    "art-tests/expedition/data/crop_catalog.json": "7ff852078a6b5cc7cb8800b60012ceb7c6e838d7f14799601dc4f0c99ba6b794",
+    "art-tests/expedition/data/distiller_recipes.json": "435127a504e4cc8b45867f581c7977087475e203d72d20ef0661faa4390eb324",
+    "art-tests/expedition/data/drying_recipes.json": "2c95f1b1b8acfdce54de81aa83f91c77d3d9ae255b6f9d3e6431a1854c8dad31",
+    "art-tests/expedition/data/gate_builds.json": "e9848ab41dc6045f85975e0e32616d098cc7fda8dd6a32efb6aadc97f004b49a",
+    "art-tests/expedition/data/grow_lamp.json": "582e32562b94524002343386ca4360a170bd95c17b8e069a2f6e71c8a00282f8",
+    "art-tests/expedition/data/homestead_builds.json": "5d903f6a100a433107ea91b6c6e515e96188e865baf38760d1bb683241ba68b6",
+    "art-tests/expedition/data/home_defense_rules.json": "1f14e1f12fd07c028386ea6e7aede92a6775fcaddd167aa169d2e4dfe0e3ff4c",
+    "art-tests/expedition/data/home_merchant.json": "18eb5bf11d2721f1481c08dbda4d42489155bbf375ef0410a3f342cfd6138bf3",
+    "art-tests/expedition/data/hunting_animals.json": "a0e206c227574e3022f0d32a3be8f730694410c9b5fe86e3b8a28365c1aaa6d6",
+    "art-tests/expedition/data/items.json": "f33c42a9e7df5c657db3d33b1c85c3be37f9c9ff5e3e7ca3d1a18bb3af842c41",
+    "art-tests/expedition/data/item_quality.json": "7a6c944e636287a88417d1bf9c0c7a52a94cd365801a764c02cf247878038c3e",
+    "art-tests/expedition/data/kitchen_recipes.json": "8708312f20bed2edfe36b52c1d8addc4e6dfc6cc1ca5f89e45d3a49b4cbe7ce2",
+    "art-tests/expedition/data/medical_recipes.json": "af12873362386e7acfc49d5271787896e0786586c13e9b7f22f6f459d1b33715",
+    "art-tests/expedition/data/mill_recipes.json": "e5a00c41d72d2e055ccb3975e672553120b2aab2b36aa3a1464a5b4496645feb",
+    "art-tests/expedition/data/pickling_recipes.json": "084060e9885df5a8a65e6f1376e5830c0b0cafa4f8b2ef6587494d7954f2b263",
+    "art-tests/expedition/data/school_ground_loot.json": "0cf0aa9dcc20957980e7dccd990dfbd3dd553a98ae60b761eaba15b2f5b97ad2",
+    "art-tests/expedition/data/sewing_recipes.json": "6e8ba35fe908cded2434f0f56964076bd519cc530699425d7b4f46cc215ca1e4",
+    "art-tests/expedition/data/storage_builds.json": "af6b210a48dd8b69085f652a2e38b34899b405e76eece894421967323a0c4e9c",
+    "art-tests/expedition/data/test_starting_supplies.json": "c06b20ae511ebee0f8586b1db68c78b5628050f3b5e01dc588777923fc7a8cf7",
+    "art-tests/expedition/data/workbench_recipes.json": "2cd545fa8b65fd2dd5ccb49eee7205ebc0c140ce89d5f0657895eb59410bdab3",
+    "art-tests/expedition/art/combat/anchors.json": "34ab4b4232d65e9c2f26ed253ae83d650745579fdc5f92a7e398da3f6512e31e",
+    "art-tests/expedition/art/combat/prepare.py": "1bf6c452bb7577b11f75570491053cbeac2356f2676416237fa4f7b6a33cabc0",
+    "art-tests/expedition/art/home/advanced-manifest-v1.json": "6379c76f620184b57b6a1b9f641dc6d6271ce5b75a98cda64bcd062d1ba71e65",
+    "art-tests/expedition/art/home/advanced-prompts-v1.json": "a4df75a754da3272e3569111b81a6cd53e294ab9f7cc931bbf403faa7860eb7c",
+    "art-tests/expedition/art/home/alfalfa-manifest-v1.json": "55351e61591932e6bf001f33845c61cd20af1b48813d82095590eb67e7dd8e63",
+    "art-tests/expedition/art/home/armor-manifest-v1.json": "bb8dbdf14d92513326d181aa0cc0e9afc2a6f2011b1d44f1a1db423075c2f4bb",
+    "art-tests/expedition/art/home/beds-manifest-v1.json": "63250abb63b19c31f712626ba42df1d90c43950c9d568c456be8750c05454ff0",
+    "art-tests/expedition/art/home/brewer-manifest-v1.json": "c256cf90db3a27a9c556b4562172700178062857b7030ce810b409ec6872a8e2",
+    "art-tests/expedition/art/home/cold-garden-manifest-v1.json": "9390a86a31238bd43de67823dc5f25a26f8831e60a5ed5f3dc708a0d43335fab",
+    "art-tests/expedition/art/home/cold-garden-prompts-v1.json": "6ac6bbaf54ffbd9f241dbb0f0f3897f1afe3190c85916a465fc7544ab66892bf",
+    "art-tests/expedition/art/home/composter-manifest-v1.json": "4a253098eedc0075d68a0bef1f63359fdb8cb7e52cfc4ce09d7e0234935715ca",
+    "art-tests/expedition/art/home/defense-expansion-manifest-v1.json": "56e2f0387b46869ae08a088343a63b773c1bf5552cbad4266c25e6c319b47341",
+    "art-tests/expedition/art/home/farm-assets-manifest-v1.json": "085289cd028d7117558e04758a1977f4339d27104de015f8b0f1ecf3090986a9",
+    "art-tests/expedition/art/home/farm-assets-prompts-v1.json": "722510d03176ac900ae2b02bd4a7a55d1e522aac5abc0669d266c83d2a9851a9",
+    "art-tests/expedition/art/home/field-tools-manifest-v1.json": "99f1331ee01c90fc7e1a91357b716ddc58ec4853c40d2e721ea15a89280376ff",
+    "art-tests/expedition/art/home/field-tools-prompts-v1.json": "0c072210494a11d91a1f2137ff0b36ab28375865e0c5342597aeffd71f26d0e0",
+    "art-tests/expedition/art/home/food-expansion-manifest-v1.json": "e11943801e1b7bc80463a3443e7089f8e3f496a3c14db7dd3905d63a35c9fa6a",
+    "art-tests/expedition/art/home/food-expansion-prompt-v1.json": "05223fc117428f348e044c8953ddb24c404d7fee8f8bd8dc25c90bf1a8c15fa1",
+    "art-tests/expedition/art/home/garlic-manifest-v1.json": "5b23a13e47a1e50349629865624348b3f9714814774978b05b5047e75b76c99d",
+    "art-tests/expedition/art/home/garlic-prompt-v1.json": "16ef4e931cc6589f5bf19e735f6582e561fc564345ac27597783ac7c87a88c30",
+    "art-tests/expedition/art/home/generator-manifest-v1.json": "2bee2a7e269986a3d4097112c7fec2faa43f81f353f4027fa7d05cd75c3dfd44",
+    "art-tests/expedition/art/home/generator-prompt-v1.json": "97fca17af303f36539483814c7e4d29b028af29406274a5b8a5f1809622f9778",
+    "art-tests/expedition/art/home/grain-chain-manifest-v1.json": "828d655d560f58cb8bd28c0ad6ca26aa132a178373e2d90e3b98da8edf5bffca",
+    "art-tests/expedition/art/home/grain-chain-prompt-v1.json": "ee13e3a2f60a63114c59efe42902f185b8838c434bd04da6becd5f247c69b019",
+    "art-tests/expedition/art/home/guitar-manifest-v1.json": "3c2092575608f9935a61c3dec4d9ef9635ad4743d86f40a1a6e34935b5d3bd02",
+    "art-tests/expedition/art/home/gut-manifest-v1.json": "830414ca3d2d2006982a2d243e32712ec3040af3f42368947a7865733b9d641f",
+    "art-tests/expedition/art/home/gut-prompt-v1.json": "eebc0b0fff2e4f85a09ca5b96296c120629ec139de916fa285e49cb8735c3c3f",
+    "art-tests/expedition/art/home/herbal-decoction-manifest-v1.json": "e1cf6f8606d177dd4dce4a7859de2a582e6d0124db8093305af28a8884bcb99f",
+    "art-tests/expedition/art/home/hunting-manifest-v1.json": "7252fed61cf34d4854c508ac1401dbc22408c449a744f7ecdd962819a4e9d08b",
+    "art-tests/expedition/art/home/injury-manifest-v1.json": "237d5a6ba356005b46066b17266f63aa7ed1bd4ae989538286d8dbfe663f1158",
+    "art-tests/expedition/art/home/injury-prompt-v1.json": "1ea6be23812a5efa99ba46fdb748feedba1de625d1c974a16fdf777cf040bb9a",
+    "art-tests/expedition/art/home/large-battery-manifest-v1.json": "4d6d8491b15e9e858165c7e7c44dc7616e93e719ca29c27cc9d72d8bda383df2",
+    "art-tests/expedition/art/home/large-battery-manifest-v2.json": "a3d00c2c47ba9a1e7fba74ca30d7869c1fc7280a6bce2f00d2297fc4906ac3ee",
+    "art-tests/expedition/art/home/large-battery-prompt-v1.json": "6ae61e5d5fec432c210f5b1e962cf6359ef30a6af522e020f238a05e9ca236bc",
+    "art-tests/expedition/art/home/large-battery-prompt-v2.json": "7b5d971e7bd255160c894719262b8ba08f4c22cf4c5596f50456472723d4fcf1",
+    "art-tests/expedition/art/home/large-generator-manifest-v1.json": "a62b9ea21a37554e2f3879731ec8224c032ef04cc539c019478ac91e48eee90b",
+    "art-tests/expedition/art/home/large-generator-prompt-v1.json": "fc0c889d2e1a43219935774204fa022fb47f452037986dfecb8172f9622279bd",
+    "art-tests/expedition/art/home/meat-food-manifest-v1.json": "0cf64548a5a80bb055729ba38e1882ae8ac6cee079c7c05cce43a1d29937a60f",
+    "art-tests/expedition/art/home/mushroom-manifest-v1.json": "2f7f6cd0e924208247d1cc0da142f6fbb20f87a10f9354a654b6d7fa4a927b76",
+    "art-tests/expedition/art/home/power-manifest-v1.json": "27e87c6e7580c7170512daa32c872c129534ed10abdafaa2a006a3cc4541f283",
+    "art-tests/expedition/art/home/power-prompts-v1.json": "b03c14978b88b8c356618d28b78dff39ef25460549a9a982a0919591f20882ab",
+    "art-tests/expedition/art/home/preserved-food-manifest-v1.json": "19b8f7e18eb319784335c85c45a4df9ffec73cee4d8a8acbeae8c1aac8c32324",
+    "art-tests/expedition/art/home/sewing-manifest-v1.json": "38315820326c0b09dccb5854ddf983674e63ea6b715a60e42250457dd0f93353",
+    "art-tests/expedition/art/home/sewing-prompts-v1.json": "971e09c5722b0253c85ce4f029f44e40b86b1411036075e33982a5e4f3b8aa52",
+    "art-tests/expedition/art/home/solar-family-manifest-v1.json": "4c2359249ba1441aa1579720e0612345b3df551b2f78b102d93d0ec6f2de0958",
+    "art-tests/expedition/art/home/solar-family-manifest-v3.json": "99b82082d7e8e2efd3210c7bbd6e41f5e42d466e1c2e1de93a76cfc6a9583ce2",
+    "art-tests/expedition/art/home/solar-family-prompts-v1.json": "a67556c5adfca3c05d0bf58c45824dfe32b161f8dd32f2206a5e7a47f0d2f7d4",
+    "art-tests/expedition/art/home/solar-family-prompts-v3.json": "aa786f74cbc5887f3e604e4e55f96f032fbf43d090da4a6011637d6a1418cc4a",
+    "art-tests/expedition/art/home/solar-manifest-v2.json": "4ec6c0d6a2a06d53d3a41457abc76009afdca6a2517cc948e43629c07b48bed2",
+    "art-tests/expedition/art/home/solar-prompt-v2.json": "6f726c75e82e6a7f37762dea46d7c9ce7fc0d4c85802236113c791ad62176af9",
+    "art-tests/expedition/art/home/staples-manifest-v1.json": "dec2ad76f724122f3a5ed033f7a0e4bf40e6ab836aebfd75ec4daf302e011f82",
+    "art-tests/expedition/art/home/staples-prompt-v1.json": "6f962ecea5e15eefb7442d5e72a30123981882219d5b1bc7b9679fd37ae10325",
+    "art-tests/expedition/art/home/status-assets-manifest-v1.json": "612c415245bad1c8e9034ad503be1509fde17d54644cde9c33e8fdabc7540c73",
+    "art-tests/expedition/art/home/stealth-manifest-v1.json": "45e781628e3bd3688647553c2d993fdac3371daf7179ce8772b53a8fce24e1ee",
+    "art-tests/expedition/art/home/storage-art-manifest-v1.json": "b6294703c3058c60b8e9c8d2c86fbc30205a11774138f3e622900ef5afd19751",
+    "art-tests/expedition/art/home/trade-manifest-v1.json": "3ee67f2ba90b50d0333700a680c780bf4c9d1d30ae20f0da80e1f5e62d5b4fe0",
+    "art-tests/expedition/art/home/trade-prompts-v1.json": "8284d43a29df4c999f643237861740dfcd42b6b190969f4cfbc9934d8f38099b",
+    "art-tests/expedition/art/home/treadmill-manifest-v1.json": "a6e8e32ad796e0851a9834b226cff2e10e88b842d58f0062a8ba4d6d02a1ba08",
+    "art-tests/expedition/art/home/water-fuel-manifest-v1.json": "8e1bfbc1fc7fb620d179e8a4846b04c39da44b4c82ae4b7c7485cfe408c385a9",
+    "art-tests/expedition/art/home/water-fuel-prompts-v1.json": "4e29833d75aa411c99b9ef0f770d7b6c94a903414554fdf6bdc2e4fe85ee377b",
+    "art-tests/expedition/art/medical/manifest-v1.json": "318fc566698038d4c6c4dd1edf84dd2e0768745c487d3bcfb665e14f00e4fd76",
+    "art-tests/expedition/art/medical/prompts-v1.json": "64781bc2dd2220a99aac443a67aac38773b09a83644dc450abab625a8b4e1207",
+    "art-tests/expedition/art/medical-chain/manifest-v1.json": "6bfc106787fb07541367d04d8b2139a95ebe38de82884e90048c89621bc4224f",
+    "art-tests/expedition/art/school/container-pairs-hashes.json": "faed5de206a1bc81d1478863e6182a53544bcbcacfc704d743e43ff218432295",
+    "art-tests/expedition/art/school/container-pairs-normalization.json": "674b6ee8cc4b50d55ca191d635c7201b8629ba71f65ff30c792ba198e3de3124",
+    "art-tests/expedition/art/school/prepare_container_pairs.py": "ee64a54598b078d5cbd719b37abe5bff1e7b5e3f5ed231674851471db2f52421",
+    "art-tests/expedition/art/source/courtyard-fence-manifest-v1.json": "5d018f0170689880624f742cc5108e5990e3c20eb1a3534e0837b97c3567d9a9",
+    "art-tests/expedition/art/source/courtyard-fence-prompt-v1.json": "db83772f717b035d814eb2d0a80d305f01e10166897cb1b14507851de45d90a9",
+    "art-tests/expedition/art/source/home-assets-v1.json": "6d0d15edc79c0cb20e7c5b88e4ab8b64992275ca9c23f58a229b3cbe1cb56a8e",
+    "art-tests/expedition/art/source/home-prompts-v1.json": "202df435f5b9ad6beda127d35e76e61a3d8b8c6463873258e60d73bcbdd257ae",
+    "art-tests/expedition/art/source/home-v5-manifest.json": "a740deefaad0df768c6df02588d26be01d8a8fb12336c0e986d44d73e85bed2b",
+    "art-tests/expedition/art/source/home-v5-prompts.json": "b9ef0a59965d63430dc799cb16dad5943ac987924174163f485507ffd2193879",
+    "art-tests/expedition/art/source/material-atlas-v1.json": "a0ea9bccacf5bd27fd6c41e119ff064d379a3a1c5b9549e3085db38a6a4700a9",
+    "art-tests/expedition/art/source/production-assets-v1.json": "f200882757c0b56809875c6e37852b903a62dea3b659018e3c37b6576204055e",
+    "art-tests/expedition/art/source/production-prompts-v1.json": "b2f5a3d27c72fba64d251eb1e8c7814a586ade30f041b2718a332554a5563e30",
+    "game/scenes/demo_3q.tscn": "2a200215413e04a7d57ccec3e30429f7df7c426fce46130fb9a2d37140f53dd9",
+    "game/scenes/demo_topdown.tscn": "6a80f7525d8803c3295bbccb56357f0744c3411d04654aa08e750a5d7b5635e7",
+    "game/scenes/main.tscn": "b412e653e24c515e234dc307973db8f54ee2104598adecdfe15455319d09f593",
+    "game/scripts/demo_3q.gd": "b98606619d31e85e2f2615c3cc7716c32e7fe5ef0d8818fbf96f5ded5bee1f33",
+    "game/scripts/demo_topdown.gd": "620b4e5e4b5de41ff6985e4073d176f220792e17744731db0eff01c92fdafce1",
+    "game/scripts/tools/gen_demos.gd": "d0cac834da5b0f695178a9c5d9a39a80236e893364d5c720eb1504b6f972f5ab",
+    "game/scripts/tools/shot.gd": "0da9e3b0c7ea7d9555ec4b8797e9804ffb6d1c183825fb35be4ec8d7a5d4c6f1",
+    "tools/check_rule_docs.py": "87cef512ffe8ea6332d47010a4a4c8e8dac0ffcb44fd48bf327fbae187f6d5eb",
+    "tools/fetch_godot.py": "1d5ea32131fdf1ce1edfd1a8b1d56d0d568679cc7984139c623296d62fadb1db",
+    "tools/render_home_plan.py": "5f5e2b1be7cf85513ffa142258d3831a9e1d217265d27f9aaade595d81c63673",
+    "tools/render_home_plan_v2.py": "ce872417f4b9f7a951d25c634cabdf5279d66f8407c90fc8f2427c4a6e527fec",
+    "tools/render_home_plan_v3.py": "f2c5c5389555c54d2344e8e3a08bb455f86e87926230591932930d6db2e4a338",
+    "tools/production/export_advanced.py": "87fe621efdd795c003d7039f2c6aa1c72c4964a5d0443b735a0eafac5fb64741",
+    "tools/production/export_alfalfa.py": "7d66f916f786975a0fa5d8d484f7dda1ecbd7627b2f71ac1dfdf79a1311a3df6",
+    "tools/production/export_armor_recipes.py": "a43ff0880b6badec7f95a982d58bfa8707e623ad098c2a886f865757534e7b72",
+    "tools/production/export_bone_compost.py": "30d9b68d1377bb7f4e5da5f90d15a57bca908adca3f2d49085daaf678afda2c8",
+    "tools/production/export_brewing.py": "07b6bee8e2d612a6ab3bd603e968a71d751a589598815d1094c8f178119c7a5b",
+    "tools/production/export_cold_garden.py": "0c2ea08911ade7067db4e97fa2fd5948b3d09eec916cf0e6e47cd720d27dfd99",
+    "tools/production/export_compost.py": "918eb1a4ee232edd3a3b828a2291ddb848adc7dc0634eee433d7a486a4057931",
+    "tools/production/export_field_tools.py": "258586bbd65f9c818188b2994dc80e7c6355253f41ec756b348771261999f94e",
+    "tools/production/export_food_expansion.py": "1b3e9ed585bc0d49ba7cb0ea3aab99fd3bec1114b590c0866368ac67733aba39",
+    "tools/production/export_garlic.py": "8a02e02d6db4b62ebdd29ce5db6c028bd0f6eac27cfc63865fa2ad49319c4dd5",
+    "tools/production/export_grain_chain.py": "81f12bb881962d241964f56731904c37831f925e9341ce94ecca31b355b8bffd",
+    "tools/production/export_herbal_decoction.py": "aa210f7d4bcc8210abc0c1c4f66d5582347f9e06ad8edc5de39da3169ef6cf6f",
+    "tools/production/export_hunting.py": "816e94198635e426d7b3ce7b5124fe30cd079985e7abb38ac2c1a5323fc5e297",
+    "tools/production/export_meat_food.py": "d77fe598621e425ff79e8c780b6c1e66016e40f59e25b39a3a52b823a6a37046",
+    "tools/production/export_medical_chain.py": "91fa659b7942591e5e448f3dcc3d9bcc614eed66675f64c9dab0df227a38abe6",
+    "tools/production/export_power.py": "6811628ba359ceca562e25346c8f69a08d0ad29fcc939a9e1a2b977882c1b21f",
+    "tools/production/export_preserved_food.py": "fee5fa51b0883f0cca8f4a7109b1cf17740e8f3a586f0026af08433fb37cd6e0",
+    "tools/production/export_recipes.py": "72193d4a1c4f40119071313234c3b14040d80c6a3cb6d761de8303658641e7e3",
+    "tools/production/export_sewing.py": "c662125f9953caea7ea7d79c9847a8d20f0b24ac02f6ccbbaecda1d20e076c92",
+    "tools/production/export_staples.py": "2ace665f7e2ed0133f368c30eddd6d15db4f070e1e3ee96c3c9dee5171663773",
+    "tools/production/export_trade_slice.py": "7cb0fb3cf5c1b8e3fcdc8c9f7f8ee90923494682682658927be03c81c609b5fc",
+    "tools/runtime/appdata/Godot/editor_settings-4.7.tres": "3ef93ad7a5e67248e4d7009a069b5f6aec6feaf211c7458b117529c9b0db7059",
+    "tools/checkpoints/home-before/home_site-before-layout-review.gd": "df4acff746f905019f357922d8c5482046bc8beac37c0abbe0f4bb11d21d9838",
+    "tools/checkpoints/home-before/interface.gd": "046b9d7a328825e1718f91b35f471d1064f2340ad0761183feb09b1901d6eafb",
+    "tools/checkpoints/home-before/run.gd": "ccc8aa684e7ae19c868be81d57294bc20386e6c1293b2e611cb40941a281f16b",
+    "tools/checkpoints/home-before/school_run.gd": "cf75501a7cfebedf72bab92b04670765770153fa4995f3f976d253a207e440b3",
+    "tools/checkpoints/home-before/status_hud.gd": "460fb8319f2904e9283109f89d8b240e50fd4996af1d8d41fce83474a4e8a29e",
+    "tools/checkpoints/home-before/workbench_panel.gd": "c33c7e3222d29d3ca71afaa56fe1908ef0fba8aafc03454b11c3f4bc72265c1c",
+    "tools/checkpoints/home-before-three-levels/home_site.gd": "5a8f4f31eb5614e9c4b656dd66e2b8db56a8159d1ce810a1e9c81127ca5b797f",
+    "tools/checkpoints/home-before-three-levels/interface.gd": "04e6b553b06c823f4c6988bdd6790f76f02171ceee3fd652b3390d7c6ac5c5b0",
+    "tools/checkpoints/home-before-three-levels/status_hud.gd": "7e04b3750b54659be96aafed1be3464f9c1fcbca446a83e20e5b37d7ee8049ea",
+    "tools/checkpoints/home-before-three-levels/workbench_panel.gd": "a8dee4d726fea7566d50103c3352e05aa77b3a91f9ca67091537e56f440fb0a4",
+    "tools/checkpoints/home-before-v5/home_site.gd": "5c8bbac4b639d5cd3c04b8fee955b45644be4429d7b98efaeb2add809673cc45",
+    "tools/checkpoints/home-before-v5/interface.gd": "9d923ff934ce08ac69f018b80c85dc18d5f70e87a32116460096bd6949f3ae4c",
+    "tools/checkpoints/home-before-v5/status_hud.gd": "266c491f5e7c785a38638fc6705d14db99bb2804a60f2ba90f5bff0bed77e2e5",
+    "tools/checkpoints/home-before-v5/workbench_panel.gd": "db81f5514d8c6977256ffa9f2d37228ede3c7c49e68b8e9cab884399a36a30d7",
+    "tools/checkpoints/home-v2-before-expansion/home_site.gd": "e7885e16758436a48540127ab6f39fef33a392791912247894fb064d9efa44c7",
+    "tools/checkpoints/home-v2-before-expansion/workbench_panel.gd": "b5924438c5c351b47023d4e414a410d2b045fa218eb549a2cedbea278b7ec807",
+    "tools/checkpoints/ui-before-local-map/home_site.gd": "e74b005475b5b9f2880f4b2e0e77feade96eb3bbacdbf07d3867df2673bc36b6",
+    "tools/checkpoints/ui-before-local-map/interface.gd": "e656b5c2e0feae4802e835f118ed69d1d0e6a205a8ec29fa63e63ec1559207db",
+    "tools/checkpoints/ui-before-local-map/items.json": "77c9da78edfbc6a5f2bba1ab743f3a5767e0a9e195d6d78dcce86ba26cba899e",
+    "tools/checkpoints/ui-before-local-map/status_hud.gd": "3a8e4cbbcb0e4d5f6a2c38b7afee57b13d9bdf7563bec429ed2075297a90ea9b",
+    "tools/checkpoints/ui-before-local-map/workbench_panel.gd": "5167f5465d119f7f27f499b9d92aa4ee8f3bf92bb3105e90dcbafa4d3aa26aa5"
+  },
+  "link_updates": [
+    "docs/人物状态系统设计.md",
+    "docs/参考游戏调研.md",
+    "docs/家园建造参数.md",
+    "docs/家园设施清单.md",
+    "docs/开发状态.md",
+    "docs/文档冲突与待定清单.md",
+    "docs/文档索引.md",
+    "docs/物品与交互设计.md",
+    "docs/物品统一目录.md",
+    "docs/疾病与伤口设计.md",
+    "docs/精力与工作设计.md",
+    "docs/道具与装备表.md"
+  ],
+  "q_disposition": {
+    "retained": [
+      "Q01",
+      "Q03",
+      "Q07",
+      "Q08",
+      "Q10",
+      "Q11",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19"
+    ],
+    "deferred": [
+      "Q06",
+      "Q20",
+      "Q21",
+      "Q22"
+    ],
+    "merged": {
+      "Q04": "Q10"
+    },
+    "resolved": [
+      "Q02",
+      "Q05",
+      "Q09",
+      "Q12"
+    ],
+    "evidence": "原文/docs/文档冲突与待定清单.md"
+  },
+  "readable_archive_views": [
+    "归档文件/开发状态-收口前.md",
+    "归档文件/未决队列-收口前.md"
+  ],
+  "result": {
+    "top_level_markdown_before": 73,
+    "top_level_markdown_after": 35,
+    "archived": 38,
+    "entry_files": [
+      "docs/文档索引.md",
+      "docs/开发状态.md",
+      "docs/文档冲突与待定清单.md"
+    ],
+    "validation": "迁移验证.json",
+    "rules_check": "规则检查.json",
+    "gameplay_changed": false
+  },
+  "current_entry_hashes": {
+    "AGENTS.md": "0d956055e0740b3ed2ad94541b763be64a7d5126144f700f0e2f4703d016c19b",
+    "README.md": "40f76c138321c660c0de92c9957cea71ac834665b42e0d4a7c07cacd6efe9548",
+    "docs/文档索引.md": "06fa5ecd9b86b419d2ebb48893d090decef0a954e626dbc631db96353c5ce451",
+    "docs/开发状态.md": "8bfc4bffc5f13685962528933b605393a210d2b7bbee5b22d2468be10f5a53c6",
+    "docs/文档冲突与待定清单.md": "0652ddbe6ae76a30b1bbc1dd3e6c2d00be91f3944cb8d62949f9e6b5c7d53557"
+  }
+}

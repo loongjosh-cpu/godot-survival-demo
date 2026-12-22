@@ -1,0 +1,48 @@
+{
+  "status": "First-day trading remains a test convenience; user approved five basic seed varieties on 2026-11-12. Later visit cycle remains prototype.",
+  "first_day": 1,
+  "first_day_arrival_hour": 8,
+  "interval_days": 6,
+  "arrival_hour": 10,
+  "departure_hour": 20,
+  "budget": 300,
+  "buy_factor": 0.7,
+  "sell_factor": 1.2,
+  "accepted": [
+    "wristwatch",
+    "commemorative_coin",
+    "camera",
+    "gold",
+    "canteen"
+  ],
+  "stock": {
+    "medicine": 2,
+    "bandage": 4,
+    "electronics": 2,
+    "filter_module": 1,
+    "seeds": 5,
+    "water": 4,
+    "canteen": 0,
+    "cabbage_seeds": 3,
+    "carrot_seeds": 3,
+    "cucumber_seeds": 3,
+    "tomato_seeds": 3
+  },
+  "values": {
+    "wristwatch": 45,
+    "commemorative_coin": 25,
+    "camera": 70,
+    "gold": 6,
+    "medicine": 30,
+    "bandage": 6,
+    "electronics": 15,
+    "filter_module": 18,
+    "seeds": 3,
+    "water": 3,
+    "canteen": 12,
+    "cabbage_seeds": 3,
+    "carrot_seeds": 3,
+    "cucumber_seeds": 3,
+    "tomato_seeds": 3
+  }
+}

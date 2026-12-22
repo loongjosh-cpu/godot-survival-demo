@@ -1,0 +1,17 @@
+{
+  "preimages": 78,
+  "archived_files": 38,
+  "active_root_markdown": 35,
+  "active_markdown": 38,
+  "links_checked_files": 80,
+  "broken_links": [],
+  "preimage_hash_errors": [],
+  "rule_prose_changes_except_links": [],
+  "source_files_unchanged": 536,
+  "source_mutations": [],
+  "old_queue_rows": 21,
+  "unmapped_q": [],
+  "new_queue_rows": 17,
+  "new_q_not_retained": [],
+  "passed": true
+}

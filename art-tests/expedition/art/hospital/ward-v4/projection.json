@@ -1,0 +1,14 @@
+{
+  "camera_elevation_degrees": 30,
+  "projection": "screen_y=world_y*0.5-height*sqrt(3)/2",
+  "physical_mattress_length": 72,
+  "physical_width": 36,
+  "frame_height": 13,
+  "mattress_top_height": 18,
+  "headboard_height": 28,
+  "canvas_world": [
+    48,
+    66
+  ],
+  "notes": "Calibrated against existing horizontal sprite top-plane/front-face ratio; collision footprints remain unchanged."
+}

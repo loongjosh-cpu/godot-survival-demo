@@ -1,0 +1,24 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				24,
+				27
+			],
+			"runtime": "res://expedition/art/home/grow-lamp-small-runtime-v2.png",
+			"sha256": "bda94d4c074bd0b6288a8924829a46a4cd225914b68ab07171ea8c70e8efe311"
+		},
+		{
+			"body": [
+				24,
+				18
+			],
+			"runtime": "res://expedition/art/home/grow-lamp-strong-runtime-v2.png",
+			"sha256": "ff6bee143da37868d2779a85dfe4e502de0bbde68a672d21572a0344dba853b3"
+		}
+	],
+	"processing": "inspected crop split .42, alpha .38, tight crop nearest fit24x28 padding4",
+	"sha256": "0ebf309897edb3bd5231bf5cf379f376f6458a6d0b6e9a7acaa89c33b0590951",
+	"source": "res://expedition/art/home/grow-lamps-source-v2.png"
+}

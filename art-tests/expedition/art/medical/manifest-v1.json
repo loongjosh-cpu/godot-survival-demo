@@ -1,0 +1,23 @@
+[
+  {
+    "id": "painkiller",
+    "source": "art-tests\\expedition\\art\\medical\\painkiller-source-v1.png",
+    "runtime": "art-tests\\expedition\\art\\icons\\painkiller.png",
+    "c_source": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-31682d9d-15c9-4497-9189-14dc7c062890.png",
+    "sha256": "12fdc3f867f11ceea9a0db126e268308a74bfaa6ce1065a43235bebbd3b1b5b8"
+  },
+  {
+    "id": "strong_painkiller",
+    "source": "art-tests\\expedition\\art\\medical\\strong_painkiller-source-v1.png",
+    "runtime": "art-tests\\expedition\\art\\icons\\strong_painkiller.png",
+    "c_source": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-e26d7103-7326-4dcd-9cf0-93185820c38f.png",
+    "sha256": "6a95579cfff20b07fc22d51a499b5a97141040b561a151aad931c079d95db7f9"
+  },
+  {
+    "id": "stimulant",
+    "source": "art-tests\\expedition\\art\\medical\\stimulant-source-v1.png",
+    "runtime": "art-tests\\expedition\\art\\icons\\stimulant.png",
+    "c_source": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-2998990b-5c4c-468d-9288-c556b5247d56.png",
+    "sha256": "6d7c9f95a32f6239e9dc84904ef9d41d22f8c96e6d8a124d3a9b735949a66786"
+  }
+]

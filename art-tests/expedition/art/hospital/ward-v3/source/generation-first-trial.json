@@ -1,0 +1,278 @@
+{
+  "bed-vertical": {
+    "prompt_id": "844086d0-0b97-47a0-9d86-2109b2ea8698",
+    "seconds": 43.91,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.28,
+          "strength_clip": 0.28
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture asset, single hospital bed aligned VERTICALLY with pillow at the TOP and footboard at the BOTTOM, muted teal folded blanket and warm white pillow, old gray green steel frame and safety side rails, four small dark caster wheels, high slightly overhead orthographic RPG view, preserve vertical alignment and complete frame, convincing steel and cloth material, warm gray and muted sage palette, fine coherent pixel clusters, soft upper left light, isolated entire object on plain warm ivory background, no people"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "room, floor, person, diagonal layout, isometric diamond, cropped object, flat vector icon, thick black outlines, text, watermark, extra furniture, glossy plastic, harsh shadows"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20112830,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.48
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "ward/bed-vertical"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "bed-vertical-structure.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "46, 3653",
+      "49, 4941",
+      "50, 5747",
+      "50, 7177",
+      "51, 7250",
+      "52, 7289",
+      "53, 7292",
+      "53, 7293",
+      "54, 7296",
+      "54, 7297",
+      "54, 7301",
+      "55, 7301",
+      "55, 7301",
+      "55, 7301",
+      "55, 7327",
+      "57, 7335",
+      "57, 7335",
+      "58, 7337",
+      "58, 7337",
+      "57, 7357",
+      "58, 7343",
+      "59, 3375"
+    ]
+  },
+  "medicine-bank": {
+    "prompt_id": "3e52ead3-8eb0-4e0a-b599-0507d74e9dd5",
+    "seconds": 31.41,
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.28,
+          "strength_clip": 0.28
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture asset, one long connected bank of THREE hospital medicine storage units arranged along NORTH SOUTH vertical axis, viewed from high slightly overhead orthographic RIGHT SIDE, long pale gray sage steel top surfaces on LEFT and narrow glazed medicine doors on RIGHT, small bottles behind glass, continuous steel plinth, coherent long storage bank, preserve the vertical layout and three sections, convincing steel and cloth material, warm gray and muted sage palette, fine coherent pixel clusters, soft upper left light, isolated entire object on plain warm ivory background, no people"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "room, floor, person, diagonal layout, isometric diamond, cropped object, flat vector icon, thick black outlines, text, watermark, extra furniture, glossy plastic, harsh shadows"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20112931,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.52
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "ward/medicine-bank"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "medicine-bank-structure.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "59, 3375",
+      "56, 5039",
+      "56, 7411",
+      "56, 7421",
+      "57, 7361",
+      "60, 7361",
+      "59, 7363",
+      "61, 7354",
+      "62, 7340",
+      "60, 7340",
+      "62, 7344",
+      "61, 7344",
+      "61, 7352",
+      "61, 7353",
+      "61, 7355",
+      "57, 3355"
+    ]
+  }
+}

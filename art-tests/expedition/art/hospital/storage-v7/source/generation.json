@@ -1,0 +1,391 @@
+{
+  "hardcase": {
+    "seconds": 25.24,
+    "prompt_id": "221f47d1-fb98-4890-8c01-c87fbd200721",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.38,
+          "strength_clip": 0.38
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture sprite, single closed portable hard equipment case, horizontal long body, sage gray green metal and matte ivory lid, dark carry handle, two small steel latches on front, subtle material wear and realistic seams, no logo or cross or text, slightly elevated orthographic camera thirty degrees above ground, whole object on plain warm ivory background, coherent fine metal and upholstery pixel clusters, subtle wear, soft upper left light, whole isolated object on uniform warm ivory background, follow reference proportions exactly, intricately shaded hand-painted pixel art, rich small coherent pixel clusters, brushed metal grain, small frame screws and inset panel seams, natural local edge wear, detailed material surfaces"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "top down plan view, diagonal isometric diamond, perspective vanishing point, room, floor, extra objects, person, text, watermark, wooden crate, blood, exaggerated scratches, glossy 3D render, blurry, flat vector icon"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20116601,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.55
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "surgery/hardcase"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "hardcase-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "47, 3094",
+      "50, 4670",
+      "51, 5574",
+      "51, 7334",
+      "53, 7314",
+      "55, 7346",
+      "56, 7346",
+      "59, 7346",
+      "61, 7378",
+      "60, 7345",
+      "61, 7345",
+      "62, 7345",
+      "61, 2891"
+    ]
+  },
+  "hvac-unit": {
+    "seconds": 18.93,
+    "prompt_id": "8ce50674-f429-4bac-ba45-66cfca9a838e",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.38,
+          "strength_clip": 0.38
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture sprite, one old hospital outdoor industrial ventilation condenser unit, north south long axis, exactly TWO circular fan grilles on its TOP, round top fans appear as shortened ellipses, pale sage gray steel body, dark ventilation louvers on near front face, convincing mechanical frame and small bolts, slightly elevated orthographic camera thirty degrees above ground, complete single unit with margin, coherent fine metal and upholstery pixel clusters, subtle wear, soft upper left light, whole isolated object on uniform warm ivory background, follow reference proportions exactly, intricately shaded hand-painted pixel art, rich small coherent pixel clusters, brushed metal grain, small frame screws and inset panel seams, natural local edge wear, detailed material surfaces"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "top down plan view, diagonal isometric diamond, perspective vanishing point, room, floor, extra objects, person, text, watermark, wooden crate, blood, exaggerated scratches, glossy 3D render, blurry, flat vector icon"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20116702,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.55
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "surgery/hvac-unit"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "hvac-unit-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "56, 2891",
+      "55, 4555",
+      "56, 7361",
+      "58, 7391",
+      "63, 7294",
+      "65, 7294",
+      "66, 7290",
+      "68, 7292",
+      "67, 7365",
+      "58, 2789"
+    ]
+  },
+  "carton": {
+    "seconds": 16.79,
+    "prompt_id": "c064857d-0c04-49b9-b4ea-7d54cddf19a5",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.38,
+          "strength_clip": 0.38
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture sprite, one sealed corrugated cardboard medical supply carton, wide horizontal box, warm desaturated brown fiber texture, closed top flaps sealed with pale packing tape, small blank shipping label on front, gently worn corners, realistic folded cardboard construction, slightly elevated orthographic camera thirty degrees above ground, whole object with margin, no text or logo, coherent fine metal and upholstery pixel clusters, subtle wear, soft upper left light, whole isolated object on uniform warm ivory background, follow reference proportions exactly, intricately shaded hand-painted pixel art, rich small coherent pixel clusters, brushed metal grain, small frame screws and inset panel seams, natural local edge wear, detailed material surfaces"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "top down plan view, diagonal isometric diamond, perspective vanishing point, room, floor, extra objects, person, text, watermark, wooden crate, blood, exaggerated scratches, glossy 3D render, blurry, flat vector icon"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20116803,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.55
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "surgery/carton"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "carton-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "57, 2789",
+      "58, 4453",
+      "58, 7378",
+      "59, 7411",
+      "69, 7321",
+      "69, 7321",
+      "70, 7321",
+      "69, 7289",
+      "58, 2715"
+    ]
+  }
+}

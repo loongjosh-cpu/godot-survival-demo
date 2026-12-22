@@ -1,0 +1,18 @@
+{
+  "molotov": {
+    "range_cells": 6.0,
+    "windup": 0.4,
+    "flight": 0.3,
+    "action": 0.4,
+    "linger": 6.0,
+    "uses": 1.0
+  },
+  "extinguisher": {
+    "range_cells": 3.0,
+    "windup": 0.2,
+    "flight": 0.0,
+    "action": 0.5,
+    "linger": 0.0,
+    "uses": 3.0
+  }
+}

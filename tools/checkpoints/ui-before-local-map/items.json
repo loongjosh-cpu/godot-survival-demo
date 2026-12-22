@@ -1,0 +1,376 @@
+{
+  "wood": {
+    "name": "木材",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 10,
+    "icon": 0,
+    "description": "基础木质材料，可在制造台加工为木板。",
+    "tier": 0
+  },
+  "iron": {
+    "name": "铁料",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 10,
+    "icon": 1,
+    "description": "回收铁料，可在制造台加工为铁皮或紧固件。",
+    "tier": 0
+  },
+  "gold": {
+    "name": "贵金属",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "icon": 2,
+    "description": "稀缺贵金属，用于高级电子组装；交易系统尚未开放。",
+    "tier": 0
+  },
+  "paper": {
+    "name": "纸张",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 20,
+    "icon": 3,
+    "description": "纸质材料。引火与包装用途待接入。",
+    "tier": 0
+  },
+  "thread": {
+    "name": "丝线",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 20,
+    "icon": 4,
+    "description": "缝制材料。修补与陷阱用途待接入。",
+    "tier": 0
+  },
+  "cloth": {
+    "name": "布料",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 10,
+    "icon": 5,
+    "description": "纺织材料。医疗与装备配方待接入。",
+    "tier": 0
+  },
+  "parts": {
+    "name": "机械零件",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 10,
+    "icon": 6,
+    "description": "机械零件，用于制造台的机械组件组装。",
+    "tier": 0
+  },
+  "electronics": {
+    "name": "电子元件",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "icon": 7,
+    "description": "高级电子材料，用于控制板与电源组件，也可在制造台加工。",
+    "tier": 2
+  },
+  "can": {
+    "name": "罐头",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 8,
+    "description": "即食罐头。补充饱腹，精力消耗降低30%，持续108游戏分钟。不恢复体力。",
+    "tier": 0
+  },
+  "ration": {
+    "name": "干粮",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 9,
+    "description": "便携干粮。补充饱腹，精力消耗降低30%，持续108游戏分钟。不恢复体力。",
+    "tier": 0
+  },
+  "bandage": {
+    "name": "绷带",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 10,
+    "description": "基础医疗用品。恢复25生命。",
+    "tier": 0
+  },
+  "medicine": {
+    "name": "药品",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 11,
+    "description": "医疗药品。恢复50生命。",
+    "tier": 0
+  },
+  "seeds": {
+    "name": "种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 10,
+    "icon": 12,
+    "description": "种植材料。种植系统待接入。",
+    "tier": 0
+  },
+  "knife": {
+    "name": "短刀",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 1,
+    "icon": 13,
+    "description": "轻巧近战武器，单体攻击，命中暴露较低。",
+    "tier": 0
+  },
+  "club": {
+    "name": "棍棒",
+    "size": [
+      1,
+      3
+    ],
+    "stack": 1,
+    "icon": 14,
+    "description": "近战武器，单体攻击，击退较强。",
+    "tier": 0
+  },
+  "axe": {
+    "name": "消防斧",
+    "size": [
+      2,
+      3
+    ],
+    "stack": 1,
+    "icon": 15,
+    "description": "重型近战武器，可攻击少量多个目标。",
+    "tier": 0
+  },
+  "copper": {
+    "name": "铜料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 10,
+    "tier": 0,
+    "icon": 0,
+    "description": "电气加工用基础材料。"
+  },
+  "rubber": {
+    "name": "橡胶",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 10,
+    "tier": 0,
+    "icon": 0,
+    "description": "密封与胶料加工用基础材料。"
+  },
+  "plastic": {
+    "name": "塑料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 10,
+    "tier": 0,
+    "icon": 0,
+    "description": "组件外壳与容器用基础材料。"
+  },
+  "glass": {
+    "name": "玻璃",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 10,
+    "tier": 0,
+    "icon": 0,
+    "description": "照明与种植设施用基础材料。"
+  },
+  "plank": {
+    "name": "木板",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 10,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级木质加工材料。"
+  },
+  "sheet": {
+    "name": "铁皮",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 5,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级金属加工材料。"
+  },
+  "fasteners": {
+    "name": "紧固件",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 20,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级连接材料。"
+  },
+  "wire": {
+    "name": "铜导线",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 10,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级电气连接材料。"
+  },
+  "rope": {
+    "name": "绳索",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 5,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级纤维加工材料。"
+  },
+  "clean_cloth": {
+    "name": "清洁布",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 10,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级医疗与过滤材料。"
+  },
+  "adhesive": {
+    "name": "胶料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级粘接材料。"
+  },
+  "charcoal": {
+    "name": "木炭",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 10,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级燃料，每份提供10热值。"
+  },
+  "mechanical_module": {
+    "name": "机械组件",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级机械组装材料。"
+  },
+  "controller": {
+    "name": "控制板",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级电子控制材料。"
+  },
+  "power_module": {
+    "name": "电源组件",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 2,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级蓄电材料。"
+  },
+  "filter_module": {
+    "name": "过滤组件",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级过滤材料；用于后续净水设施，当前可制造和收纳。"
+  },
+  "reinforced_plate": {
+    "name": "加固板",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级防御材料；由木板、铁皮和紧固件组装。"
+  },
+  "water": {
+    "name": "饮用水",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 3,
+    "tier": -1,
+    "icon": 0,
+    "description": "恢复40饮水。不恢复体力；饮水归零会持续失去生命。"
+  }
+}

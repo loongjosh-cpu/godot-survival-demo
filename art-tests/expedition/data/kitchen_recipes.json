@@ -1,0 +1,637 @@
+[
+  {
+    "id": "FOOD-001",
+    "name": "熟食",
+    "inputs": {
+      "potato": 2
+    },
+    "outputs": {
+      "cooked_meal": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "vegetables": 2
+  },
+  {
+    "id": "FOOD-003",
+    "name": "土豆饼",
+    "inputs": {
+      "potato": 2
+    },
+    "outputs": {
+      "potato_cake": 1
+    },
+    "minutes": 10,
+    "energy": 2
+  },
+  {
+    "id": "WATER-001",
+    "name": "烧开净水",
+    "inputs": {
+      "raw_water": 5
+    },
+    "outputs": {
+      "water": 5
+    },
+    "minutes": 10,
+    "energy": 2
+  },
+  {
+    "id": "MAT-006",
+    "name": "清洁布",
+    "inputs": {
+      "cloth": 2,
+      "raw_water": 1
+    },
+    "outputs": {
+      "clean_cloth": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "approval": "用户确认数量修订及厨房煮洗；净水可替代，优先生水"
+  },
+  {
+    "id": "FOOD-005",
+    "name": "番茄炖菜",
+    "inputs": {
+      "tomato": 2,
+      "raw_water": 1
+    },
+    "outputs": {
+      "tomato_stew": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": false,
+    "electric_wh": 100,
+    "heat": 3,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "FOOD-007",
+    "name": "蔬菜沙拉",
+    "inputs": {
+      "tomato": 1,
+      "cabbage": 1,
+      "carrot": 1
+    },
+    "outputs": {
+      "salad": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": true,
+    "electric_wh": 0,
+    "heat": 0,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "FOOD-026",
+    "name": "西瓜汁",
+    "inputs": {
+      "watermelon": 1
+    },
+    "outputs": {
+      "watermelon_juice": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": true,
+    "electric_wh": 0,
+    "heat": 0,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "FOOD-006",
+    "name": "糖拌番茄",
+    "inputs": {
+      "tomato": 2,
+      "sugar": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "outputs": {
+      "sweet_tomato": 1
+    },
+    "cold": true,
+    "electric_wh": 0,
+    "heat": 0,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-016",
+    "name": "面包",
+    "inputs": {
+      "flour": 1,
+      "raw_water": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "outputs": {
+      "bread": 1
+    },
+    "cold": false,
+    "electric_wh": 100,
+    "heat": 3,
+    "electric_only": true
+  },
+  {
+    "id": "FOOD-017",
+    "name": "饼干",
+    "inputs": {
+      "flour": 1,
+      "sugar": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "outputs": {
+      "biscuits": 1
+    },
+    "cold": false,
+    "electric_wh": 100,
+    "heat": 3,
+    "electric_only": true
+  },
+  {
+    "id": "FOOD-023",
+    "name": "素烩",
+    "inputs": {
+      "potato": 1,
+      "cabbage": 1,
+      "carrot": 1,
+      "raw_water": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "outputs": {
+      "vegetable_stew": 2
+    },
+    "cold": false,
+    "electric_wh": 100,
+    "heat": 3,
+    "electric_only": false,
+    "distinct_vegetables": 3
+  },
+  {
+    "id": "FOOD-027",
+    "name": "果酱",
+    "inputs": {
+      "strawberry": 3
+    },
+    "minutes": 10,
+    "energy": 2,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "outputs": {
+      "jam": 1
+    },
+    "cold": false,
+    "electric_wh": 100,
+    "heat": 3,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-002",
+    "name": "玉米饼",
+    "inputs": {
+      "corn": 2
+    },
+    "outputs": {
+      "corn_cake": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "FOOD-008",
+    "name": "南瓜汤",
+    "inputs": {
+      "pumpkin": 1,
+      "raw_water": 1
+    },
+    "outputs": {
+      "pumpkin_soup": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "FOOD-015",
+    "name": "南瓜饼",
+    "inputs": {
+      "pumpkin": 1,
+      "flour": 1
+    },
+    "outputs": {
+      "pumpkin_cake": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "FOOD-019",
+    "name": "米饭",
+    "inputs": {
+      "rice": 1,
+      "raw_water": 1
+    },
+    "outputs": {
+      "cooked_rice": 2
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "FOOD-020",
+    "name": "炒饭",
+    "inputs": {
+      "rice": 1,
+      "potato": 1
+    },
+    "outputs": {
+      "fried_rice": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "vegetables": 1
+  },
+  {
+    "id": "FOOD-021",
+    "name": "稀粥",
+    "inputs": {
+      "rice": 1,
+      "raw_water": 2
+    },
+    "outputs": {
+      "rice_porridge": 3
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "FOOD-022",
+    "name": "南瓜粥",
+    "inputs": {
+      "pumpkin": 1,
+      "rice": 1,
+      "raw_water": 1
+    },
+    "outputs": {
+      "pumpkin_porridge": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "FOOD-010",
+    "name": "蘑菇汤",
+    "inputs": {
+      "mushroom": 2,
+      "raw_water": 1
+    },
+    "outputs": {
+      "mushroom_soup": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "approval": "沿总表FOOD-010和公共厨房规则，2026-10-19接入"
+  },
+  {
+    "id": "FOOD-030",
+    "name": "草药汤剂",
+    "inputs": {
+      "herb": 2,
+      "raw_water": 1
+    },
+    "outputs": {
+      "herbal_decoction": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；适用公共补值规则R0"
+  },
+  {
+    "id": "FOOD-009",
+    "name": "肉汤",
+    "inputs": {
+      "raw_meat": 2,
+      "raw_water": 1
+    },
+    "outputs": {
+      "meat_soup": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "原食品草案；狩猎后续明确确认的同名项沿确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；适用公共补值规则R0"
+  },
+  {
+    "id": "FOOD-011",
+    "name": "骨汤",
+    "inputs": {
+      "bone": 2,
+      "raw_water": 1
+    },
+    "outputs": {
+      "bone_broth": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "狩猎专项同名配方后续用户确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；适用公共补值规则R0"
+  },
+  {
+    "id": "FOOD-012",
+    "name": "烤肉",
+    "inputs": {
+      "raw_meat": 1
+    },
+    "outputs": {
+      "roast_meat": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "狩猎专项同名配方后续用户确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；适用公共补值规则R0"
+  },
+  {
+    "id": "FOOD-013",
+    "name": "熏肉煎蛋",
+    "inputs": {
+      "smoked_meat": 1,
+      "egg": 1
+    },
+    "outputs": {
+      "smoked_meat_eggs": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "狩猎专项同名配方后续用户确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；适用公共补值规则R0"
+  },
+  {
+    "id": "FOOD-014",
+    "name": "煎蛋",
+    "inputs": {
+      "egg": 2
+    },
+    "outputs": {
+      "fried_eggs": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "狩猎专项同名配方后续用户确认；水质/设施/能源按本轮确认；产出数量按原明确值或本轮普通1件补值。；适用公共补值规则R0"
+  },
+  {
+    "id": "FOOD-004",
+    "name": "烤甜薯",
+    "inputs": {
+      "sweet_potato": 1
+    },
+    "outputs": {
+      "roasted_sweet_potato": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-018",
+    "name": "可可饼干",
+    "inputs": {
+      "flour": 1,
+      "cocoa_powder": 1
+    },
+    "outputs": {
+      "cocoa_cookie": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": true
+  },
+  {
+    "id": "FOOD-024",
+    "name": "肉烩",
+    "inputs": {
+      "raw_meat": 1,
+      "potato": 1,
+      "cabbage": 1,
+      "raw_water": 1
+    },
+    "outputs": {
+      "meat_stew": 2
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "distinct_vegetables": 2,
+    "meat_choice": true,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-025",
+    "name": "大餐",
+    "inputs": {
+      "smoked_meat": 1,
+      "potato": 1,
+      "rice": 1,
+      "sugar": 1
+    },
+    "outputs": {
+      "feast": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "vegetables": 1,
+    "staple_choice": true,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": true
+  },
+  {
+    "id": "FOOD-028",
+    "name": "蜜饯",
+    "inputs": {
+      "strawberry": 3,
+      "sugar": 1
+    },
+    "outputs": {
+      "candied_fruit": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-029",
+    "name": "咖啡",
+    "inputs": {
+      "coffee_beans": 2,
+      "raw_water": 1
+    },
+    "outputs": {
+      "coffee": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-033",
+    "name": "辣酱",
+    "inputs": {
+      "chili": 3
+    },
+    "outputs": {
+      "chili_sauce": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-037",
+    "name": "瓶装菜",
+    "inputs": {
+      "glass_jar": 1,
+      "potato": 2
+    },
+    "outputs": {
+      "jarred_vegetables": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "vegetables": 2,
+    "bottling": true,
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-038",
+    "name": "行军干粮",
+    "inputs": {
+      "biscuits": 2,
+      "smoked_meat": 1
+    },
+    "outputs": {
+      "marching_ration": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-044",
+    "name": "巧克力",
+    "inputs": {
+      "cocoa_powder": 1,
+      "raw_water": 1
+    },
+    "outputs": {
+      "chocolate": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": false
+  },
+  {
+    "id": "FOOD-045",
+    "name": "热可可",
+    "inputs": {
+      "cocoa_powder": 1,
+      "raw_water": 1
+    },
+    "outputs": {
+      "hot_cocoa": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本",
+    "cold": false,
+    "heat": 3,
+    "electric_wh": 100,
+    "electric_only": false
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "key": "courtyard-wood",
+    "floor": 0,
+    "position": [
+      264,
+      408
+    ],
+    "id": "wood",
+    "quantity": 3
+  },
+  {
+    "key": "courtyard-paper",
+    "floor": 0,
+    "position": [
+      600,
+      432
+    ],
+    "id": "paper",
+    "quantity": 2
+  },
+  {
+    "key": "class-101-paper",
+    "floor": 1,
+    "position": [
+      288,
+      264
+    ],
+    "id": "paper",
+    "quantity": 4
+  },
+  {
+    "key": "maintenance-iron",
+    "floor": 1,
+    "position": [
+      168,
+      624
+    ],
+    "id": "iron",
+    "quantity": 2
+  },
+  {
+    "key": "medical-bandage",
+    "floor": 1,
+    "position": [
+      1320,
+      624
+    ],
+    "id": "bandage",
+    "quantity": 1
+  },
+  {
+    "key": "lab-copper",
+    "floor": 2,
+    "position": [
+      1272,
+      240
+    ],
+    "id": "copper",
+    "quantity": 2
+  },
+  {
+    "key": "computer-electronics",
+    "floor": 2,
+    "position": [
+      840,
+      624
+    ],
+    "id": "electronics",
+    "quantity": 1
+  },
+  {
+    "key": "class-202-seed",
+    "floor": 2,
+    "position": [
+      552,
+      864
+    ],
+    "id": "carrot_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-cucumber",
+    "floor": 2,
+    "position": [
+      528,
+      864
+    ],
+    "id": "cucumber_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-tomato",
+    "floor": 2,
+    "position": [
+      576,
+      864
+    ],
+    "id": "tomato_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-strawberry",
+    "floor": 2,
+    "position": [
+      600,
+      864
+    ],
+    "id": "strawberry_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-watermelon",
+    "floor": 2,
+    "position": [
+      624,
+      864
+    ],
+    "id": "watermelon_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-wheat",
+    "floor": 2,
+    "position": [
+      696,
+      864
+    ],
+    "id": "wheat_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-sugarcane",
+    "floor": 2,
+    "position": [
+      720,
+      864
+    ],
+    "id": "sugarcane_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-corn",
+    "floor": 2,
+    "position": [
+      744,
+      864
+    ],
+    "id": "corn_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-pumpkin",
+    "floor": 2,
+    "position": [
+      768,
+      864
+    ],
+    "id": "pumpkin_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-paddy",
+    "floor": 2,
+    "position": [
+      792,
+      864
+    ],
+    "id": "paddy_seeds",
+    "quantity": 1
+  },
+  {
+    "key": "school-seed-garlic",
+    "floor": 2,
+    "position": [
+      816,
+      864
+    ],
+    "id": "garlic_seeds",
+    "quantity": 1
+  }
+]

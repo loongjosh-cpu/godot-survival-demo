@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-19",
+  "imagegen_calls": 3,
+  "PixelSprite_calls": 0,
+  "assets": [
+    {
+      "path": "iron-bed-source-v1.png",
+      "sha256": "fe525afd70c684b5084f37f8d5dd7ff5367645f3ecb6fd885e90f11aa8edf0cd"
+    },
+    {
+      "path": "iron-bed-runtime-v1.png",
+      "sha256": "17bfa85c6ce55cac3b7974312d70cfeb89ef5f058cf751e8c6385502fc2f3a4a"
+    },
+    {
+      "path": "comfortable-bed-source-v1.png",
+      "sha256": "ee64cf10368b387b13811ff3ef7efc07bf1e5fbc96606acc126299a298da7734"
+    },
+    {
+      "path": "comfortable-bed-runtime-v1.png",
+      "sha256": "95b2367bcc2fec3290280dddb603382f3d7e27fec01e5552bb6d0816759b92fd"
+    },
+    {
+      "path": "luxury-bed-source-v1.png",
+      "sha256": "a6d4c48455e72247e2b7d1e445505169d75ae6b8c4daa5aae5cbfa0d722e55a5"
+    },
+    {
+      "path": "luxury-bed-runtime-v1.png",
+      "sha256": "620b5796713a088a1a80c49722f70d05569701eb781c235616484eba48360186"
+    }
+  ],
+  "processing": "existing alpha0.38/tight crop/proportional nearest plus4px padding; singles48x64 double72x64",
+  "c_sources_deleted_after_sha256_match": [
+    "exec-85652287-2acc-4472-9f47-3e2a21166724.png",
+    "exec-2e9c1e8a-3dc6-46be-a7f5-390c63ab65ef.png",
+    "exec-c130fa19-449f-4625-99ea-c4e84de80c60.png"
+  ]
+}

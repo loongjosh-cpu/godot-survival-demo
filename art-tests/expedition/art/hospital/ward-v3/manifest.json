@@ -1,0 +1,24 @@
+{
+  "bed-vertical": {
+    "size": [
+      96,
+      180
+    ],
+    "source_sha256": "a59896caa5a10a674e589d72b54e145d98b0612323efed30c1611c85ad56a768"
+  },
+  "medicine-bank": {
+    "size": [
+      96,
+      272
+    ],
+    "source_sha256": "20ce96be0679505c148571d879bff3731a7801a793efb0f845751bcf200fc8bb"
+  },
+  "horizontal_source_sha256": "d02187ec9a9a67e83e8d897c565834ee7e3cdedf1ad01e75d1533638726483d2",
+  "selection": "Flat first vertical bed rejected. Accepted detailed linen-guided pose; invented blanket fixture replaced with same-source cloth, pale pillow/mattress kept opaque. Medicine bank background shadow trimmed to its reviewed silhouette.",
+  "outputs": {
+    "bed-horizontal.png": "35e483e22e4363b7236aae102670eedabede6d157afa21d3dff96462a841c462",
+    "bed-vertical.png": "e879cfb961d96be6c26930e35f4b9ec6d49a4aba21f650442e0b522092dff81e",
+    "medicine-bank.png": "8a13e09cc7ff8346fb8c99d1212ae9e6539055c05abb84e3956a8f48807c9305"
+  },
+  "layout_sha256": "a366b39bd2847f1e74ce7a46f1d6c05261460ee927852aec9d25328f4b2e992e"
+}

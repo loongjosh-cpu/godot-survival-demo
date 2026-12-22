@@ -1,0 +1,36 @@
+{
+  "scope": "202 ward only; original alpha and geometry locked",
+  "outputs": {
+    "bed-horizontal": {
+      "size": [
+        144,
+        132
+      ],
+      "alpha_identical": true,
+      "outside_mask_identical": true,
+      "source": "ward-v3/bed-horizontal.png",
+      "sha256": "a0913d5a1709a1b66bb21d48d4854c2d89ce747d551a3cb792292d755df1dafe"
+    },
+    "bed-vertical": {
+      "size": [
+        96,
+        132
+      ],
+      "alpha_identical": true,
+      "outside_mask_identical": true,
+      "source": "ward-v4/bed-vertical.png",
+      "sha256": "ab1e3a287961282e8d8b5c7c1737617895fbcc814a88cb2b0f4112566904de7a"
+    },
+    "bag": {
+      "size": [
+        64,
+        48
+      ],
+      "alpha_identical": true,
+      "outside_mask_identical": true,
+      "source": "v1/bag.png",
+      "sha256": "b97b743f81b7863f145820d0ecc56fe0160bdcc06ef847edb8a3cb0e149b60d4"
+    }
+  },
+  "layout_sha256": "a366b39bd2847f1e74ce7a46f1d6c05261460ee927852aec9d25328f4b2e992e"
+}

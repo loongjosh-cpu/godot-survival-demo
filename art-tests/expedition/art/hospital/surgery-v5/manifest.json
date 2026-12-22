@@ -1,0 +1,51 @@
+{
+  "projection": {
+    "elevation_degrees": 30,
+    "ground_depth_factor": 0.5,
+    "height_factor": 0.8660254037844386
+  },
+  "sources": {
+    "operating-table": "a6f144953c46b4f54a123b0fc6a457a64e1e6d50fb3b9474a385c71b5ed82b53",
+    "instrument-wide": "a43729d2929e249976629d0ce98d57657915e95fea746974949a3323ad5c1416",
+    "instrument-deep": "a49f862697edc17c79a277c78da920a1ca946567f7839c27b0b6e721b3e5370a"
+  },
+  "outputs": {
+    "operating-table": {
+      "canvas_size": [
+        144,
+        96
+      ],
+      "body_size": [
+        144,
+        77
+      ],
+      "fit": "uniform scale, bottom-centred, never stretch x/y independently",
+      "sha256": "22862030cf4bbdb8f06678e4fe9c0805483442371126ac31f0cf9a3ad1fbc3ee"
+    },
+    "instrument-wide": {
+      "canvas_size": [
+        144,
+        104
+      ],
+      "body_size": [
+        144,
+        98
+      ],
+      "fit": "uniform scale, bottom-centred, never stretch x/y independently",
+      "sha256": "9cfeea606a95f2f7d0bf1be8c910803a7120c853514f5cd4a3396be6c9489a0a"
+    },
+    "instrument-deep": {
+      "canvas_size": [
+        96,
+        136
+      ],
+      "body_size": [
+        96,
+        113
+      ],
+      "fit": "uniform scale, bottom-centred, never stretch x/y independently",
+      "sha256": "e4840481db04354bf6b7ba5b21888fe19868523765da08ee5a92fb159ffa1033"
+    }
+  },
+  "layout_sha256": "a366b39bd2847f1e74ce7a46f1d6c05261460ee927852aec9d25328f4b2e992e"
+}

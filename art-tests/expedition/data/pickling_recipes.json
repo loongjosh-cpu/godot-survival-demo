@@ -1,0 +1,31 @@
+[
+  {
+    "id": "FOOD-031",
+    "name": "腌菜",
+    "inputs": {
+      "potato": 2
+    },
+    "outputs": {
+      "pickled_vegetables": 1
+    },
+    "minutes": 1440,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-24用户采用原配方/食品效果及本批后台整组补值；投料即时精力2，无重复后台费用",
+    "vegetables": 2
+  },
+  {
+    "id": "FOOD-032",
+    "name": "酸黄瓜",
+    "inputs": {
+      "cucumber": 3
+    },
+    "outputs": {
+      "pickled_cucumber": 1
+    },
+    "minutes": 1440,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-24用户采用原配方/食品效果及本批后台整组补值；投料即时精力2，无重复后台费用"
+  }
+]

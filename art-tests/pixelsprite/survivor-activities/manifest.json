@@ -1,0 +1,295 @@
+{
+  "date": "2026-10-24",
+  "tool": "PixelSprite",
+  "start_balance": 322,
+  "end_balance": 313,
+  "cost": 9,
+  "production": "existing survivor; one direction; 3x3 nine-frame custom action each; common union bounds and uniform nearest scaling",
+  "actions": [
+    {
+      "kind": "sleep",
+      "token_cost": 3,
+      "direction": "front",
+      "canvas": [
+        96,
+        88
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "files": [
+        {
+          "path": "sleep/contact.png",
+          "sha256": "3bfd9193fce102e166566812ff036232e29a54c2914ecf3d20bfa561930bc9b4"
+        },
+        {
+          "path": "sleep/source.zip",
+          "sha256": "4b6e2b767c08b10fb8560e98ee14dce3e2be27640b069225e377cb37f1ec2e2c"
+        },
+        {
+          "path": "sleep/raw/frame_01.png",
+          "sha256": "adc3897da36c18d66634201d67ced900f1a58d059e780e26f02f4157e20a8443"
+        },
+        {
+          "path": "sleep/raw/frame_02.png",
+          "sha256": "613b27e934034522ed823027ac40ddf031993c0489b944c548f49358426467e4"
+        },
+        {
+          "path": "sleep/raw/frame_03.png",
+          "sha256": "bb0d77c0b659ee92e61a6a518dfdf54f0e125e3582e186330d4106d5a670a8de"
+        },
+        {
+          "path": "sleep/raw/frame_04.png",
+          "sha256": "7237bfed6717355202747854a6f6d3be14cf76a5b53e02dd1c1947487fffda96"
+        },
+        {
+          "path": "sleep/raw/frame_05.png",
+          "sha256": "beb6d0ddbdb169954b90582c6bf6a4a02369d311ec15798f986df78320ef8a26"
+        },
+        {
+          "path": "sleep/raw/frame_06.png",
+          "sha256": "13e57d99c9af5f233e5b3e99570e11c02f43d45eaef703374a13fbc0de7acc36"
+        },
+        {
+          "path": "sleep/raw/frame_07.png",
+          "sha256": "4d85e058a717de2377d4883d70682da95024e6ffa894d8cda36bd4011bed43a9"
+        },
+        {
+          "path": "sleep/raw/frame_08.png",
+          "sha256": "89e21674140136bb6eced46f5fd4fe2dfd1ae86199e85405ff98bcf815840048"
+        },
+        {
+          "path": "sleep/raw/frame_09.png",
+          "sha256": "a81ce7a71ac306059fd4130be866110fb20de7ecb5bd3604bd3efd26dfee105c"
+        },
+        {
+          "path": "sleep/runtime/frame_01.png",
+          "sha256": "1484c0cc166660c9d7ae862f544603b619ad5c5a57fe3395bcf2d0fa95ff7d6c"
+        },
+        {
+          "path": "sleep/runtime/frame_02.png",
+          "sha256": "07799c0ebf7946a1ee1bf91458e4b224ab03802922347a5c0dcbb1e18c1970b9"
+        },
+        {
+          "path": "sleep/runtime/frame_03.png",
+          "sha256": "b50c1ff45e526704412a4cb2facded04e9601fb6ebe00826c131ffca24145ea3"
+        },
+        {
+          "path": "sleep/runtime/frame_04.png",
+          "sha256": "dad99fb31e3602e06e311fbdf5a1c8c794e07b0848a998b901e6c93540b6619f"
+        },
+        {
+          "path": "sleep/runtime/frame_05.png",
+          "sha256": "5f6ca6148c5f95ad557c1769c54a7bf1dd244fa74909f23c568bcb3e22caf8cd"
+        },
+        {
+          "path": "sleep/runtime/frame_06.png",
+          "sha256": "2a65fc5846686179eb0f826a62269f5cf23d6d1b36a908ff02dd8148d66ee4ae"
+        },
+        {
+          "path": "sleep/runtime/frame_07.png",
+          "sha256": "397994fa4383f5ce990daf7e6d1364ecd8dd5de86e7107fd4749432f977a076e"
+        },
+        {
+          "path": "sleep/runtime/frame_08.png",
+          "sha256": "4b4e253b35b323b4639bb496b571bbc82e67f7607a2decd1e9a1608154c4bb8c"
+        },
+        {
+          "path": "sleep/runtime/frame_09.png",
+          "sha256": "0ad41ffc30f6a99d57b58019ebb372958fcc1cf720984b1dfd6fe69595743572"
+        }
+      ]
+    },
+    {
+      "kind": "sofa",
+      "token_cost": 3,
+      "direction": "front",
+      "canvas": [
+        96,
+        88
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "files": [
+        {
+          "path": "sofa/contact.png",
+          "sha256": "3054e867ae8885eaefa17998f59ba77ac6749cb558721e9e6de72347f7034f0c"
+        },
+        {
+          "path": "sofa/source.zip",
+          "sha256": "bdbd1ddfbead6628054e3832c306377aaf2f7f83f973464db3d2e8ac820edf89"
+        },
+        {
+          "path": "sofa/raw/frame_01.png",
+          "sha256": "97e8b40c2ff054c30d9b1d24b7897464215ac7f5f4dc0b7bb490b020ab406a16"
+        },
+        {
+          "path": "sofa/raw/frame_02.png",
+          "sha256": "f8d1f2497219671c1069d9bb45c2e3b7e78076846e4893ccd88bb1f44a6e20cd"
+        },
+        {
+          "path": "sofa/raw/frame_03.png",
+          "sha256": "1e1fa3f8991a8a5a2b94054f8ed277b59394ff766afd1b29633af0a3cd112032"
+        },
+        {
+          "path": "sofa/raw/frame_04.png",
+          "sha256": "ad41429410d6190e9441876e34bc99cc6d6a2cda182f0e5cd3f5b51189aea5a4"
+        },
+        {
+          "path": "sofa/raw/frame_05.png",
+          "sha256": "888dc2a6f258acf61bd83bb9a3f7aba2187a04424bdd5edd467f25efec381012"
+        },
+        {
+          "path": "sofa/raw/frame_06.png",
+          "sha256": "d0eb7fd11c8e54fe15bba09fe3fb7138fe39b790ddcf11af3fb8a8c8e4fd3f10"
+        },
+        {
+          "path": "sofa/raw/frame_07.png",
+          "sha256": "ce1a4d664f6002a9d44e68fdd3aadd98a35add7c1ea7934b75342852694cc9a7"
+        },
+        {
+          "path": "sofa/raw/frame_08.png",
+          "sha256": "c12c3c4b73bcf5855d4d0b0fe757b07628f1fc3af948e1a771dbce82a44e0495"
+        },
+        {
+          "path": "sofa/raw/frame_09.png",
+          "sha256": "3de787a030218c6591826a127434060a7f975e8db7f815fa4d799e2cd66cde69"
+        },
+        {
+          "path": "sofa/runtime/frame_01.png",
+          "sha256": "84739f95a0bfbb84b374c908d3d7271fdccf7c7cd847fb4f7c117c6a99e88639"
+        },
+        {
+          "path": "sofa/runtime/frame_02.png",
+          "sha256": "89e785bf7b519e1ce7fcf74b7bf3e41046189622f153bdc160db2498ca093ffa"
+        },
+        {
+          "path": "sofa/runtime/frame_03.png",
+          "sha256": "27dd697abc74b88be96d385843e54006b4f2aaf781ec3988ae9df3ac635d15b6"
+        },
+        {
+          "path": "sofa/runtime/frame_04.png",
+          "sha256": "f29f04bac0409ec9021f6ababc0727e001f5ac43cb2bf5436d5b76c4d5d9be50"
+        },
+        {
+          "path": "sofa/runtime/frame_05.png",
+          "sha256": "49e4e2e3bc59b7e748f82eb6e667f2a3937c0fbd43c51bf9149624ef6f4d5764"
+        },
+        {
+          "path": "sofa/runtime/frame_06.png",
+          "sha256": "99b3d0a3a4d006cd75d1c9f70489ee6064b3a69bd75a53bda1be2d4ff330b71f"
+        },
+        {
+          "path": "sofa/runtime/frame_07.png",
+          "sha256": "13797954a827072d6d195163c14c20182c682e7632cf58a1d39a37a3d431906d"
+        },
+        {
+          "path": "sofa/runtime/frame_08.png",
+          "sha256": "4d54d3284aa41213dec724c749b639ec98ee3010fc8689a44e042b187bc87128"
+        },
+        {
+          "path": "sofa/runtime/frame_09.png",
+          "sha256": "27d322044e3053cbaa36c4d78cca2b250ef3c407e3e46cf1420750fd83dceaae"
+        }
+      ]
+    },
+    {
+      "kind": "guitar",
+      "token_cost": 3,
+      "direction": "front",
+      "canvas": [
+        96,
+        88
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "files": [
+        {
+          "path": "guitar/contact.png",
+          "sha256": "7039bd884a88b5b9da52f4d5584c6907debc729cae5924ae734792338ef7bf0a"
+        },
+        {
+          "path": "guitar/source.zip",
+          "sha256": "6811171ddd16c25e427587121ef12ef2502fb4a68b52bdd83fa5ee8b5393fe89"
+        },
+        {
+          "path": "guitar/raw/frame_01.png",
+          "sha256": "eaa2d1a2ef88a3282a8e3d946940aeea41e2965c9fa4365d5d63ccf76ad8a5aa"
+        },
+        {
+          "path": "guitar/raw/frame_02.png",
+          "sha256": "0dcb570a890ce4d489deb2a6341947de49195130881672cf4b396183cb8f7148"
+        },
+        {
+          "path": "guitar/raw/frame_03.png",
+          "sha256": "f3f0ab46b494bb8e61205d157b788fc8dcc251158875a3e2ade23535102cf044"
+        },
+        {
+          "path": "guitar/raw/frame_04.png",
+          "sha256": "9518cb4ccfea359bce9dba473b1a4ebe59419a96f6a07df70af074c892f9de1f"
+        },
+        {
+          "path": "guitar/raw/frame_05.png",
+          "sha256": "946ad4f3b25fdc8e6da9f84aad4ff78ecd86b7b177f70348b5ca53d3dcf70cd3"
+        },
+        {
+          "path": "guitar/raw/frame_06.png",
+          "sha256": "1785ad59b68a57b597a1bced662df2ca8127510ba108603b5cebf6ee75703d9d"
+        },
+        {
+          "path": "guitar/raw/frame_07.png",
+          "sha256": "7fd6d890050de4529a6cc5a269821d753512a059353ef3b63d25a10c93bb1038"
+        },
+        {
+          "path": "guitar/raw/frame_08.png",
+          "sha256": "36ef16a6067778e70a96be9e6f28fd239ffb4b212c99be86bf08971e482b830c"
+        },
+        {
+          "path": "guitar/raw/frame_09.png",
+          "sha256": "742843bade976de3ad953c86732a926c047e9de6fa9720d1392eb2d2edda3c59"
+        },
+        {
+          "path": "guitar/runtime/frame_01.png",
+          "sha256": "edd55d2c58f1cea9b611cede289e762331ce22ab2bc2567240fde511f876074f"
+        },
+        {
+          "path": "guitar/runtime/frame_02.png",
+          "sha256": "166badad3a626d994e6cf07f8f725a7734bf3074ab11a94605971e983aea594f"
+        },
+        {
+          "path": "guitar/runtime/frame_03.png",
+          "sha256": "ea306a0f99661ce25dd73e5eb707fd06b93e239a3c60c5beea26d943ecf216a5"
+        },
+        {
+          "path": "guitar/runtime/frame_04.png",
+          "sha256": "fcd94ebfb47de2a3de49eb5d1f810322cb8bf6d776018cb39238c721226f4a9c"
+        },
+        {
+          "path": "guitar/runtime/frame_05.png",
+          "sha256": "3570492dff1fcb258316b980603269facbdb817242edb47d343179c87c38ba01"
+        },
+        {
+          "path": "guitar/runtime/frame_06.png",
+          "sha256": "587ef7d4569a8a658227e5f6408f2de97edb6f4eec604faed991d16cd9927f54"
+        },
+        {
+          "path": "guitar/runtime/frame_07.png",
+          "sha256": "bed124db76ef1cc2d5e5b817dbce1a6d2fd6a12fb060003327e711beeaaeb6e2"
+        },
+        {
+          "path": "guitar/runtime/frame_08.png",
+          "sha256": "872abc28da62ed3cb8975f99000257d69624ca206d22f1e471a8ce4e423c3829"
+        },
+        {
+          "path": "guitar/runtime/frame_09.png",
+          "sha256": "9dbf1b82043e1c8e64b55079c636153bd5d92e495c0adff5ef5155e2dbc764ed"
+        }
+      ]
+    }
+  ]
+}

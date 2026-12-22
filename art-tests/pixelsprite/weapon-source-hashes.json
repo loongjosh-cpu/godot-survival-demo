@@ -1,0 +1,42 @@
+[
+  {
+    "file": "art-tests\\pixelsprite\\survivor-knife-raw\\back-v1.zip",
+    "sha256": "b7fc5b321dc422008c407d68b80c9d11362166690e8ea1d64e6b064a82cf5200"
+  },
+  {
+    "file": "art-tests\\pixelsprite\\survivor-knife-raw\\back.zip",
+    "sha256": "c3d0d918c07039714d24b5fcda0fb2851b263c117a3fa4924a2c6dec66f78367"
+  },
+  {
+    "file": "art-tests\\pixelsprite\\survivor-knife-raw\\front.zip",
+    "sha256": "2cb03d5b9e8889a2d36c2e008adda02f8e113b9a396b9c351afdcec0b171dad8"
+  },
+  {
+    "file": "art-tests\\pixelsprite\\survivor-knife-raw\\left.zip",
+    "sha256": "50d6d21391255fc35fe7cf8975e1e832c34f72f0b7a67a4628fd4b4a550c23b1"
+  },
+  {
+    "file": "art-tests\\pixelsprite\\survivor-knife-raw\\right.zip",
+    "sha256": "e20e8f42a5a8c962cfc521f0b6ad7e63f1679f4f63d2b4b4b74556743dce429d"
+  },
+  {
+    "file": "art-tests\\pixelsprite\\survivor-axe-raw\\back-v1.zip",
+    "sha256": "db08db252c50dbb215fc39925a6430cb771a18f65a6ec4917aababca577ca290"
+  },
+  {
+    "file": "art-tests\\pixelsprite\\survivor-axe-raw\\back.zip",
+    "sha256": "82aa797855e77bd19c4a812d4d99df55150865a97dbaaf91e7f28767daf81bee"
+  },
+  {
+    "file": "art-tests\\pixelsprite\\survivor-axe-raw\\front.zip",
+    "sha256": "a71e75b7138e7c7920642305b1048b492f78c33be8f11e7655d5b3118714b2ba"
+  },
+  {
+    "file": "art-tests\\pixelsprite\\survivor-axe-raw\\left.zip",
+    "sha256": "95fc793536a65713221e9c8861bfe4d99d6fd9b967e83531ea4988cbcaa25667"
+  },
+  {
+    "file": "art-tests\\pixelsprite\\survivor-axe-raw\\right.zip",
+    "sha256": "e98f1685286f998b88397ef24a1441d2c38591a2b73157797db9be399dcc9ed0"
+  }
+]

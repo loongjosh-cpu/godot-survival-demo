@@ -1,0 +1,16 @@
+extends RefCounted
+static func render(ui):
+	var arena=ui.arena;var theme=load("res://expedition/construction_menu.gd")
+	ui.panel.position=Vector2(90,45);ui.panel.size=Vector2(300,180);ui.panel.add_theme_stylebox_override("panel",theme.style("18271f",6))
+	var rate: float=arena.sleep_rate();var limit:=maxi(1,ceili((arena.survival.energy_max()-arena.survival.energy)/rate))
+	if float(arena.medical.diseases.get("cold",0))>arena.world_time:limit=maxi(limit,ceili((arena.medical.diseases.cold-arena.world_time)/7200))
+	arena.sleep_selected_hours=clampi(arena.sleep_selected_hours,1,limit)
+	theme.words(ui,arena.home_site.stations[arena.sleep_station].name+" · 休息",Vector2(16,12),0,12)
+	ui.button("×",Rect2(264,8,24,24),ui.back)
+	theme.words(ui,"精力 %d / %d　每小时恢复%d" % [arena.survival.energy,arena.survival.energy_max(),rate],Vector2(16,44),0,9)
+	ui.button("−",Rect2(65,75,30,28),func():arena.sleep_selected_hours=maxi(1,arena.sleep_selected_hours-1);ui.rebuild())
+	theme.words(ui,"%d 小时" % arena.sleep_selected_hours,Vector2(118,81),0,11)
+	ui.button("+",Rect2(205,75,30,28),func():arena.sleep_selected_hours=mini(limit,arena.sleep_selected_hours+1);ui.rebuild())
+	theme.words(ui,"每小时5现实秒 · 精神每日限一次",Vector2(16,115),0,8,theme.MUTED)
+	var start=ui.button("开始休息",Rect2(16,143,268,25),func():arena.begin_sleep(arena.sleep_station,arena.sleep_selected_hours))
+	start.disabled=not arena.sleep_has_benefit() or arena.health<=20 or not arena.survival.can_accelerate()

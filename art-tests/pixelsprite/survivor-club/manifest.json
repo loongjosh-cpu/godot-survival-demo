@@ -1,0 +1,518 @@
+{
+  "canvas": [
+    96,
+    88
+  ],
+  "feet": [
+    48,
+    80
+  ],
+  "directions": {
+    "front": {
+      "frames": 9,
+      "scale": 0.2222222222222222,
+      "body_height": 198,
+      "anchors": [
+        {
+          "source_bounds": [
+            91,
+            72,
+            185,
+            270
+          ],
+          "axis_x": 137.3759,
+          "feet_y": 270,
+          "scaled_boots_bottom": 60
+        },
+        {
+          "source_bounds": [
+            86,
+            23,
+            181,
+            270
+          ],
+          "axis_x": 137.3759,
+          "feet_y": 270,
+          "scaled_boots_bottom": 60
+        },
+        {
+          "source_bounds": [
+            87,
+            15,
+            181,
+            270
+          ],
+          "axis_x": 137.3759,
+          "feet_y": 270,
+          "scaled_boots_bottom": 60
+        },
+        {
+          "source_bounds": [
+            77,
+            46,
+            175,
+            271
+          ],
+          "axis_x": 137.3759,
+          "feet_y": 271,
+          "scaled_boots_bottom": 61
+        },
+        {
+          "source_bounds": [
+            73,
+            82,
+            173,
+            270
+          ],
+          "axis_x": 137.3759,
+          "feet_y": 270,
+          "scaled_boots_bottom": 60
+        },
+        {
+          "source_bounds": [
+            96,
+            76,
+            195,
+            270
+          ],
+          "axis_x": 137.3759,
+          "feet_y": 270,
+          "scaled_boots_bottom": 60
+        },
+        {
+          "source_bounds": [
+            94,
+            34,
+            190,
+            271
+          ],
+          "axis_x": 137.3759,
+          "feet_y": 271,
+          "scaled_boots_bottom": 61
+        },
+        {
+          "source_bounds": [
+            92,
+            20,
+            187,
+            270
+          ],
+          "axis_x": 137.3759,
+          "feet_y": 270,
+          "scaled_boots_bottom": 60
+        },
+        {
+          "source_bounds": [
+            92,
+            20,
+            186,
+            270
+          ],
+          "axis_x": 137.3759,
+          "feet_y": 270,
+          "scaled_boots_bottom": 60
+        }
+      ],
+      "selection": {
+        "source_dir": "survivor-club-v2-raw/front",
+        "body_height": 198,
+        "axis_x": 137.3759,
+        "wind": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "active": [
+          5,
+          6
+        ],
+        "recover": [
+          6,
+          1
+        ],
+        "ready": 1
+      }
+    },
+    "left": {
+      "frames": 9,
+      "scale": 0.19642857142857142,
+      "body_height": 224,
+      "anchors": [
+        {
+          "source_bounds": [
+            62,
+            32,
+            214,
+            256
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            67,
+            23,
+            208,
+            256
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 256,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            116,
+            16,
+            254,
+            256
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 256,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            58,
+            39,
+            224,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            15,
+            40,
+            212,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            40,
+            41,
+            222,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            51,
+            33,
+            212,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            76,
+            22,
+            219,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            62,
+            31,
+            215,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        }
+      ],
+      "selection": {
+        "source_dir": "survivor-club-raw/left",
+        "body_height": 224,
+        "axis_x": 167.7053,
+        "wind": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "active": [
+          5
+        ],
+        "recover": [
+          6,
+          7,
+          9
+        ],
+        "ready": 9
+      }
+    },
+    "right": {
+      "frames": 9,
+      "scale": 0.19642857142857142,
+      "body_height": 224,
+      "anchors": [
+        {
+          "source_bounds": [
+            62,
+            32,
+            214,
+            256
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            67,
+            23,
+            208,
+            256
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 256,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            116,
+            16,
+            254,
+            256
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 256,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            58,
+            39,
+            224,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            15,
+            40,
+            212,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            40,
+            41,
+            222,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            51,
+            33,
+            212,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            76,
+            22,
+            219,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        },
+        {
+          "source_bounds": [
+            62,
+            31,
+            215,
+            255
+          ],
+          "axis_x": 167.7053,
+          "feet_y": 255,
+          "scaled_boots_bottom": 50
+        }
+      ],
+      "selection": {
+        "source_dir": "survivor-club-raw/left",
+        "body_height": 224,
+        "axis_x": 167.7053,
+        "mirror": true,
+        "wind": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "active": [
+          5
+        ],
+        "recover": [
+          6,
+          7,
+          9
+        ],
+        "ready": 9
+      }
+    },
+    "back": {
+      "frames": 9,
+      "scale": 0.20853080568720378,
+      "body_height": 211,
+      "anchors": [
+        {
+          "source_bounds": [
+            74,
+            55,
+            190,
+            278
+          ],
+          "axis_x": 128.2071,
+          "feet_y": 278,
+          "scaled_boots_bottom": 58
+        },
+        {
+          "source_bounds": [
+            85,
+            28,
+            194,
+            278
+          ],
+          "axis_x": 128.2071,
+          "feet_y": 278,
+          "scaled_boots_bottom": 58
+        },
+        {
+          "source_bounds": [
+            82,
+            28,
+            189,
+            278
+          ],
+          "axis_x": 128.2071,
+          "feet_y": 278,
+          "scaled_boots_bottom": 58
+        },
+        {
+          "source_bounds": [
+            76,
+            20,
+            171,
+            279
+          ],
+          "axis_x": 128.2071,
+          "feet_y": 279,
+          "scaled_boots_bottom": 58
+        },
+        {
+          "source_bounds": [
+            76,
+            16,
+            172,
+            278
+          ],
+          "axis_x": 128.2071,
+          "feet_y": 278,
+          "scaled_boots_bottom": 58
+        },
+        {
+          "source_bounds": [
+            77,
+            20,
+            172,
+            278
+          ],
+          "axis_x": 128.2071,
+          "feet_y": 278,
+          "scaled_boots_bottom": 58
+        },
+        {
+          "source_bounds": [
+            79,
+            29,
+            194,
+            278
+          ],
+          "axis_x": 128.2071,
+          "feet_y": 278,
+          "scaled_boots_bottom": 58
+        },
+        {
+          "source_bounds": [
+            73,
+            46,
+            189,
+            278
+          ],
+          "axis_x": 128.2071,
+          "feet_y": 278,
+          "scaled_boots_bottom": 58
+        },
+        {
+          "source_bounds": [
+            74,
+            46,
+            191,
+            278
+          ],
+          "axis_x": 128.2071,
+          "feet_y": 278,
+          "scaled_boots_bottom": 58
+        }
+      ],
+      "selection": {
+        "source_dir": "survivor-club-v3-raw/back",
+        "body_height": 211,
+        "axis_x": 128.2071,
+        "wind": [
+          1,
+          2,
+          3
+        ],
+        "active": [
+          4,
+          5,
+          6
+        ],
+        "recover": [
+          7,
+          8,
+          9
+        ],
+        "ready": 9
+      }
+    }
+  }
+}

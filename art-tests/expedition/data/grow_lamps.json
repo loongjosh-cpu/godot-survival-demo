@@ -1,0 +1,33 @@
+{
+  "small": {
+    "recipe": "BUILD-069",
+    "name": "小型生长灯",
+    "inputs": {
+      "glass": 1,
+      "wire": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "watts": 50,
+    "light_bonus": 1,
+    "art": "res://expedition/art/home/grow-lamp-small-runtime-v2.png",
+    "source": "docs/生产配方总表.md;docs/能源系统设计.md",
+    "approval": "2026-10-26用户授权设计两种附属灯并直接实现；初值待整体验证后调整"
+  },
+  "strong": {
+    "recipe": "BUILD-023",
+    "name": "强光生长灯",
+    "inputs": {
+      "glass": 1,
+      "wire": 1,
+      "plastic": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "watts": 100,
+    "light_bonus": 2,
+    "art": "res://expedition/art/home/grow-lamp-strong-runtime-v2.png",
+    "source": "docs/生产配方总表.md;docs/能源系统设计.md",
+    "approval": "2026-10-26用户授权保留原配方作为强光生长灯；20分钟/精力3不变，附属安装；初值后调"
+  }
+}

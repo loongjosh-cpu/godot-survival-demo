@@ -1,0 +1,20 @@
+{
+  "source_sha256": "dd3a41320c76cafd86e3a2a26fa361ceff19018d3a56c44bca658045998c441e",
+  "output_sha256": "e7f7d218409c140ff3b98e3687b7dddcae9cfd77fde48e36915f73250a17191f",
+  "size": [
+    96,
+    132
+  ],
+  "body_size": [
+    80,
+    117
+  ],
+  "fit": "uniform scale; transparent padding; bottom centre",
+  "body_world_width": 40.0,
+  "logical_footprint": [
+    48,
+    72
+  ],
+  "anchor": "bottom centre, unchanged",
+  "layout_sha256": "a366b39bd2847f1e74ce7a46f1d6c05261460ee927852aec9d25328f4b2e992e"
+}

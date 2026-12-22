@@ -1,0 +1,414 @@
+[
+  {
+    "id": "MAT-001",
+    "name": "木板",
+    "inputs": {
+      "wood": 3
+    },
+    "outputs": {
+      "plank": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "facility": "制造台",
+    "approval": "用户最新指出比例；设施/工时/精力为修订草案"
+  },
+  {
+    "id": "MAT-002",
+    "name": "铁皮",
+    "inputs": {
+      "iron": 3
+    },
+    "outputs": {
+      "sheet": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "facility": "制造台",
+    "approval": "修订草案：回收铁料裁整成板，不新增冶炼前置"
+  },
+  {
+    "id": "MAT-003",
+    "name": "紧固件",
+    "inputs": {
+      "iron": 2
+    },
+    "outputs": {
+      "fasteners": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "facility": "制造台",
+    "approval": "用户确认比例2→1（2026-10-14）；设施/工时/精力仍为整组草案"
+  },
+  {
+    "id": "MAT-004",
+    "name": "铜导线",
+    "inputs": {
+      "copper": 2
+    },
+    "outputs": {
+      "wire": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "facility": "制造台",
+    "approval": "按用户数量收束原则修订；2铜料→1导线，整组其它参数仍草案"
+  },
+  {
+    "id": "MAT-008",
+    "name": "胶料",
+    "inputs": {
+      "rubber": 2
+    },
+    "outputs": {
+      "adhesive": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "facility": "制造台",
+    "approval": "按用户数量收束原则修订；不增加酒精/化工/热值"
+  },
+  {
+    "id": "MAT-009",
+    "name": "机械组件",
+    "inputs": {
+      "parts": 3,
+      "sheet": 1,
+      "fasteners": 4
+    },
+    "outputs": {
+      "mechanical_module": 1
+    },
+    "minutes": 60,
+    "energy": 8,
+    "facility": "制造台",
+    "approval": "保留旧输入，随新下层成本展开；设施/精力草案"
+  },
+  {
+    "id": "MAT-010",
+    "name": "控制板",
+    "inputs": {
+      "electronics": 2,
+      "wire": 2,
+      "gold": 1
+    },
+    "outputs": {
+      "controller": 1
+    },
+    "minutes": 60,
+    "energy": 6,
+    "facility": "制造台",
+    "approval": "保留旧输入；电气装配用游戏抽象，不增加手持工具前置"
+  },
+  {
+    "id": "MAT-011",
+    "name": "电源组件",
+    "inputs": {
+      "electronics": 1,
+      "wire": 2,
+      "plastic": 1
+    },
+    "outputs": {
+      "power_module": 1
+    },
+    "minutes": 60,
+    "energy": 6,
+    "facility": "制造台",
+    "approval": "保留旧输入；设施/精力草案"
+  },
+  {
+    "id": "MAT-012",
+    "name": "过滤组件",
+    "inputs": {
+      "charcoal": 2,
+      "clean_cloth": 2,
+      "plastic": 1
+    },
+    "outputs": {
+      "filter_module": 1
+    },
+    "minutes": 30,
+    "energy": 3,
+    "facility": "制造台",
+    "approval": "近期用户确认保持；滤芯使用规则不复写"
+  },
+  {
+    "id": "MAT-013",
+    "name": "加固板",
+    "inputs": {
+      "plank": 2,
+      "sheet": 1,
+      "fasteners": 4
+    },
+    "outputs": {
+      "reinforced_plate": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "facility": "制造台",
+    "approval": "保留旧输入；设施/精力草案"
+  },
+  {
+    "id": "MAT-014",
+    "name": "电子元件",
+    "inputs": {
+      "wire": 2,
+      "plastic": 2,
+      "gold": 1
+    },
+    "outputs": {
+      "electronics": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "facility": "制造台",
+    "approval": "高级组装修订草案：每批1件，低级原料数量收束；总成本仍需整组审阅"
+  },
+  {
+    "id": "MAT-015",
+    "name": "高分子材料",
+    "inputs": {
+      "plastic": 4,
+      "rubber": 2,
+      "adhesive": 1
+    },
+    "outputs": {
+      "polymer": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "facility": "制造台",
+    "approval": "已有材料补合成草案；固定、复合处理抽象，不新增化工原料"
+  },
+  {
+    "id": "MAT-016",
+    "name": "碳纤维板",
+    "inputs": {
+      "polymer": 2,
+      "charcoal": 4,
+      "cloth": 2
+    },
+    "outputs": {
+      "carbon_plate": 1
+    },
+    "minutes": 90,
+    "energy": 10,
+    "facility": "制造台",
+    "approval": "已有材料补合成草案；为游戏复合板加工，不表示现实碳纤维制法"
+  },
+  {
+    "id": "MAT-017",
+    "name": "高级容器",
+    "inputs": {
+      "sheet": 2,
+      "plastic": 2,
+      "rubber": 1,
+      "fasteners": 4
+    },
+    "outputs": {
+      "advanced_container": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "facility": "制造台",
+    "approval": "已有材料补合成草案；装配组件，不具有独立存储界面"
+  },
+  {
+    "id": "GEAR-018",
+    "name": "撬棍",
+    "inputs": {
+      "iron": 4
+    },
+    "outputs": {
+      "crowbar": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "facility": "制造台",
+    "approval": "原记录状态继承，未冻结；作用与来源保留在道具专项；本次不扩大确认范围。；本轮设施/作业能源已确认，其余未定字段保持；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "GEAR-019",
+    "name": "断线钳",
+    "inputs": {
+      "sheet": 2,
+      "fasteners": 3
+    },
+    "outputs": {
+      "bolt_cutters": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "facility": "制造台",
+    "approval": "原记录状态继承，未冻结；作用与来源保留在道具专项；本次不扩大确认范围。；本轮设施/作业能源已确认，其余未定字段保持；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "MED-001",
+    "name": "绷带",
+    "inputs": {
+      "clean_cloth": 2
+    },
+    "outputs": {
+      "bandage": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "facility": "制造台",
+    "approval": "原医疗记录；药草修订为明确用户决定；只补已确认药草，不改变时长或水质。；设施/作业能源本轮已确认；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "MED-004",
+    "name": "夹板",
+    "inputs": {
+      "bandage": 2,
+      "plank": 1
+    },
+    "outputs": {
+      "splint": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "facility": "制造台",
+    "approval": "输入草案；沿现有作用，不增加专属原料"
+  },
+  {
+    "id": "GEAR-028",
+    "name": "水井装置",
+    "inputs": {
+      "sheet": 2,
+      "fasteners": 3
+    },
+    "outputs": {
+      "well_kit": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "facility": "制造台",
+    "approval": "原输入/产出保持；工时20与精力3为补缺测试初值，不要求铲子"
+  },
+  {
+    "id": "GEAR-025",
+    "name": "维修包",
+    "inputs": {
+      "fasteners": 1,
+      "sheet": 1,
+      "plank": 1
+    },
+    "outputs": {
+      "repair_kit": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "facility": "制造台",
+    "approval": "用户2026-10-17确认，维修不预告溢出"
+  },
+  {
+    "id": "FOOD-042",
+    "name": "玻璃罐",
+    "inputs": {
+      "glass": 1,
+      "sheet": 1
+    },
+    "outputs": {
+      "glass_jar": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/劳动/供能；厨房配方开发完成后再微调。烟使用收益待专项加强，不改其制造成本"
+  },
+  {
+    "id": "FOOD-047",
+    "name": "烟",
+    "inputs": {
+      "tobacco": 3,
+      "paper": 1
+    },
+    "outputs": {
+      "cigarette": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户明确修改为烟草3+纸张1→烟1，原制造台/10分钟/精力2/无能源保持"
+  },
+  {
+    "id": "GEAR-023",
+    "name": "水壶",
+    "inputs": {
+      "sheet": 1,
+      "plastic": 1
+    },
+    "outputs": {
+      "canteen": 1
+    },
+    "facility": "制造台",
+    "minutes": 20,
+    "energy": 3,
+    "approval": "2026-10-26用户整组批准水壶设计及原输入/工时/精力；成品为空壶，水量规则见道具专项"
+  },
+  {
+    "id": "GEAR-017",
+    "name": "燃烧瓶",
+    "inputs": {
+      "glass": 2,
+      "alcohol": 1,
+      "cloth": 1
+    },
+    "outputs": {
+      "molotov": 1
+    },
+    "facility": "制造台",
+    "minutes": 10,
+    "energy": 2,
+    "approval": "2026-10-27用户整组批准原输入/工时/精力及投掷/灭火规则；背包暂停，效果见道具专项"
+  },
+  {
+    "id": "GEAR-020",
+    "name": "灭火器",
+    "inputs": {
+      "sheet": 2,
+      "rubber": 1,
+      "plastic": 1
+    },
+    "outputs": {
+      "extinguisher": 1
+    },
+    "facility": "制造台",
+    "minutes": 30,
+    "energy": 4,
+    "approval": "2026-10-27用户整组批准原输入/工时/精力及投掷/灭火规则；背包暂停，效果见道具专项"
+  },
+  {
+    "id": "GEAR-021",
+    "name": "诱饵装置",
+    "inputs": {
+      "sheet": 1,
+      "parts": 2
+    },
+    "outputs": {
+      "lure": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "facility": "制造台",
+    "approval": "2026-10-27用户整组批准原输入/工时/精力及手持诱饵/地雷规则；效果见道具专项"
+  },
+  {
+    "id": "GEAR-022",
+    "name": "地雷",
+    "inputs": {
+      "sheet": 1,
+      "fasteners": 2,
+      "parts": 1
+    },
+    "outputs": {
+      "mine": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "facility": "制造台",
+    "approval": "2026-10-27用户整组批准原输入/工时/精力及手持诱饵/地雷规则；效果见道具专项"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "cloth_armor": {
+    "recipe": "GEAR-033",
+    "outputs": {
+      "cloth": 1
+    }
+  },
+  "leather_armor": {
+    "recipe": "GEAR-034",
+    "outputs": {
+      "leather": 1
+    }
+  },
+  "iron_armor": {
+    "recipe": "GEAR-035",
+    "outputs": {
+      "iron": 2
+    }
+  },
+  "chain_armor": {
+    "recipe": "GEAR-036",
+    "outputs": {
+      "iron": 3
+    }
+  },
+  "plate_armor": {
+    "recipe": "GEAR-037",
+    "outputs": {
+      "polymer": 1
+    }
+  },
+  "composite_armor": {
+    "recipe": "GEAR-038",
+    "outputs": {
+      "polymer": 1
+    }
+  },
+  "military_armor": {
+    "recipe": "GEAR-039",
+    "outputs": {
+      "polymer": 2,
+      "cloth": 1
+    }
+  }
+}

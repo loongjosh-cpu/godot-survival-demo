@@ -1,0 +1,302 @@
+{
+  "front": {
+    "wind": [
+      1,
+      2,
+      3
+    ],
+    "active": [
+      4,
+      5
+    ],
+    "recover": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "ready": 1,
+    "body_height": 245.0,
+    "anchors": [
+      {
+        "source_axis": 125.0,
+        "source_sole": 274,
+        "scale": 0.17959183673469387,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 124.5,
+        "source_sole": 274,
+        "scale": 0.17959183673469387,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 131.0,
+        "source_sole": 274,
+        "scale": 0.17959183673469387,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 118.5,
+        "source_sole": 274,
+        "scale": 0.17959183673469387,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 136.0,
+        "source_sole": 275,
+        "scale": 0.17959183673469387,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 146.5,
+        "source_sole": 275,
+        "scale": 0.17959183673469387,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 128.5,
+        "source_sole": 275,
+        "scale": 0.17959183673469387,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 123.0,
+        "source_sole": 275,
+        "scale": 0.17959183673469387,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 125.5,
+        "source_sole": 275,
+        "scale": 0.17959183673469387,
+        "canvas_sole": 80
+      }
+    ]
+  },
+  "back": {
+    "wind": [
+      1,
+      2,
+      3
+    ],
+    "active": [
+      4,
+      5,
+      6
+    ],
+    "recover": [
+      7,
+      8,
+      9
+    ],
+    "ready": 1,
+    "body_height": 194.0,
+    "anchors": [
+      {
+        "source_axis": 125.5,
+        "source_sole": 276,
+        "scale": 0.2268041237113402,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 122.0,
+        "source_sole": 276,
+        "scale": 0.2268041237113402,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 120.5,
+        "source_sole": 277,
+        "scale": 0.2268041237113402,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 126.5,
+        "source_sole": 277,
+        "scale": 0.2268041237113402,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 131.0,
+        "source_sole": 277,
+        "scale": 0.2268041237113402,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 129.5,
+        "source_sole": 277,
+        "scale": 0.2268041237113402,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 129.5,
+        "source_sole": 277,
+        "scale": 0.2268041237113402,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 128.5,
+        "source_sole": 277,
+        "scale": 0.2268041237113402,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 125.0,
+        "source_sole": 277,
+        "scale": 0.2268041237113402,
+        "canvas_sole": 80
+      }
+    ]
+  },
+  "left": {
+    "wind": [
+      1,
+      2,
+      3
+    ],
+    "active": [
+      4,
+      5
+    ],
+    "recover": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "ready": 1,
+    "body_height": 231.0,
+    "anchors": [
+      {
+        "source_axis": 152.5,
+        "source_sole": 270,
+        "scale": 0.19047619047619047,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 149.0,
+        "source_sole": 270,
+        "scale": 0.19047619047619047,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 162.0,
+        "source_sole": 270,
+        "scale": 0.19047619047619047,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 170.5,
+        "source_sole": 269,
+        "scale": 0.19047619047619047,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 157.5,
+        "source_sole": 270,
+        "scale": 0.19047619047619047,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 140.5,
+        "source_sole": 269,
+        "scale": 0.19047619047619047,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 163.0,
+        "source_sole": 269,
+        "scale": 0.19047619047619047,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 157.0,
+        "source_sole": 270,
+        "scale": 0.19047619047619047,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 156.0,
+        "source_sole": 270,
+        "scale": 0.19047619047619047,
+        "canvas_sole": 80
+      }
+    ]
+  },
+  "right": {
+    "wind": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "active": [
+      5,
+      6
+    ],
+    "recover": [
+      7,
+      8,
+      9
+    ],
+    "ready": 1,
+    "body_height": 214.0,
+    "anchors": [
+      {
+        "source_axis": 95.5,
+        "source_sole": 255,
+        "scale": 0.205607476635514,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 94.0,
+        "source_sole": 256,
+        "scale": 0.205607476635514,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 98.5,
+        "source_sole": 256,
+        "scale": 0.205607476635514,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 104.0,
+        "source_sole": 255,
+        "scale": 0.205607476635514,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 108.0,
+        "source_sole": 256,
+        "scale": 0.205607476635514,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 85.0,
+        "source_sole": 255,
+        "scale": 0.205607476635514,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 96.5,
+        "source_sole": 255,
+        "scale": 0.205607476635514,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 99.0,
+        "source_sole": 255,
+        "scale": 0.205607476635514,
+        "canvas_sole": 80
+      },
+      {
+        "source_axis": 97.5,
+        "source_sole": 255,
+        "scale": 0.205607476635514,
+        "canvas_sole": 80
+      }
+    ]
+  }
+}

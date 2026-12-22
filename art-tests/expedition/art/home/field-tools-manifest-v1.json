@@ -1,0 +1,36 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				26,
+				84
+			],
+			"runtime": "res://expedition/art/icons/crowbar.png",
+			"sha256": "e1b8d524734ba60f7cf91b399a445faa88d50826ccc10bcf111e1ca925c1c3f6"
+		},
+		{
+			"body": [
+				28,
+				60
+			],
+			"runtime": "res://expedition/art/icons/bolt_cutters.png",
+			"sha256": "e7e24fc88fc08e8c349309ac0cc2b75d678c6261dabbb78035ff4090d23947cf"
+		},
+		{
+			"body": [
+				20,
+				16
+			],
+			"runtime": "res://expedition/art/school/chain-seal-runtime-v1.png",
+			"sha256": "87c943413201e83b5891fa0e53cbc3ce664cc8280f9cc55242719f1487b4304d"
+		}
+	],
+	"generations": 3,
+	"processing": "alpha .38; tight crop; proportional nearest; tools28x84body32x88canvas, chain24x16body28x20canvas",
+	"sources": {
+		"res://expedition/art/home/bolt_cutters-source-v1.png": "76a31973a34cfae5e06f692597fe0ca37989a017b40aded691e8b158e6efe026",
+		"res://expedition/art/home/chain_seal-source-v1.png": "a917da201d41f4c02554b0a580d185b1a877031b7f2287a159f01073fbd063bd",
+		"res://expedition/art/home/crowbar-source-v1.png": "792853e287c1970a0b22b5baca14fa9da4eac082dbdbf97e01e3a4e3c45dcd2e"
+	}
+}

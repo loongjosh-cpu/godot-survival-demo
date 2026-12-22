@@ -1,0 +1,32 @@
+extends "res://expedition/verify_home_raid.gd"
+func verify():
+	await setup();arena.raids.enabled=false;arena.player.position=Vector2(876,1104);arena.player.velocity=Vector2.ZERO
+	var definition: Dictionary=arena.Items.info("guitar")
+	check(definition.size==Vector2i(2,2) and definition.stack==1 and definition.quality==3,"guitar confirmed grid stack and blue quality")
+	check(arena.Items.category("guitar")=="工具" and not definition.has("durability"),"guitar is a reusable tool without invented durability")
+	arena.bag.entries.clear();arena.bag.add("guitar",1);arena.survival.sanity=50;arena.survival.hunger=50;arena.survival.energy=0
+	arena.ui.page="character";arena.ui.menu_open=true;arena.ui.rebuild();arena.use_item(0)
+	check(arena.leisure_kind=="guitar" and not paused and not arena.ui.menu_open,"inventory action starts guitar and resumes world")
+	arena.activity_visual.tick(0);check(arena.activity_visual.visible and not arena.sprite.visible and arena.activity_visual.frames.guitar.size()==9,"guitar uses nine PixelSprite frames without duplicate standing character")
+	near("workbench");var key_event:=InputEventKey.new();key_event.physical_keycode=KEY_E;key_event.pressed=true;arena._unhandled_input(key_event)
+	check(arena.leisure_kind=="guitar" and not arena.ui.has_open_workbench(),"holding E for guitar near a facility does not open that facility")
+	var before: float=arena.world_time;arena.progress_leisure(7.5)
+	check(arena.world_time==before+900 and arena.survival.sanity==50 and arena.survival.energy==0,"half performance costs time only and grants no partial reward")
+	var progress: float=arena.leisure_elapsed;arena.ui.toggle_character();arena._physics_process(10)
+	check(paused and arena.leisure_elapsed==progress and arena.world_time==before+900,"inventory pauses performance and calendar")
+	arena.use_item(0);check(not paused and arena.leisure_elapsed==progress,"repeat inventory action resumes current progress instead of restarting")
+	arena.progress_leisure(7.5)
+	check(arena.leisure_kind=="" and arena.survival.sanity==58 and arena.bag.count("guitar")==1,"completion restores eight without consuming guitar")
+	check(arena.survival.leisure_days.guitar==floori(arena.world_time/86400) and not arena.survival.leisure_days.has("sofa"),"player daily guitar quota is independent of sofa")
+	arena.use_item(0);check(arena.leisure_kind=="" and arena.bag.count("guitar")==1 and is_instance_valid(arena.ui.active_dialog),"second performance refuses in popup without consuming item")
+	arena.ui.close_notice(arena.ui.active_dialog);arena.survival.leisure_days.clear();arena.world_time=86300;arena.survival.sanity=50
+	arena.use_item(0);arena.progress_leisure(15)
+	check(arena.survival.leisure_days.guitar==1,"performance across midnight records completion day")
+	arena.survival.leisure_days.clear();arena.survival.sanity=50;arena.use_item(0);arena.progress_leisure(3);arena.player.velocity=Vector2(1,0);arena.advance_leisure(1)
+	check(arena.leisure_kind=="" and arena.survival.sanity==50 and not arena.survival.leisure_days.has("guitar"),"moving cancels partial performance without reward or quota")
+	arena.player.velocity=Vector2.ZERO;arena.use_item(0);arena.progress_leisure(3);arena.bag.entries.clear();arena.advance_leisure(1)
+	check(arena.leisure_kind=="" and not arena.survival.leisure_days.has("guitar"),"losing guitar cancels without creating item or daily reward")
+	arena.bag.add("guitar",1);arena.set_phase("field");arena.use_item(0)
+	check(arena.leisure_kind=="" and arena.bag.count("guitar")==1,"field use refuses without consuming guitar")
+	check(not arena.persistence_enabled,"guitar slice keeps saves disabled")
+	arena.free();paused=false;await process_frame;print("GUITAR: ",checks," checks; failed=",failed);quit(1 if failed else 0)

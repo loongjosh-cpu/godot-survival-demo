@@ -1,0 +1,64 @@
+{
+  "date": "2026-10-25",
+  "generation": "two GPT static sheets, no character or animal animation",
+  "PixelSpriteCalls": 0,
+  "processing": "alpha .38; inspected prop boundaries 0..30%..57.5%..100% because generator table wider than equal columns; trap states share normalized canvas/union crop/scale; butcher nearest fit56x52; icon sheet3x3 nearest fit28x28 plus4px padding",
+  "assets": [
+    {
+      "path": "home/hunting-props-source-v1.png",
+      "sha256": "aa51d2780690ac1fe27aac146af5b0920906de85e9bbf855f92b1335da0e0526"
+    },
+    {
+      "path": "home/hunting-icons-source-v1.png",
+      "sha256": "f4be20a25a463a34c50496ba2b7058b89613c6e59da052493ed2df336c9387ad"
+    },
+    {
+      "path": "home/hunting-trap-open-runtime-v1.png",
+      "sha256": "7509ca3541a6b0a2d4d49386219e423ee74274451fb15cd5b095dc4be3652236"
+    },
+    {
+      "path": "home/hunting-trap-closed-runtime-v1.png",
+      "sha256": "e8838b751ef8d968bf316372185d37e45eeef8900156a6e9bc8640f4a1927e03"
+    },
+    {
+      "path": "home/butcher-table-runtime-v1.png",
+      "sha256": "1ce83b69484526317fae0e84514cf7f7492bcc0594c927eaec7fb7bfbe1de272"
+    },
+    {
+      "path": "icons/carcass_small.png",
+      "sha256": "59dcf9fd214e3449661051e00ee42e2ba6ae6324e982102233753df9772d8c2d"
+    },
+    {
+      "path": "icons/carcass_medium.png",
+      "sha256": "7f62e7c97875553c7cb8efcce7ac49caac948c83d68fa9308e2541bdfed708a9"
+    },
+    {
+      "path": "icons/carcass_large.png",
+      "sha256": "ef93cfbd5e1ce4d6af8eaac152a80dce422f63c3b724ef0827c52220a43db6b5"
+    },
+    {
+      "path": "icons/raw_meat.png",
+      "sha256": "0fd0675ff12f4f95b5c5fd0bfc5973f34d120ac5b1e8520d46fe5e5302de2cd2"
+    },
+    {
+      "path": "icons/egg.png",
+      "sha256": "b4c9709a0ccb8249b860c8bb04fd5d72ee99db1b2ff718b68f70d21ba448edb1"
+    },
+    {
+      "path": "icons/feather.png",
+      "sha256": "be3bd08132ee2df01c48e48a651fa39197847d78941d99b5b1f8c536802a08c8"
+    },
+    {
+      "path": "icons/animal_fat.png",
+      "sha256": "b230e0af95a03d0bf8fdf1f95f0089d919eeed0c2971779fbcfc7df2090be13e"
+    },
+    {
+      "path": "icons/bone.png",
+      "sha256": "9998b5a504c1db21707764f69175fb66af83d8b1da7b04d04fc2b7907ea9e06d"
+    },
+    {
+      "path": "icons/antler.png",
+      "sha256": "ca5b99f6dc14989d5447f24c02c8cbf326dd5e3baa9783d16f592a455a323335"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "HUNT-001",
+    "name": "田鼠屠宰",
+    "inputs": {
+      "carcass_rat": 1
+    },
+    "outputs": {
+      "raw_meat": 1
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认最低10分钟、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-002",
+    "name": "鸽子屠宰",
+    "inputs": {
+      "carcass_pigeon": 1
+    },
+    "outputs": {
+      "raw_meat": 1,
+      "feather": 1
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认最低10分钟、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-003",
+    "name": "青蛙屠宰",
+    "inputs": {
+      "carcass_frog": 1
+    },
+    "outputs": {
+      "raw_meat": 1
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认最低10分钟、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-004",
+    "name": "松鼠屠宰",
+    "inputs": {
+      "carcass_squirrel": 1
+    },
+    "outputs": {
+      "raw_meat": 1,
+      "leather": 1,
+      "bone": 1
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认最低10分钟、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-005",
+    "name": "黄鼠狼屠宰",
+    "inputs": {
+      "carcass_weasel": 1
+    },
+    "outputs": {
+      "raw_meat": 1,
+      "leather": 1,
+      "bone": 1
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认最低10分钟、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-006",
+    "name": "野兔屠宰",
+    "inputs": {
+      "carcass_rabbit": 1
+    },
+    "outputs": {
+      "raw_meat": 2,
+      "leather": 1,
+      "bone": 1
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认最低10分钟、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-007",
+    "name": "野鸡屠宰",
+    "inputs": {
+      "carcass_pheasant": 1
+    },
+    "outputs": {
+      "raw_meat": 2,
+      "feather": 2,
+      "bone": 1
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认最低10分钟、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-008",
+    "name": "野鸭屠宰",
+    "inputs": {
+      "carcass_duck": 1
+    },
+    "outputs": {
+      "raw_meat": 2,
+      "feather": 2,
+      "animal_fat": 1,
+      "bone": 1
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认最低10分钟、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-009",
+    "name": "蛇屠宰",
+    "inputs": {
+      "carcass_snake": 1
+    },
+    "outputs": {
+      "raw_meat": 2,
+      "leather": 1,
+      "bone": 1
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认最低10分钟、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-010",
+    "name": "獾屠宰",
+    "inputs": {
+      "carcass_badger": 1
+    },
+    "outputs": {
+      "raw_meat": 3,
+      "leather": 1,
+      "animal_fat": 1,
+      "bone": 2
+    },
+    "minutes": 10,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认保留原工时、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-011",
+    "name": "野山羊屠宰",
+    "inputs": {
+      "carcass_goat": 1
+    },
+    "outputs": {
+      "raw_meat": 5,
+      "leather": 2,
+      "animal_fat": 1,
+      "bone": 3
+    },
+    "minutes": 15,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认保留原工时、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-012",
+    "name": "野猪屠宰",
+    "inputs": {
+      "carcass_boar": 1
+    },
+    "outputs": {
+      "raw_meat": 6,
+      "leather": 2,
+      "animal_fat": 2,
+      "bone": 4
+    },
+    "minutes": 15,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认保留原工时、精力3与原产出；"
+  },
+  {
+    "id": "HUNT-013",
+    "name": "鹿屠宰",
+    "inputs": {
+      "carcass_deer": 1
+    },
+    "outputs": {
+      "raw_meat": 7,
+      "leather": 3,
+      "bone": 4,
+      "antler": 1
+    },
+    "minutes": 15,
+    "energy": 3,
+    "facility": "屠宰台",
+    "approval": "2026-10-25用户确认保留原工时、精力3与原产出；"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-25",
+  "source_tool": "GPT imagegen static inventory icon",
+  "pixelsprite_cost_this_batch": 0,
+  "animation": "res://pixelsprite/survivor-activities/guitar/runtime/ (reused 2026-10-24)",
+  "processing": "alpha .38; tight crop; proportional nearest; 32x32 fit plus padding",
+  "files": [
+    {
+      "path": "art-tests/expedition/art/home/guitar-source-v1.png",
+      "sha256": "d4c48fddc79885372951eb3dcbe719584575e0984c3e621dfd3b7aba645b4f2a"
+    },
+    {
+      "path": "art-tests/expedition/art/icons/guitar.png",
+      "sha256": "133ae2e611cf8abe128d2e126d7da734b68206c7a92b55e44218052ae7e2c10f"
+    }
+  ]
+}

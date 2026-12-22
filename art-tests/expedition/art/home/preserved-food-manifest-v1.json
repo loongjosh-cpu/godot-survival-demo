@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-24",
+  "tool": "imagegen builtin",
+  "calls": 5,
+  "pixelsprite_calls": 0,
+  "spec": "Single isolated transparent muted olive/brown/tan pixel props; slightly top-down front. Drying rack2x1 tile/52x48 max, pickling vat1tile/30x38max. Food icons alpha-cropped then nearest32px. Chopped vegetable jar and whole cucumber jar distinct.",
+  "entries": [
+    {
+      "id": "drying_rack",
+      "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\drying_rack-source-v1.png",
+      "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\drying_rack-runtime-v1.png",
+      "c_source": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-5fe1d1c5-1332-4ad7-9a29-a5cc250bd8af.png",
+      "source_sha256": "cd1f8243fd6bdeda167cc3ff85a5efada95cdb83c52afd3dcfedf5866cbc90e5",
+      "runtime_sha256": "cd1f8243fd6bdeda167cc3ff85a5efada95cdb83c52afd3dcfedf5866cbc90e5"
+    },
+    {
+      "id": "pickling_vat",
+      "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\pickling_vat-source-v1.png",
+      "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\pickling_vat-runtime-v1.png",
+      "c_source": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-74206f82-e659-4338-b843-badfe86ebaa8.png",
+      "source_sha256": "97ad33b128def4815d9ee6f033c5846a95cdbca378441e21bcdf95a5235980e1",
+      "runtime_sha256": "97ad33b128def4815d9ee6f033c5846a95cdbca378441e21bcdf95a5235980e1"
+    },
+    {
+      "id": "dried_mushrooms",
+      "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\dried_mushrooms-source-v1.png",
+      "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\icons\\dried_mushrooms.png",
+      "c_source": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-2f51b824-2e35-4681-a46e-9c39d51b5972.png",
+      "source_sha256": "5e430d64295b6f73c67ea62831cbc1169e070b9af977065eedbc437d2c16df4d",
+      "runtime_sha256": "24ec4e258731d3d5b5ed1e953db6e662c4eb057242c7b2f8eeeb567f215d7691"
+    },
+    {
+      "id": "pickled_vegetables",
+      "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\pickled_vegetables-source-v1.png",
+      "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\icons\\pickled_vegetables.png",
+      "c_source": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-a1a60a1a-3853-40dc-b1cb-e84c59be1719.png",
+      "source_sha256": "56561365dd825c1dedd579b415dc25b0bae90f55fe6d11ec122597a088011902",
+      "runtime_sha256": "f682351afe46e72e49385ebd1101848cf29122a98c293985de5648b71a1a1446"
+    },
+    {
+      "id": "pickled_cucumber",
+      "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\pickled_cucumber-source-v1.png",
+      "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\icons\\pickled_cucumber.png",
+      "c_source": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-9950f53a-1572-471b-a8a7-f987f62a922e.png",
+      "source_sha256": "e762670fcbeed1beff74bba8e8e70906ce69e264938d31b4e80fe5dd540b30af",
+      "runtime_sha256": "cba808930151c137fd3bfb51a6ad15c0bfdb29adef38c5dff631de09d46842e3"
+    }
+  ],
+  "cleanup": "All five C sources matched D source hashes, D runtimes verified against manifest, exact C files deleted and absence verified"
+}

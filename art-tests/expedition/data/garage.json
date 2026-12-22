@@ -1,0 +1,137 @@
+[
+  {
+    "id": "repair",
+    "name": "修复车库",
+    "recipe": "BUILD-067",
+    "inputs": {
+      "sheet": 3,
+      "reinforced_plate": 2,
+      "fasteners": 5
+    },
+    "minutes": 90,
+    "energy": 10,
+    "work_wh": 0
+  },
+  {
+    "id": "bicycle",
+    "name": "自行车",
+    "recipe": "BUILD-063",
+    "inputs": {
+      "iron": 3,
+      "rubber": 1,
+      "fasteners": 2
+    },
+    "minutes": 30,
+    "energy": 4,
+    "work_wh": 0,
+    "factor": 0.75,
+    "art": "res://expedition/art/home/bicycle-garage-v1.png"
+  },
+  {
+    "id": "motorcycle",
+    "name": "摩托车",
+    "recipe": "BUILD-064",
+    "inputs": {
+      "sheet": 2,
+      "parts": 3,
+      "rubber": 2
+    },
+    "minutes": 60,
+    "energy": 8,
+    "work_wh": 100,
+    "factor": 0.5,
+    "art": "res://expedition/art/home/motorcycle-garage-v1.png"
+  },
+  {
+    "id": "gas_car",
+    "name": "油车",
+    "recipe": "BUILD-065",
+    "inputs": {
+      "sheet": 4,
+      "glass": 1,
+      "rubber": 2,
+      "mechanical_module": 1
+    },
+    "minutes": 90,
+    "energy": 10,
+    "work_wh": 100,
+    "factor": 0.4,
+    "art": "res://expedition/art/home/gas_car-garage-v1.png"
+  },
+  {
+    "id": "electric_car",
+    "name": "电车",
+    "recipe": "BUILD-066",
+    "inputs": {
+      "sheet": 4,
+      "rubber": 2,
+      "power_module": 1,
+      "controller": 1
+    },
+    "minutes": 90,
+    "energy": 10,
+    "work_wh": 100,
+    "factor": 0.4,
+    "art": "res://expedition/art/home/electric_car-garage-v1.png"
+  },
+  {
+    "id": "trunk1",
+    "name": "后备箱一级",
+    "recipe": "MOD-001",
+    "inputs": {
+      "reinforced_plate": 2,
+      "fasteners": 6
+    },
+    "minutes": 240,
+    "energy": 30,
+    "work_wh": 100
+  },
+  {
+    "id": "trunk2",
+    "name": "后备箱二级",
+    "recipe": "MOD-002",
+    "inputs": {
+      "reinforced_plate": 4,
+      "carbon_plate": 1
+    },
+    "minutes": 240,
+    "energy": 30,
+    "work_wh": 100
+  },
+  {
+    "id": "economy1",
+    "name": "能耗一级",
+    "recipe": "MOD-003",
+    "inputs": {
+      "wire": 4,
+      "plastic": 2
+    },
+    "minutes": 240,
+    "energy": 30,
+    "work_wh": 100
+  },
+  {
+    "id": "economy2",
+    "name": "能耗二级",
+    "recipe": "MOD-004",
+    "inputs": {
+      "controller": 1,
+      "wire": 6
+    },
+    "minutes": 240,
+    "energy": 30,
+    "work_wh": 100
+  },
+  {
+    "id": "trailer",
+    "name": "拖车装置",
+    "recipe": "MOD-005",
+    "inputs": {
+      "reinforced_plate": 3,
+      "sheet": 4
+    },
+    "minutes": 240,
+    "energy": 30,
+    "work_wh": 100
+  }
+]

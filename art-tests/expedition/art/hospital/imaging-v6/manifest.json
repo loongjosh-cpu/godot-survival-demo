@@ -1,0 +1,64 @@
+{
+  "camera": {
+    "elevation": 30,
+    "ground_depth": 0.5,
+    "height": 0.8660254037844386
+  },
+  "assets": {
+    "imaging-bed": {
+      "canvas": [
+        144,
+        144
+      ],
+      "body": [
+        144,
+        110
+      ],
+      "source_sha256": "7758fc1eba388012684197cae3c6129f257e69ea3b2114c1ff23544a6cd14090"
+    },
+    "microscope": {
+      "canvas": [
+        24,
+        32
+      ],
+      "body": [
+        22,
+        32
+      ],
+      "source_sha256": "2407a22ee16e53685832c70900aec0da0663adb9042363001b9a1fb25fb85090"
+    },
+    "lab-bench": {
+      "canvas": [
+        96,
+        352
+      ],
+      "method": "orthographic countertop/front planes with repeated material UV, independently generated microscope and same-camera tube modules",
+      "original_footprint": [
+        48,
+        144
+      ]
+    },
+    "lab-table": {
+      "canvas": [
+        96,
+        216
+      ],
+      "method": "orthographic countertop/front planes with repeated material UV, independently generated microscope and same-camera tube modules",
+      "original_footprint": [
+        48,
+        72
+      ]
+    }
+  },
+  "console_source_sha256": "c65c6e537824701d7a995f2c8b457ab2b856777784bc89b66379229cfe229f6c",
+  "bench_material_source_sha256": "a43729d2929e249976629d0ce98d57657915e95fea746974949a3323ad5c1416",
+  "selection": "Whole-bench generated shelving variants rejected; final long/short benches use material UV planes and independent equipment modules. These images add no separate inventories or interactions.",
+  "output_sha256": {
+    "console.png": "6e1d6f51ded8f17e3815e52deff8c206a98416678388b69c503347f4a74a86fb",
+    "imaging-bed.png": "dc17421af08285931da0dee31db4552b0e32330e37512d84c2c65bafec667f46",
+    "lab-bench.png": "6dca538ead77cca6b9ad4d23899e2b2d62be0cd4e16f4864131f401e58e7a6bf",
+    "lab-table.png": "f7b7971bb2ab6213032a8d462d772895f426eb8d3f75972374d813d026ebba6c",
+    "microscope.png": "3211c4552a7c7ab4841ea2342db7c10de93322891176e121a46432f30af3d52d"
+  },
+  "layout_sha256": "a366b39bd2847f1e74ce7a46f1d6c05261460ee927852aec9d25328f4b2e992e"
+}

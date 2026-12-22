@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-19",
+  "imagegen_calls": 3,
+  "PixelSprite_calls": 0,
+  "assets": [
+    {
+      "path": "mushroom-bed-source-v1.png",
+      "sha256": "9815d6a5493db3566e369bc0c4e32714768d67774778bbf886c620afa330d4a3"
+    },
+    {
+      "path": "mushroom-bed-runtime-v1.png",
+      "sha256": "edb12d7413ee054fbec6a9a371b7963759814e06467b6a2549ededefd3048476"
+    },
+    {
+      "path": "mushroom-source-v1.png",
+      "sha256": "0ec6adebebf8ed9cd888c9d757a70f707932ec4552159ccd1e015303b223968a"
+    },
+    {
+      "path": "mushroom-soup-source-v1.png",
+      "sha256": "fc3f0ddfad3f62b6156d373d3b7d590e63e04c734467dede3f599ac81b1e46e9"
+    },
+    {
+      "path": "../icons/mushroom.png",
+      "sha256": "24be07b188ad1a6a79a0d360a16a3305f96e2197bbdd91b024731b69031091c4"
+    },
+    {
+      "path": "../icons/mushroom_soup.png",
+      "sha256": "112a32380e4e6625e3a2c8e2ab245e8eb629b6bf351490f9d53353d7cc810c14"
+    }
+  ],
+  "processing": "alpha0.38; tight crop; proportional nearest; mushroom bed32x52; icons28x28;4px padding",
+  "c_sources_deleted_after_hash_check": [
+    "exec-09898f15-ee0a-4c3d-9822-dc8a95fdd9c4.png",
+    "exec-9bce8c0b-9fd7-463d-86df-82cffb136fc5.png",
+    "exec-8f80a21c-1763-4620-a8ce-ab638304ad36.png"
+  ]
+}

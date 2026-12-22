@@ -1,0 +1,6 @@
+{
+  "mode": "built-in image_gen edit",
+  "reference": "solar-source-v1.png",
+  "prompt": "Edit the reference game sprite into a BEAUTIFUL HORIZONTAL LANDSCAPE solar panel. The solar CELL PANEL itself must be much WIDER LEFT-TO-RIGHT than tall, approximately 2.4:1 width to height. Six columns by two rows of broad muted blue-grey solar cells. Low compact olive-grey worn metal frame on two short sturdy supports, panel tilted gently toward viewer. Total object silhouette about 1.8:1 wide, not tall or narrow. Keep the 2D cartoon pixel-art survival-game style, chunky intentional pixel clusters, clean readable dark contour, muted olive and desaturated blue, subtle wear, strong simple readable silhouette at final 64 by 36 pixels. Near-front orthographic elevated view with horizontal front edge and vertical supports, no isometric diamond, no pronounced side face. Entire single object centered, transparent background, no ground, no floor shadow, NO glow or halo, no scenery, no text, no people. Redesign the shape and proportions; do not just rotate the old tall panel. Reference is style/palette only; original portrait orientation must be replaced.",
+  "PixelSpriteCalls": 0
+}

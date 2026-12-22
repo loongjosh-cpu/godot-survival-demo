@@ -1,0 +1,32 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				26,
+				28
+			],
+			"runtime": "res://expedition/art/icons/alfalfa.png",
+			"sha256": "55602544c7259074fb6cbb90680a1386abd7290a3079fb65cf7110fba5508432"
+		},
+		{
+			"body": [
+				22,
+				28
+			],
+			"runtime": "res://expedition/art/icons/alfalfa_seeds.png",
+			"sha256": "7eb5b886afd58e9aa92e9c512d5ee6d564a79049e097d91e8afad70d6b3f4e35"
+		},
+		{
+			"body": [
+				24,
+				25
+			],
+			"runtime": "res://expedition/art/icons/alfalfa_plant.png",
+			"sha256": "535c6f35a2d93a3e24e976f501702002303347ddbc70b932866d4ae883562bff"
+		}
+	],
+	"processing": "3 equal cells; alpha .38; tight crop; nearest; padding4",
+	"sha256": "308436f8e183c0b293c847d07a0dbf4a4a32dc3b3198a783739d76cc0446c74e",
+	"source": "res://expedition/art/home/alfalfa-source-v1.png"
+}

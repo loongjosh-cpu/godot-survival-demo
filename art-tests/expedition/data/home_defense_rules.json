@@ -1,0 +1,50 @@
+{
+  "approval": "用户2026-10-16确认；敌人构成与未列字段不在本配置批准范围",
+  "durability": {
+    "living": 100,
+    "planting": 100,
+    "production": 150,
+    "storage": 200,
+    "garage": 300,
+    "fence": 200,
+    "sandbag": 400,
+    "barbed_wire": 80,
+    "turret": 150,
+    "railgun": 250,
+    "wood_gate": 250,
+    "reinforced_gate": 400,
+    "armored_gate": 600,
+    "flamer": 200
+  },
+  "initial_garage_health": 50,
+  "weapons": {
+    "turret": {
+      "damage": 10,
+      "shots_per_second": 1,
+      "range_cells": 8,
+      "idle_watts": 10,
+      "firing_watts": 150
+    },
+    "railgun": {
+      "damage": 20,
+      "shots_per_second": 0.75,
+      "range_cells": 10,
+      "idle_watts": 50,
+      "firing_watts": 200
+    }
+  },
+  "internal_categories": [
+    "living",
+    "planting",
+    "production",
+    "storage",
+    "garage"
+  ],
+  "target_priority": [
+    "detected_player",
+    "blocking_facility",
+    "internal_facility"
+  ],
+  "sanity_per_raid": 5,
+  "sanity_per_destroyed_facility": 3
+}

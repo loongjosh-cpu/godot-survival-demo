@@ -1,0 +1,82 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				45,
+				68
+			],
+			"canvas": [
+				70,
+				73
+			],
+			"runtime": "res://expedition/art/home/fridge-closed-runtime-v1.png",
+			"sha256": "7fac791dd10febef99c82ed80949b9a579a74b98516bc1cdf88b14ca59149044"
+		},
+		{
+			"body": [
+				66,
+				69
+			],
+			"canvas": [
+				70,
+				73
+			],
+			"runtime": "res://expedition/art/home/fridge-open-runtime-v1.png",
+			"sha256": "e3017f964ea2fd81928d209c154477df9132188bbd05db0c97afe6e8893b4f04"
+		},
+		{
+			"body": [
+				70,
+				47
+			],
+			"canvas": [
+				75,
+				75
+			],
+			"runtime": "res://expedition/art/home/freezer-closed-runtime-v1.png",
+			"sha256": "90c6b2f14d1b1aafc2780d10d8c928b7374cba5083c08d8ee5604e309a878b66"
+		},
+		{
+			"body": [
+				71,
+				71
+			],
+			"canvas": [
+				75,
+				75
+			],
+			"runtime": "res://expedition/art/home/freezer-open-runtime-v1.png",
+			"sha256": "8f4eabb4edc0722b3861111d06b10def838d987ef49b07e3ace0a82dfa7fd5a9"
+		},
+		{
+			"body": [
+				26,
+				27
+			],
+			"canvas": [
+				30,
+				31
+			],
+			"runtime": "res://expedition/art/home/nursery-runtime-v1.png",
+			"sha256": "60ffb947e40762a8d81efeb986fc546d1fdf952006773a9f56ee9c1f9a70575f"
+		},
+		{
+			"body": [
+				94,
+				52
+			],
+			"canvas": [
+				98,
+				56
+			],
+			"runtime": "res://expedition/art/home/greenhouse-runtime-v1.png",
+			"sha256": "6ecd7c3737f2eb9f2d2bf2cd94f251f22a1a3467898e45fa18a644e7b02c0d79"
+		}
+	],
+	"processing": "alpha .38; cold 2x2 cells; paired states share closed scale and base left/bottom; garden observed split at36% (generated widths unequal); tight proportional nearest",
+	"sources": {
+		"cold-storage-source-v1.png": "f6b7ebc3743acb733354e384ea498cc884480ddee949d89cc39840cea3f39d4a",
+		"powered-garden-source-v1.png": "4f245e5b54621da1b94892f99bbc41f1f0de93b13bf9ddddb34b17ef0d619d23"
+	}
+}

@@ -1,0 +1,16 @@
+{
+  "source": "docs/家园防御设计.md；docs/能源系统设计.md",
+  "approval": "2026-10-26用户同意三组家园防御收尾方案",
+  "damage_per_second": 10,
+  "spray_seconds": 6,
+  "cooldown_seconds": 10,
+  "linger_seconds": 6,
+  "heat_per_second": 0.5,
+  "length_cells": 2,
+  "width_cells": 2,
+  "fuel_heat": {
+    "alcohol": 30,
+    "diesel": 40,
+    "gasoline": 60
+  }
+}

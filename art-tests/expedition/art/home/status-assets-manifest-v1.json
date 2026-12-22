@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-24",
+  "tool": "GPT imagegen for static assets only",
+  "style": "cartoon pixel art; slightly top-down; muted olive/brown; transparent; crisp outlines",
+  "processing": "alpha threshold .38, tight crop, uniform nearest-neighbour scale, 4px total canvas padding",
+  "files": [
+    {
+      "path": "sofa-source-v1.png",
+      "sha256": "fa204f2e7b3f5e7c34cc728be566ad9ba2fe78881ac2b873392f20b7622dcbf8"
+    },
+    {
+      "path": "sofa-runtime-v1.png",
+      "sha256": "95ec021b5de30f3e06fb32ba2d379d850173c53d0a1cc127eb84401133820105"
+    },
+    {
+      "path": "sleeping_pill-source-v1.png",
+      "sha256": "b81751c6290367cf9bebd68215385429d0358eec1ca9fb34677dfbf3719646da"
+    },
+    {
+      "path": "whiskey-source-v1.png",
+      "sha256": "6da5b30b49dfeb8ce5931ba384b5a8237d291933d9cfb5be3380aad775901a5e"
+    }
+  ],
+  "source_cleanup": "six exact C-drive sources removed after D-drive SHA256 comparison; no other files touched",
+  "character_animation": "PixelSprite, see pixelsprite/survivor-activities/manifest.json"
+}

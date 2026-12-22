@@ -1,0 +1,9 @@
+{
+  "prompt": "Use case: stylized-concept. One transparent pixel-art inventory/status sprite sheet, exactly THREE columns THREE rows of equal cells. Muted survival game coarse pixel icons, strong dark outlines, soft upper-left highlights, each fully isolated centered with wide 15 percent empty margins, readable at20px, no text/numbers/grid/borders/background. Nine symbolic medical icons, NOT realistic injury photos and no graphic gore. Row1: scratched tan forearm silhouette with one small red diagonal mark; pale cloth dressing with two red streaks representing laceration; small circular red tooth impressions representing bite wound. Row2: stylized ivory bone with zigzag crack representing fracture; purple/red droplet with small sickly green halo representing wound infection; pale green skull with hourglass-like dark outline representing zombie infection. Row3: small brown antibiotic pill bottle with white cap and two pale tablets; sealed small cyan-green serum vial with silver cap; two small wooden splint strips tied with cream bandage. Palette dusty tan, cream, muted burgundy, olive, cyan. Simple distinct silhouettes, same visual weight; truly transparent alpha all outside objects. No ground, no props, no labels, no visual cell guides. First six are status icons and last three are actual usable-item icons. Entire object stays inside its own cell, no stray pixels.",
+  "grid": [
+    3,
+    3
+  ],
+  "generations": 1,
+  "PixelSpriteCalls": 0
+}

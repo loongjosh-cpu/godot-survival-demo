@@ -1,0 +1,1344 @@
+[
+  {
+    "id": "small_planter",
+    "recipe": "BUILD-017",
+    "name": "小型盆栽",
+    "footprint": [
+      1,
+      1
+    ],
+    "inputs": {
+      "wood": 2
+    },
+    "minutes": 10,
+    "energy": 2,
+    "kind": "planter",
+    "slots": 1,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/planter-runtime-v1.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "large_planter",
+    "recipe": "BUILD-018",
+    "name": "大型盆栽",
+    "footprint": [
+      2,
+      2
+    ],
+    "inputs": {
+      "wood": 4,
+      "cloth": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "kind": "planter",
+    "slots": 2,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/planter-runtime-v1.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "basic_kitchen",
+    "recipe": "BUILD-008",
+    "name": "简易厨房",
+    "footprint": [
+      2,
+      2
+    ],
+    "inputs": {
+      "wood": 3,
+      "iron": 2
+    },
+    "minutes": 20,
+    "energy": 3,
+    "kind": "kitchen",
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/kitchen-runtime-v1.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "well",
+    "recipe": "BUILD-032",
+    "name": "水井",
+    "footprint": [
+      2,
+      2
+    ],
+    "inputs": {
+      "well_kit": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "kind": "well",
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/well-runtime-v1.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "furnace",
+    "recipe": "BUILD-003",
+    "name": "熔炉",
+    "footprint": [
+      2,
+      2
+    ],
+    "inputs": {
+      "iron": 6,
+      "parts": 1
+    },
+    "minutes": 40,
+    "energy": 6,
+    "kind": "furnace",
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/furnace-runtime-v1.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "sewing_table",
+    "recipe": "BUILD-004",
+    "name": "缝纫台",
+    "footprint": [
+      2,
+      1
+    ],
+    "inputs": {
+      "wood": 3,
+      "thread": 2
+    },
+    "minutes": 15,
+    "energy": 2,
+    "kind": "sewing",
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/sewing-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "electric_kitchen",
+    "recipe": "BUILD-009",
+    "name": "完善厨房",
+    "footprint": [
+      3,
+      2
+    ],
+    "inputs": {
+      "iron": 4,
+      "sheet": 2,
+      "parts": 2
+    },
+    "minutes": 45,
+    "energy": 6,
+    "kind": "electric_kitchen",
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/electric-kitchen-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "fridge",
+    "recipe": "BUILD-015",
+    "name": "冰箱",
+    "footprint": [
+      2,
+      2
+    ],
+    "kind": "cold_storage",
+    "capacity": [
+      6,
+      8
+    ],
+    "slots": 0,
+    "continuous_watts": 70,
+    "temperature_bonus": 0,
+    "growth_multiplier": 1.0,
+    "shared": false,
+    "inputs": {
+      "sheet": 2,
+      "wire": 1,
+      "electronics": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/fridge-closed-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "freezer",
+    "recipe": "BUILD-016",
+    "name": "冰柜",
+    "footprint": [
+      3,
+      3
+    ],
+    "kind": "cold_storage",
+    "capacity": [
+      10,
+      12
+    ],
+    "slots": 0,
+    "continuous_watts": 150,
+    "temperature_bonus": 0,
+    "growth_multiplier": 1.0,
+    "shared": false,
+    "inputs": {
+      "sheet": 3,
+      "wire": 2,
+      "electronics": 1
+    },
+    "minutes": 75,
+    "energy": 10,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/freezer-closed-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "greenhouse",
+    "recipe": "BUILD-019",
+    "name": "温室",
+    "footprint": [
+      4,
+      3
+    ],
+    "kind": "planter",
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 6,
+    "continuous_watts": 200,
+    "growth_multiplier": 1.2,
+    "shared": false,
+    "inputs": {
+      "glass": 3,
+      "plastic": 2,
+      "sheet": 2
+    },
+    "minutes": 75,
+    "energy": 10,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/greenhouse-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "id": "nursery",
+    "recipe": "BUILD-021",
+    "name": "育苗箱",
+    "footprint": [
+      1,
+      2
+    ],
+    "kind": "planter",
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 1,
+    "continuous_watts": 50,
+    "growth_multiplier": 1.2,
+    "shared": false,
+    "inputs": {
+      "wood": 2,
+      "plastic": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/nursery-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持"
+  },
+  {
+    "recipe": "BUILD-033",
+    "name": "太阳能板（小）",
+    "inputs": {
+      "glass": 1,
+      "copper": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "id": "small_solar",
+    "footprint": [
+      1,
+      1
+    ],
+    "kind": "power",
+    "power_type": "solar",
+    "watts": 100,
+    "capacity_wh": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/small-solar-runtime-v3.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "recipe": "BUILD-034",
+    "name": "太阳能板（中）",
+    "inputs": {
+      "glass": 2,
+      "wire": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "id": "medium_solar",
+    "footprint": [
+      2,
+      1
+    ],
+    "kind": "power",
+    "power_type": "solar",
+    "watts": 300,
+    "capacity_wh": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/medium-solar-runtime-v3.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "recipe": "BUILD-035",
+    "name": "太阳能板（大）",
+    "inputs": {
+      "glass": 3,
+      "wire": 2,
+      "plastic": 1,
+      "power_module": 1
+    },
+    "minutes": 60,
+    "energy": 8,
+    "approval": "用户确认本次材料调整（2026-10-14）；原工时保留，原未定精力/能源/其它字段不自动冻结；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "id": "large_solar",
+    "footprint": [
+      2,
+      2
+    ],
+    "kind": "power",
+    "power_type": "solar",
+    "watts": 800,
+    "capacity_wh": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/large-solar-runtime-v3.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "recipe": "BUILD-036",
+    "name": "小型发电机",
+    "inputs": {
+      "sheet": 2,
+      "wire": 1,
+      "parts": 2
+    },
+    "minutes": 45,
+    "energy": 6,
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "id": "small_generator",
+    "footprint": [
+      2,
+      2
+    ],
+    "kind": "power",
+    "power_type": "generator",
+    "watts": 1000,
+    "capacity_wh": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/generator-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "heat_per_hour": 5
+  },
+  {
+    "recipe": "BUILD-037",
+    "name": "大型发电机",
+    "inputs": {
+      "sheet": 3,
+      "wire": 2,
+      "mechanical_module": 1
+    },
+    "minutes": 75,
+    "energy": 10,
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "id": "large_generator",
+    "footprint": [
+      3,
+      3
+    ],
+    "kind": "power",
+    "power_type": "generator",
+    "watts": 3000,
+    "capacity_wh": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/large-generator-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "heat_per_hour": 15
+  },
+  {
+    "recipe": "BUILD-040",
+    "name": "蓄电箱（小）",
+    "inputs": {
+      "plastic": 2,
+      "wire": 1,
+      "power_module": 1
+    },
+    "minutes": 40,
+    "energy": 6,
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "id": "small_battery",
+    "footprint": [
+      2,
+      1
+    ],
+    "kind": "power",
+    "power_type": "battery",
+    "watts": 0,
+    "capacity_wh": 2000,
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/battery-runtime-v1.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "recipe": "BUILD-041",
+    "name": "蓄电箱（大）",
+    "inputs": {
+      "plastic": 3,
+      "wire": 2,
+      "power_module": 2
+    },
+    "minutes": 60,
+    "energy": 8,
+    "approval": "用户确认本次材料调整（2026-10-14）；原工时保留，原未定精力/能源/其它字段不自动冻结；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "id": "large_battery",
+    "footprint": [
+      2,
+      2
+    ],
+    "kind": "power",
+    "power_type": "battery",
+    "watts": 0,
+    "capacity_wh": 8000,
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/large-battery-runtime-v2.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "stone_mill",
+    "name": "石磨",
+    "inputs": {
+      "wood": 3,
+      "iron": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "approval": "原记录状态继承，未冻结；来源表头及原有确认/候选状态保留；原记录状态与来源保留。；本轮补值：普通成品1/缺失主动工时与精力按批准档位，原明确数量与精力保持",
+    "recipe": "BUILD-007",
+    "kind": "mill",
+    "footprint": [
+      1,
+      2
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/stone-mill-runtime-v1.png",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "automatic_turret",
+    "name": "自动炮塔",
+    "recipe": "BUILD-057",
+    "inputs": {
+      "sheet": 2,
+      "mechanical_module": 1,
+      "controller": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "kind": "turret",
+    "footprint": [
+      2,
+      2
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/turret-runtime-v2.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "配方继承原批准状态；2026-10-17用户确认门外部署与索敌规则"
+  },
+  {
+    "id": "sandbag",
+    "name": "沙包",
+    "recipe": "BUILD-052",
+    "inputs": {
+      "cloth": 2,
+      "wood": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "kind": "sandbag",
+    "footprint": [
+      1,
+      1
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/sandbag-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "配方沿总表；用户2026-10-16确认沙包耐久400与阻挡规则"
+  },
+  {
+    "id": "railgun",
+    "name": "电磁炮",
+    "recipe": "BUILD-058",
+    "inputs": {
+      "controller": 1,
+      "power_module": 1,
+      "mechanical_module": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "kind": "railgun",
+    "footprint": [
+      3,
+      3
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/railgun-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "继承原配方；2026-10-19用户确认索敌/铁丝网减速边界"
+  },
+  {
+    "id": "barbed_wire",
+    "name": "铁丝网",
+    "recipe": "BUILD-054",
+    "inputs": {
+      "sheet": 1,
+      "fasteners": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "kind": "barbed_wire",
+    "footprint": [
+      1,
+      1
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/barbed-wire-runtime-v1.png",
+    "source": "docs/生产配方总表.md",
+    "approval": "继承原配方；2026-10-19用户确认索敌/铁丝网减速边界"
+  },
+  {
+    "id": "wood_bed",
+    "name": "木床",
+    "recipe": "BUILD-024",
+    "inputs": {
+      "wood": 4
+    },
+    "minutes": 10,
+    "energy": 2,
+    "kind": "bed",
+    "sleep_restore": 20,
+    "footprint": [
+      2,
+      1
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/wood-bed-v1.png",
+    "source": "docs/生产配方总表.md；docs/精力与工作设计.md",
+    "approval": "沿已有床四档用户规则与总表配方，不新增设施升级"
+  },
+  {
+    "id": "iron_bed",
+    "name": "铁架床",
+    "recipe": "BUILD-025",
+    "inputs": {
+      "iron": 4,
+      "fasteners": 2
+    },
+    "minutes": 20,
+    "energy": 3,
+    "kind": "bed",
+    "sleep_restore": 30,
+    "footprint": [
+      2,
+      1
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/iron-bed-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/精力与工作设计.md",
+    "approval": "沿已有床四档用户规则与总表配方，不新增设施升级"
+  },
+  {
+    "id": "comfortable_bed",
+    "name": "舒适的床",
+    "recipe": "BUILD-026",
+    "inputs": {
+      "plank": 2,
+      "cloth": 4
+    },
+    "minutes": 40,
+    "energy": 6,
+    "kind": "bed",
+    "sleep_restore": 40,
+    "footprint": [
+      2,
+      2
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/comfortable-bed-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/精力与工作设计.md",
+    "approval": "沿已有床四档用户规则与总表配方，不新增设施升级"
+  },
+  {
+    "id": "luxury_bed",
+    "name": "豪华双人床",
+    "recipe": "BUILD-027",
+    "inputs": {
+      "plank": 3,
+      "cloth": 6,
+      "adhesive": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "kind": "bed",
+    "sleep_restore": 60,
+    "footprint": [
+      3,
+      2
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/luxury-bed-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/精力与工作设计.md",
+    "approval": "沿已有床四档用户规则与总表配方，不新增设施升级"
+  },
+  {
+    "id": "mushroom_bed",
+    "name": "菌床",
+    "recipe": "BUILD-022",
+    "inputs": {
+      "wood": 3,
+      "cloth": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "kind": "planter",
+    "slots": 2,
+    "mushroom_only": true,
+    "footprint": [
+      1,
+      2
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/mushroom-bed-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/种植与烹饪设计.md",
+    "approval": "沿已有需暗作物规则；2026-10-19用户确认两槽及物品规格"
+  },
+  {
+    "id": "distiller",
+    "name": "蒸馏器",
+    "recipe": "BUILD-005",
+    "inputs": {
+      "copper": 3,
+      "glass": 2
+    },
+    "minutes": 40,
+    "energy": 6,
+    "kind": "distiller",
+    "footprint": [
+      2,
+      1
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/distiller-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-21用户确认保留原配方及既列工时/精力/能源并接入；不改成本"
+  },
+  {
+    "id": "medical_table",
+    "name": "医疗台",
+    "recipe": "BUILD-028",
+    "inputs": {
+      "sheet": 1,
+      "glass": 1,
+      "clean_cloth": 2
+    },
+    "minutes": 40,
+    "energy": 6,
+    "kind": "medical",
+    "footprint": [
+      2,
+      2
+    ],
+    "capacity": [
+      0,
+      0
+    ],
+    "slots": 0,
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/medical_table-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-21用户确认保留原配方及既列工时/精力/能源并接入；不改成本"
+  },
+  {
+    "id": "brewer",
+    "name": "酿酒装置",
+    "recipe": "BUILD-006",
+    "inputs": {
+      "wood": 4,
+      "glass": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "kind": "brewer",
+    "footprint": [
+      2,
+      2
+    ],
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/brewer-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-21用户确认保留原建造配方及工时/精力，后台费用另见酿酒规则"
+  },
+  {
+    "id": "composter",
+    "name": "堆肥箱",
+    "recipe": "BUILD-020",
+    "inputs": {
+      "wood": 2
+    },
+    "minutes": 10,
+    "energy": 2,
+    "kind": "composter",
+    "footprint": [
+      1,
+      1
+    ],
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/composter-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-22用户确认保留原输入与既列劳动成本并接入"
+  },
+  {
+    "id": "drying_rack",
+    "name": "晾晒架",
+    "recipe": "BUILD-013",
+    "inputs": {
+      "wood": 2,
+      "thread": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "kind": "drying",
+    "footprint": [
+      2,
+      1
+    ],
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/drying_rack-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-24用户确认保留原输入及既列劳动成本并接入"
+  },
+  {
+    "id": "pickling_vat",
+    "name": "腌制缸",
+    "recipe": "BUILD-014",
+    "inputs": {
+      "glass": 2,
+      "plastic": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "kind": "pickling",
+    "footprint": [
+      1,
+      1
+    ],
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/pickling_vat-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-24用户确认保留原输入及既列劳动成本并接入"
+  },
+  {
+    "id": "sofa",
+    "name": "沙发",
+    "recipe": "BUILD-029",
+    "inputs": {
+      "wood": 2,
+      "cloth": 5
+    },
+    "minutes": 30,
+    "energy": 4,
+    "kind": "sofa",
+    "footprint": [
+      2,
+      1
+    ],
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/sofa-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-24用户确认保留原配方接入"
+  },
+  {
+    "id": "treadmill",
+    "name": "跑步机",
+    "recipe": "BUILD-038",
+    "inputs": {
+      "sheet": 2,
+      "cloth": 2,
+      "fasteners": 3
+    },
+    "minutes": 30,
+    "energy": 4,
+    "kind": "treadmill",
+    "footprint": [
+      2,
+      2
+    ],
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/treadmill-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/能源系统设计.md",
+    "approval": "2026-10-25用户确认保留原配方接入"
+  },
+  {
+    "id": "manufacturing_table",
+    "name": "制造台",
+    "recipe": "BUILD-001",
+    "kind": "workbench",
+    "footprint": [
+      2,
+      2
+    ],
+    "inputs": {
+      "wood": 4,
+      "iron": 2
+    },
+    "minutes": 20,
+    "energy": 3,
+    "enabled": true,
+    "reason": "",
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "art": "res://expedition/art/workbench-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-26用户采用家园水/生产建造/天气能源初步方案，保留原输入/产出/工时/精力；用途边界按责任正文"
+  },
+  {
+    "id": "rain_collector",
+    "name": "雨水收集器",
+    "recipe": "BUILD-030",
+    "kind": "rain_collector",
+    "footprint": [
+      2,
+      2
+    ],
+    "inputs": {
+      "plastic": 2,
+      "glass": 1,
+      "filter_module": 1
+    },
+    "minutes": 40,
+    "energy": 6,
+    "enabled": true,
+    "reason": "",
+    "slots": 0,
+    "capacity": [
+      4,
+      4
+    ],
+    "shared": false,
+    "art": "res://expedition/art/home/rain_collector-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-26用户采用家园水/生产建造/天气能源初步方案，保留原输入/产出/工时/精力；用途边界按责任正文",
+    "outdoor_only": true
+  },
+  {
+    "id": "water_tank",
+    "name": "储水罐",
+    "recipe": "BUILD-031",
+    "kind": "water_tank",
+    "footprint": [
+      2,
+      2
+    ],
+    "inputs": {
+      "advanced_container": 1,
+      "rubber": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "enabled": true,
+    "reason": "",
+    "slots": 0,
+    "capacity": [
+      6,
+      6
+    ],
+    "shared": false,
+    "art": "res://expedition/art/home/water_tank-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-26用户采用家园水/生产建造/天气能源初步方案，保留原输入/产出/工时/精力；用途边界按责任正文"
+  },
+  {
+    "id": "wind_generator",
+    "name": "风力发电机",
+    "recipe": "BUILD-039",
+    "kind": "power",
+    "footprint": [
+      2,
+      2
+    ],
+    "inputs": {
+      "sheet": 2,
+      "wire": 2,
+      "mechanical_module": 1
+    },
+    "minutes": 45,
+    "energy": 6,
+    "enabled": true,
+    "reason": "",
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "art": "res://expedition/art/home/wind_generator-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-26用户采用家园水/生产建造/天气能源初步方案，保留原输入/产出/工时/精力；用途边界按责任正文",
+    "power_type": "wind",
+    "watts": 500,
+    "capacity_wh": 0,
+    "outdoor_only": true,
+    "preview_art": "res://expedition/art/home/wind_generator-preview-v1.png"
+  },
+  {
+    "id": "weather_station",
+    "name": "简易气象装置",
+    "recipe": "BUILD-062",
+    "kind": "weather_station",
+    "footprint": [
+      1,
+      1
+    ],
+    "inputs": {
+      "wire": 1,
+      "plastic": 1,
+      "glass": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "enabled": true,
+    "reason": "",
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "art": "res://expedition/art/home/weather_station-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园建造参数.md",
+    "approval": "2026-10-26用户采用家园水/生产建造/天气能源初步方案，保留原输入/产出/工时/精力；用途边界按责任正文",
+    "continuous_watts": 50
+  },
+  {
+    "id": "flamethrower",
+    "name": "火焰喷射装置",
+    "recipe": "BUILD-056",
+    "kind": "flamer",
+    "footprint": [
+      2,
+      2
+    ],
+    "inputs": {
+      "sheet": 2,
+      "wire": 1,
+      "mechanical_module": 1
+    },
+    "minutes": 20,
+    "energy": 3,
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/flamethrower-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园防御设计.md",
+    "approval": "2026-10-26用户确认家园防御收尾整组方案，原投入/占地/工时/精力保持；效果见防御/能源正文"
+  },
+  {
+    "id": "acoustic_panel",
+    "name": "隔音墙",
+    "recipe": "BUILD-059",
+    "kind": "soundwall",
+    "footprint": [
+      2,
+      1
+    ],
+    "inputs": {
+      "cloth": 5,
+      "wood": 2,
+      "adhesive": 1
+    },
+    "minutes": 25,
+    "energy": 4,
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/acoustic_panel-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/家园防御设计.md",
+    "approval": "2026-10-26用户确认家园防御收尾整组方案，原投入/占地/工时/精力保持；效果见防御/能源正文"
+  },
+  {
+    "id": "hunting_trap",
+    "name": "诱捕陷阱",
+    "recipe": "BUILD-010",
+    "inputs": {
+      "thread": 2,
+      "wood": 1
+    },
+    "minutes": 10,
+    "energy": 2,
+    "kind": "hunting_trap",
+    "footprint": [
+      1,
+      1
+    ],
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/hunting-trap-open-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/狩猎与诱捕设计.md",
+    "approval": "2026-10-25用户确认保留原输入/工时/精力"
+  },
+  {
+    "id": "large_hunting_trap",
+    "name": "大型捕兽夹（限家园外圈）",
+    "recipe": "BUILD-011",
+    "inputs": {
+      "iron": 2,
+      "parts": 2
+    },
+    "minutes": 15,
+    "energy": 2,
+    "kind": "hunting_trap",
+    "footprint": [
+      1,
+      1
+    ],
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/hunting-trap-open-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/狩猎与诱捕设计.md",
+    "approval": "2026-10-25用户确认原建造成本；2026-10-26用户确认混合捕获、直接待拾取，取消补刀，屠宰产出不改",
+    "large_capture": true
+  },
+  {
+    "id": "butcher_table",
+    "name": "屠宰台",
+    "recipe": "BUILD-012",
+    "inputs": {
+      "wood": 4,
+      "iron": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "kind": "butcher",
+    "footprint": [
+      2,
+      2
+    ],
+    "slots": 0,
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "reason": "",
+    "art": "res://expedition/art/home/butcher-table-runtime-v1.png",
+    "source": "docs/生产配方总表.md；docs/狩猎与诱捕设计.md",
+    "approval": "2026-10-25用户确认保留原输入/工时/精力"
+  },
+  {
+    "id": "network_station",
+    "recipe": "BUILD-060",
+    "name": "网络基站",
+    "footprint": [
+      3,
+      3
+    ],
+    "inputs": {
+      "sheet": 2,
+      "wire": 2,
+      "controller": 1,
+      "power_module": 1
+    },
+    "minutes": 90,
+    "energy": 10,
+    "kind": "network_station",
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "continuous_watts": 30,
+    "art": "res://expedition/art/home/network_station.svg"
+  },
+  {
+    "id": "drone_platform",
+    "recipe": "BUILD-068",
+    "name": "无人机平台",
+    "footprint": [
+      3,
+      3
+    ],
+    "inputs": {
+      "sheet": 2,
+      "controller": 1,
+      "power_module": 1
+    },
+    "minutes": 90,
+    "energy": 10,
+    "kind": "drone_platform",
+    "capacity": [
+      0,
+      0
+    ],
+    "shared": false,
+    "enabled": true,
+    "continuous_watts": 50,
+    "art": "res://expedition/art/home/drone_platform.svg"
+  }
+]

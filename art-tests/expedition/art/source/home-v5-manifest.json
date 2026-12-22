@@ -1,0 +1,74 @@
+[
+  {
+    "key": "city",
+    "source_c": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-6949c56f-fece-4e91-95a2-6767df2ddfdc.png",
+    "source_d": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\source\\home-v5-city-ruins-v1.png",
+    "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\city-ruins-v1.png",
+    "sha256": "a422754c14aca397df5b33039d01848b8bdbd142f9f301ea6bd4ce30ac8d859c",
+    "size": [
+      1056,
+      960
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "mode": "built-in imagegen",
+    "technical_processing": "nearest-neighbor runtime resize; alpha-bounds crop for props; no painted edits",
+    "source_c_removed_after_sha256_verification": true
+  },
+  {
+    "key": "up",
+    "source_c": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-5d868d84-be08-4efe-bbb9-e3eb76377554.png",
+    "source_d": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\source\\home-v5-wood-stairs-up-v1.png",
+    "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\wood-stairs-up-v1.png",
+    "sha256": "d8378e0b7a9af41a3a271944487f5b6cb70c16d33f889e42eccc2103c2e02273",
+    "size": [
+      72,
+      88
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "mode": "built-in imagegen",
+    "technical_processing": "nearest-neighbor runtime resize; alpha-bounds crop for props; no painted edits",
+    "source_c_removed_after_sha256_verification": true
+  },
+  {
+    "key": "down",
+    "source_c": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-90696258-faad-4aa1-85c8-5c72a0c765d9.png",
+    "source_d": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\source\\home-v5-wood-stairs-down-v1.png",
+    "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\wood-stairs-down-v1.png",
+    "sha256": "db3c03b494d6ce25d7037efeb78daf14bc694c88501f50a516b0378aa400e7fc",
+    "size": [
+      72,
+      72
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "mode": "built-in imagegen",
+    "technical_processing": "nearest-neighbor runtime resize; alpha-bounds crop for props; no painted edits",
+    "source_c_removed_after_sha256_verification": true
+  },
+  {
+    "key": "hatch",
+    "source_c": "C:\\Users\\20694\\.codex\\generated_images\\01a1239d-3760-7490-8979-1e73d05e2f3f\\exec-68698c56-0a67-4291-895f-c7ee56a92862.png",
+    "source_d": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\source\\home-v5-basement-hatch-v1.png",
+    "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\basement-hatch-v1.png",
+    "sha256": "8b78ceebc961b59331c69c705392173406286911b6caa2d036c5714bf2215196",
+    "size": [
+      64,
+      48
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "mode": "built-in imagegen",
+    "technical_processing": "nearest-neighbor runtime resize; alpha-bounds crop for props; no painted edits",
+    "source_c_removed_after_sha256_verification": true
+  }
+]

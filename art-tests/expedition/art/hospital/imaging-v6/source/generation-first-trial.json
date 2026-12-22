@@ -1,0 +1,426 @@
+{
+  "imaging-bed": {
+    "seconds": 56.99,
+    "prompt_id": "a4594db0-db7d-4e67-bb37-1483312ad7cd",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.38,
+          "strength_clip": 0.38
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture sprite, one compact hospital imaging examination table with a connected C-shaped radiography arm at the LEFT, open C arc in a vertical plane opening to the right, small upper imaging head and lower detector, muted sage examination couch extending horizontally RIGHT on a steel pedestal, no pillow or blanket, clear complete connected C silhouette and entire table, slightly elevated orthographic view from SOUTH at thirty degrees, coherent fine metal and upholstery pixel clusters, subtle wear, soft upper left light, whole isolated object on uniform warm ivory background, follow reference proportions exactly, intricately shaded hand-painted pixel art, rich small coherent pixel clusters, brushed metal grain, small frame screws and inset panel seams, natural local edge wear, detailed material surfaces"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "top down plan view, diagonal isometric diamond, perspective vanishing point, room, floor, extra objects, person, text, watermark, wooden crate, blood, exaggerated scratches, glossy 3D render, blurry, flat vector icon"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20115501,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.52
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "surgery/imaging-bed"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "imaging-bed-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "49, 3754",
+      "52, 4083",
+      "53, 5489",
+      "51, 5936",
+      "54, 7186",
+      "55, 7198",
+      "56, 7153",
+      "57, 7188",
+      "56, 7190",
+      "57, 7190",
+      "58, 7193",
+      "58, 7196",
+      "58, 7200",
+      "58, 7200",
+      "59, 7200",
+      "59, 7200",
+      "59, 7200",
+      "57, 7200",
+      "60, 7201",
+      "60, 7201",
+      "61, 7202",
+      "60, 7202",
+      "60, 7204",
+      "62, 7247",
+      "63, 7253",
+      "61, 7255",
+      "61, 3149",
+      "57, 3144"
+    ]
+  },
+  "lab-bench": {
+    "seconds": 41.96,
+    "prompt_id": "1ffa3a34-e2f8-492a-b990-4b5f14dbf114",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.38,
+          "strength_clip": 0.38
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture sprite, one NORTH SOUTH aligned hospital laboratory workbench, long continuous bench with three separated work areas, ivory countertop, sage gray metal doors at near SOUTH end, a small detailed microscope at near end, tube rack and shallow specimen trays on the worktop, equipment sits on the original tabletop, orthographic camera thirty degrees above ground from SOUTH, maintain vertical long axis and coherent shortened top planes, whole object with margin, coherent fine metal and upholstery pixel clusters, subtle wear, soft upper left light, whole isolated object on uniform warm ivory background, follow reference proportions exactly, intricately shaded hand-painted pixel art, rich small coherent pixel clusters, brushed metal grain, small frame screws and inset panel seams, natural local edge wear, detailed material surfaces"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "top down plan view, diagonal isometric diamond, perspective vanishing point, room, floor, extra objects, person, text, watermark, wooden crate, blood, exaggerated scratches, glossy 3D render, blurry, flat vector icon"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20115602,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.52
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "surgery/lab-bench"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "lab-bench-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "57, 3144",
+      "59, 4591",
+      "59, 5160",
+      "59, 6575",
+      "60, 7314",
+      "63, 7269",
+      "62, 7304",
+      "63, 7330",
+      "62, 7334",
+      "63, 7326",
+      "63, 7322",
+      "64, 7317",
+      "66, 7321",
+      "63, 7322",
+      "62, 7321",
+      "61, 7335",
+      "61, 7329",
+      "61, 7335",
+      "61, 7345",
+      "61, 7345",
+      "59, 2994"
+    ]
+  },
+  "lab-table": {
+    "seconds": 35.6,
+    "prompt_id": "01535d63-0cec-426b-8ff3-a8a35e0b264e",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.38,
+          "strength_clip": 0.38
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture sprite, one NORTH SOUTH aligned hospital laboratory workbench, short deep lab bench, ivory countertop, sage gray metal doors at near SOUTH end, a small detailed microscope at near end, tube rack and shallow specimen trays on the worktop, equipment sits on the original tabletop, orthographic camera thirty degrees above ground from SOUTH, maintain vertical long axis and coherent shortened top planes, whole object with margin, coherent fine metal and upholstery pixel clusters, subtle wear, soft upper left light, whole isolated object on uniform warm ivory background, follow reference proportions exactly, intricately shaded hand-painted pixel art, rich small coherent pixel clusters, brushed metal grain, small frame screws and inset panel seams, natural local edge wear, detailed material surfaces"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "top down plan view, diagonal isometric diamond, perspective vanishing point, room, floor, extra objects, person, text, watermark, wooden crate, blood, exaggerated scratches, glossy 3D render, blurry, flat vector icon"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20115703,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.52
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "surgery/lab-table"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "lab-table-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "59, 2994",
+      "59, 4584",
+      "59, 6641",
+      "59, 7317",
+      "61, 7316",
+      "61, 7346",
+      "62, 7349",
+      "62, 7349",
+      "63, 7363",
+      "64, 7365",
+      "62, 7356",
+      "62, 7354",
+      "62, 7351",
+      "63, 7351",
+      "64, 7364",
+      "64, 7304",
+      "62, 7295",
+      "60, 2813"
+    ]
+  }
+}

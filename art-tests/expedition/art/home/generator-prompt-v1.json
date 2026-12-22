@@ -1,0 +1,13 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Create one transparent isolated game pixel-art prop: a small portable improvised fuel generator in a square tubular olive iron frame, compact engine with dark circular alternator vent, little muted red fuel tank above, short exhaust pipe, rubber feet, front control switch. Reference is STYLE AND CAMERA ONLY, do not make another battery. Front-facing slightly top-down orthographic, horizontal front edge, no isometric diagonal. Same muted olive-grey worn metal, sparse rust chips, blue-grey shadows, crisp readable pixel clusters. Full body fits 48x48 world pixel footprint, target body about48x44, slightly wider than tall. No text, logos, cables trailing outside, smoke, backdrop, ground slab. Transparent alpha. All parts within compact frame, bottom feet aligned for game ground anchor.",
+  "reference": "battery-source-v1.png",
+  "dimensions": [
+    48,
+    44
+  ],
+  "footprint": [
+    2,
+    2
+  ]
+}

@@ -1,0 +1,29 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				72,
+				37
+			],
+			"processing": "alpha .38, used region, proportional nearest fit",
+			"runtime": "res://expedition/art/home/medium-solar-runtime-v1.png",
+			"runtime_sha256": "e8e0759a989252f8ecb97fba08d611954a7f8c3884d2c8a9437e44142088a360",
+			"source": "res://expedition/art/home/medium-solar-source-v1.png",
+			"source_sha256": "7095d9aeb35328ea9a4735d9f6aad33165ed0f8ad92b2d74b90ddfd16e204cba"
+		},
+		{
+			"body": [
+				96,
+				44
+			],
+			"processing": "alpha .38, used region, proportional nearest fit",
+			"runtime": "res://expedition/art/home/large-solar-runtime-v1.png",
+			"runtime_sha256": "a3a395730e3ef9e83862bcc3d03fd4fe849d17828ebddea39562217928848ac8",
+			"source": "res://expedition/art/home/large-solar-source-v1.png",
+			"source_sha256": "c962a51804a4eaae12d33eb2c816e22815ad34444b29a1e162fb31ee1181b060"
+		}
+	],
+	"mode": "built-in image_gen edit",
+	"small_reference": "solar-source-v2.png"
+}

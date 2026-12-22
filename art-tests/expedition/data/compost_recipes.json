@@ -1,0 +1,44 @@
+[
+  {
+    "id": "COMPOST-001",
+    "name": "肥料",
+    "inputs": {
+      "spoiled_food": 3
+    },
+    "outputs": {
+      "fertilizer": 1
+    },
+    "minutes": 2880,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-22用户采用堆肥整组方案；原配方不改，投料即时精力2，后台不重复扣费"
+  },
+  {
+    "id": "COMPOST-003",
+    "name": "骨头堆肥",
+    "inputs": {
+      "bone": 2
+    },
+    "outputs": {
+      "fertilizer": 1
+    },
+    "minutes": 2880,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户同意骨头堆肥补值；投料即时基础精力2，不跳时，不与变质食物混配，沿既有后台操作"
+  },
+  {
+    "id": "COMPOST-002",
+    "name": "苜蓿堆肥",
+    "inputs": {
+      "alfalfa": 3
+    },
+    "outputs": {
+      "fertilizer": 1
+    },
+    "minutes": 1440,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认保留原配方/周期；投料即时基础精力2、不跳时，沿堆肥后台规则"
+  }
+]

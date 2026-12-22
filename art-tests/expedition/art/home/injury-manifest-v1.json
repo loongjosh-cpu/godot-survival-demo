@@ -1,0 +1,81 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				28,
+				28
+			],
+			"runtime": "res://expedition/art/icons/status_scratch.png",
+			"sha256": "7eac34b1fc3ffd193faa1fe10f414f1c441224fc4ac4fc2ac95638a56420bdba"
+		},
+		{
+			"body": [
+				28,
+				26
+			],
+			"runtime": "res://expedition/art/icons/status_tear.png",
+			"sha256": "f24f5d2c30adf0bcd7456c38324ac695cae67e7e2964b3bc3be2153d033cd5c2"
+		},
+		{
+			"body": [
+				26,
+				28
+			],
+			"runtime": "res://expedition/art/icons/status_bite.png",
+			"sha256": "03c7c4332cc0dc32dc034e31f35ce594085f58a0ceaa919f92766d0a20e542cf"
+		},
+		{
+			"body": [
+				25,
+				28
+			],
+			"runtime": "res://expedition/art/icons/status_fracture.png",
+			"sha256": "60a2d63b1744c7612221f2204c54a2abb9e5386a326ab6e2d90d21780467d0a8"
+		},
+		{
+			"body": [
+				25,
+				28
+			],
+			"runtime": "res://expedition/art/icons/status_wound_infection.png",
+			"sha256": "c76967892fcb44582fafa8115f7c3b669615d51d23586231e98ee13ab625f4d2"
+		},
+		{
+			"body": [
+				21,
+				28
+			],
+			"runtime": "res://expedition/art/icons/status_zombie_infection.png",
+			"sha256": "0cf49606ef6f73e2a87e3eedb26a9d48d014b6760ab9a120afd408682ff1e886"
+		},
+		{
+			"body": [
+				23,
+				28
+			],
+			"runtime": "res://expedition/art/icons/antibiotics.png",
+			"sha256": "eb4fe9b23ea74118e6f370152e7c9042cf817e5e05e908474ce5efe3d848ae53"
+		},
+		{
+			"body": [
+				14,
+				28
+			],
+			"runtime": "res://expedition/art/icons/serum.png",
+			"sha256": "a793eed6e86bd37cdc961cf66a208c18f4108d9ef192a25b96d56dfeaa502f90"
+		},
+		{
+			"body": [
+				28,
+				28
+			],
+			"runtime": "res://expedition/art/icons/splint.png",
+			"sha256": "688a80a7b4d62db27cef26df5f9fc3127f3ed4d3835608e89173a00964a419ad"
+		}
+	],
+	"generations": 1,
+	"processing": "3x3 atlas4px inset,alpha .38,tight crop proportional nearest,28px body/32 canvas",
+	"source": "res://expedition/art/home/injury-source-v1.png",
+	"source_sha256": "0d5e58ed1588aac48b611749a8f820c904ba470e290fd3e19c725c621ab9b86b"
+}

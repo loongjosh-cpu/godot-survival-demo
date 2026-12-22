@@ -1,0 +1,44 @@
+[
+  {
+    "id": "FOOD-034",
+    "name": "干菇",
+    "inputs": {
+      "mushroom": 2
+    },
+    "outputs": {
+      "dried_mushrooms": 1
+    },
+    "minutes": 1440,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-24用户采用原配方/食品效果及本批后台整组补值；投料即时精力2，无重复后台费用"
+  },
+  {
+    "id": "FOOD-036",
+    "name": "熏肉",
+    "inputs": {
+      "raw_meat": 2
+    },
+    "outputs": {
+      "smoked_meat": 1
+    },
+    "minutes": 1440,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认原配方/1日及后台整组补值；投料基础精力2、无能源、不自动续批"
+  },
+  {
+    "id": "FOOD-035",
+    "name": "葡萄干",
+    "inputs": {
+      "grape": 3
+    },
+    "outputs": {
+      "raisins": 1
+    },
+    "minutes": 1440,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/周期，投料即时基础精力2、不跳时、无能源，沿已有后台规则"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "mode": "built-in image_gen",
+  "PixelSpriteCalls": 0,
+  "assets": [
+    [
+      "solar",
+      "One isolated environment sprite for a 2D post-apocalyptic cartoon pixel art survival game: a SMALL narrow blue-grey photovoltaic solar panel on a simple low worn metal support frame, one panel only. Orthographic front view with elevated top-down camera, front edge horizontal, vertical supports, panel tilted toward viewer naturally, no pronounced right side or isometric diamond. Muted olive frame and desaturated blue grid cells, strong dark readable outline, coarse deliberate pixel clusters, no dense micro-noise or photorealism. Readable at 32 by 48 pixels. Entire object with feet centered, truly transparent background, no floor, no cast shadow, no scenery, no people, no text, no symbols or border."
+    ],
+    [
+      "battery",
+      "One isolated environment sprite for a 2D post-apocalyptic cartoon pixel art survival game: a small battered battery storage cabinet, squat rectangular olive-grey metal box with two dark red and black terminal caps on top, a tiny pale charge meter inset on the front and sturdy short rubber feet. Near-front orthographic elevated top-down camera, front edge horizontal and walls vertical, show modest top plane but no pronounced right side or isometric perspective. Muted desaturated olive grey with warm brown wear, strong readable dark contour, coarse deliberate cartoon pixel clusters, simple broad planes. Readable at 48 by 36 pixels. Entire one object centered, truly transparent background, no ground, no cast shadow, no scenery, no people, no letters or numbers or border."
+    ],
+    [
+      "grow-lamp",
+      "One isolated small prop sprite for a 2D post-apocalyptic cartoon pixel art survival game: a compact grow-light fixture mounted on a short inverted-L metal arm with a tiny base clamp, shallow olive metal rectangular reflector with pale warm cream light strip facing down. No plant or pot included. Near-front orthographic slightly elevated view, horizontal edges, vertical arm, no pronounced right face or isometric perspective. Muted olive and dark grey, dark outline, chunky readable cartoon pixel art, not photorealistic. Intended displayed size 24 by 28 pixels. Entire single fixture centered on truly transparent background, no light beam or glow outside the object, no floor, no cast shadow, no text, no border, no scenery."
+    ]
+  ]
+}

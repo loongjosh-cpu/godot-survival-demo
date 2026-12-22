@@ -1,0 +1,13 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Transparent game pixel-art prop, LARGE battery bank sibling to the reference SMALL battery. Same front-facing slightly top-down orthographic camera, horizontal front edge, worn olive metal, dark pixel outlines, restrained rust, cream meter, red/black terminals. Different structure: low broad protective steel rack holding TWO visible battery modules side by side, a shared narrow control rail above and four short feet. Compact approximately square total silhouette fits 2x2 world grid cells with runtime body48x48 pixels. Preserve reference art style and readable pixel clusters. Do not simply enlarge the one battery; show two distinct front access panels and reinforced frame. No text, logos, ground, cables outside footprint, no background. True transparent alpha.",
+  "reference": "battery-source-v1.png",
+  "dimensions": [
+    48,
+    48
+  ],
+  "footprint": [
+    2,
+    2
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-16",
+  "sources": [
+    {
+      "channel": "作者教程",
+      "title": "The Level Design Book / Parti",
+      "url": "https://book.leveldesignbook.com/process/layout/parti",
+      "read": "full text",
+      "lesson": "先明确核心空间概念"
+    },
+    {
+      "channel": "作者教程",
+      "title": "The Level Design Book / Massing",
+      "url": "https://book.leveldesignbook.com/process/blockout/massing",
+      "read": "full text",
+      "lesson": "功能与主次决定体量；过度碎形也会降低可读性"
+    },
+    {
+      "channel": "开发者教程",
+      "title": "Pete Ellis / Seeing the World as a Level Designer",
+      "url": "https://www.worldofleveldesign.com/categories/wold-members-tutorials/peteellis/seeing-the-world-as-level-designer.php",
+      "read": "text, no video playback",
+      "lesson": "转译真实环境特征与地标，避免只复制表面"
+    },
+    {
+      "channel": "开发者教程",
+      "title": "Pete Ellis / Pacing and Gameplay Beats Part 1",
+      "url": "https://www.worldofleveldesign.com/categories/wold-members-tutorials/peteellis/level-design-pacing-gameplay-beats-part1.php",
+      "read": "text",
+      "lesson": "体验段落先于房间细分；本项目保留自由探索"
+    },
+    {
+      "channel": "医院关卡作者拆解",
+      "title": "Kyle Hanselman / Hospital Shootout",
+      "url": "https://hanselmandesign.com/hospitalshootout",
+      "read": "full indexed text; direct fetch failed; embedded videos not watched",
+      "lesson": "每个空间明确玩法目的，再白盒/AI/实测迭代"
+    },
+    {
+      "channel": "作者复盘",
+      "title": "Kyle Hanselman / A Decade of Levels",
+      "url": "https://hanselmandesign.com/decade.html",
+      "read": "direct page text",
+      "lesson": "Water Plant/Alpha Sewers等早期作品暴露连接逻辑/过暗问题；不误归因医院项目"
+    },
+    {
+      "channel": "桌面探索设计",
+      "title": "Justin Alexander / Xandering the Dungeon",
+      "url": "https://thealexandrian.net/wordpress/13085/roleplaying-games/xandering-the-dungeon",
+      "read": "author text",
+      "lesson": "入口、环路与跨层连接让绕行和撤退成为有效选择"
+    },
+    {
+      "channel": "真实建筑机构",
+      "title": "Alvar Aalto Foundation / Paimio Sanatorium",
+      "url": "https://www.alvaraalto.fi/en/news/a-new-foundation-to-safeguard-the-future-of-the-paimio-sanatorium/",
+      "read": "official article; large conservation PDFs could not be opened",
+      "lesson": "功能分翼及其环境关系。不是照搬平面，也不等于本游戏建筑合规"
+    },
+    {
+      "channel": "社区真人讨论",
+      "title": "r/leveldesign / Any tips for designing levels in a top-down game?",
+      "url": "https://www.reddit.com/r/leveldesign/comments/1p0yeif/any_tips_for_designing_levels_in_a_topdown_game/",
+      "read": "post and visible replies",
+      "lesson": "从空间用途、连接与节奏出发；匿名经验而非行业标准"
+    },
+    {
+      "channel": "参与者环境制作",
+      "title": "Raja Ghosh / Crossfire X Hospital Corridor",
+      "url": "https://stotra.artstation.com/projects/d03b4W",
+      "read": "authored text; image labels",
+      "lesson": "模块化建筑与细化白盒可以并存；未推导游戏完整地图和AI数值"
+    }
+  ],
+  "limits": "No full video viewing or original-game playtest claimed. Paimio large PDFs rejected by web size limit; no imported assets."
+}

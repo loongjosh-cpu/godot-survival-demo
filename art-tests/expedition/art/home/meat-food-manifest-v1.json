@@ -1,0 +1,56 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				28,
+				24
+			],
+			"runtime": "res://expedition/art/icons/meat_soup.png",
+			"sha256": "24900ebe5cadf53e0800e8cb60a7ecc05e3847d3fca64caa4019aa0bc09e179f"
+		},
+		{
+			"body": [
+				28,
+				24
+			],
+			"runtime": "res://expedition/art/icons/bone_broth.png",
+			"sha256": "976d2496e57bf10835e882ca6ab6512c31bdf4081b693044dec7e95e81441998"
+		},
+		{
+			"body": [
+				28,
+				20
+			],
+			"runtime": "res://expedition/art/icons/roast_meat.png",
+			"sha256": "1749066703385e46b6a53fcccb5c4ef74165c88dc23cca060365ef4af5fe9bdf"
+		},
+		{
+			"body": [
+				28,
+				21
+			],
+			"runtime": "res://expedition/art/icons/fried_eggs.png",
+			"sha256": "939fd745c31e26bcc02bccef95925f075b52763f644888e5845da34dc18c4fc5"
+		},
+		{
+			"body": [
+				28,
+				22
+			],
+			"runtime": "res://expedition/art/icons/smoked_meat_eggs.png",
+			"sha256": "78cd8e6f44c217138a5ce17d1cb166996f209bc7e19d013306bd08dd112ccbf9"
+		},
+		{
+			"body": [
+				28,
+				24
+			],
+			"runtime": "res://expedition/art/icons/smoked_meat.png",
+			"sha256": "a25230b77268ed986149ed05078cbda15ab961dfabbb72cd729078f8c90ae118"
+		}
+	],
+	"processing": "3x2 cells; alpha .38; tight crop; nearest fit28; padding4",
+	"sha256": "e12000df14d29b3f6452900de84726a2aa6802e37b7ec85e76fa6ff20991825c",
+	"source": "res://expedition/art/home/meat-food-source-v1.png"
+}

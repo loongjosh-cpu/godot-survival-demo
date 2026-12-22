@@ -1,0 +1,1514 @@
+{
+  "status": "School unchanged; hospital B approved 2026-11-17, 38 points/10 pools/8 entities.",
+  "counts": {
+    "S": {
+      "1": 40,
+      "2": 45,
+      "3": 15
+    },
+    "M": {
+      "2": 45,
+      "3": 40,
+      "4": 15
+    },
+    "L": {
+      "3": 50,
+      "4": 35,
+      "5": 15
+    }
+  },
+  "rare_rates": {
+    "普通": 0.1,
+    "高值": 0.3,
+    "重点": 1.0
+  },
+  "entities": {
+    "drawer": {
+      "capacity": [
+        4,
+        3
+      ],
+      "seconds": 3
+    },
+    "locker": {
+      "capacity": [
+        6,
+        4
+      ],
+      "seconds": 4
+    },
+    "crate": {
+      "capacity": [
+        8,
+        5
+      ],
+      "seconds": 4
+    },
+    "toolbox": {
+      "capacity": [
+        6,
+        4
+      ],
+      "seconds": 4
+    },
+    "safe": {
+      "capacity": [
+        6,
+        4
+      ],
+      "seconds": 5
+    },
+    "pc": {
+      "capacity": [
+        4,
+        3
+      ],
+      "seconds": 4
+    },
+    "medkit": {
+      "capacity": [
+        6,
+        4
+      ],
+      "seconds": 4
+    },
+    "bag": {
+      "capacity": [
+        6,
+        4
+      ],
+      "seconds": 3
+    },
+    "cupboard": {
+      "capacity": [
+        6,
+        4
+      ],
+      "seconds": 4
+    }
+  },
+  "pools": {
+    "art": {
+      "name": "美术耗材",
+      "count": "S",
+      "normal": [
+        {
+          "id": "paper",
+          "weight": 35,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "cloth",
+          "weight": 30,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "thread",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "adhesive",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rare": []
+    },
+    "clothing": {
+      "name": "更衣个人用品",
+      "count": "M",
+      "normal": [
+        {
+          "id": "cloth",
+          "weight": 30,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "thread",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "rope",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "clean_cloth",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "ration",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "bandage",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "soft_shoes",
+          "weight": 45,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "canvas_pack",
+          "weight": 35,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "cloth_bag",
+          "weight": 20,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "computer": {
+      "name": "主机电子拆取",
+      "count": "S",
+      "normal": [
+        {
+          "id": "electronics",
+          "weight": 40,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "wire",
+          "weight": 25,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "plastic",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "copper",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "power_module",
+          "weight": 50,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "controller",
+          "weight": 35,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "communication_module",
+          "weight": 15,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "dry_food": {
+      "name": "食水干货",
+      "count": "M",
+      "normal": [
+        {
+          "id": "can",
+          "weight": 25,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "ration",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "water",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "flour",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "rice",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "sugar",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "marching_ration",
+          "weight": 35,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "chocolate",
+          "weight": 30,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "coffee_beans",
+          "weight": 20,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "cocoa_powder",
+          "weight": 15,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "first_aid": {
+      "name": "普通急救",
+      "count": "M",
+      "normal": [
+        {
+          "id": "bandage",
+          "weight": 30,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "clean_cloth",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "medicine",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "alcohol",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "splint",
+          "weight": 10,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "painkiller",
+          "weight": 5,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "antibiotics",
+          "weight": 60,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "strong_painkiller",
+          "weight": 40,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "laboratory": {
+      "name": "实验器材",
+      "count": "M",
+      "normal": [
+        {
+          "id": "glass",
+          "weight": 30,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "electronics",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "parts",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "copper",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "wire",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "clean_cloth",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "controller",
+          "weight": 30,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "power_module",
+          "weight": 25,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "mechanical_module",
+          "weight": 25,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "filter_module",
+          "weight": 20,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "materials": {
+      "name": "建设材料",
+      "count": "L",
+      "normal": [
+        {
+          "id": "wood",
+          "weight": 20,
+          "quantity": [
+            9,
+            15
+          ]
+        },
+        {
+          "id": "iron",
+          "weight": 20,
+          "quantity": [
+            9,
+            15
+          ]
+        },
+        {
+          "id": "copper",
+          "weight": 10,
+          "quantity": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "rubber",
+          "weight": 10,
+          "quantity": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "plastic",
+          "weight": 10,
+          "quantity": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "glass",
+          "weight": 10,
+          "quantity": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "plank",
+          "weight": 10,
+          "quantity": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "sheet",
+          "weight": 5,
+          "quantity": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "fasteners",
+          "weight": 5,
+          "quantity": [
+            1,
+            3
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "mechanical_module",
+          "weight": 30,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "reinforced_plate",
+          "weight": 30,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "filter_module",
+          "weight": 20,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "polymer",
+          "weight": 10,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "carbon_plate",
+          "weight": 10,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "office": {
+      "name": "办公资料",
+      "count": "S",
+      "normal": [
+        {
+          "id": "paper",
+          "weight": 50,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "plastic",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "parts",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "cigarette",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "wire",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "wristwatch",
+          "weight": 50,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "commemorative_coin",
+          "weight": 30,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "camera",
+          "weight": 20,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "safe": {
+      "name": "贵重保管",
+      "count": "S",
+      "normal": [
+        {
+          "id": "commemorative_coin",
+          "weight": 40,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "wristwatch",
+          "weight": 30,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "camera",
+          "weight": 20,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "whiskey",
+          "weight": 10,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "gold",
+          "weight": 100,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "school": {
+      "name": "教学个人用品",
+      "count": "S",
+      "normal": [
+        {
+          "id": "paper",
+          "weight": 45,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "thread",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "cloth",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "plastic",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "ration",
+          "weight": 5,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "commemorative_coin",
+          "weight": 60,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "wristwatch",
+          "weight": 40,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "name": "维修工具耗材",
+      "count": "M",
+      "normal": [
+        {
+          "id": "parts",
+          "weight": 25,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "fasteners",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "wire",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "adhesive",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "rope",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "repair_kit",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "crowbar",
+          "weight": 45,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "bolt_cutters",
+          "weight": 35,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "filter_module",
+          "weight": 20,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "medical": {
+      "name": "专业医疗",
+      "count": "M",
+      "normal": [
+        {
+          "id": "medicine",
+          "weight": 25,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "bandage",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "alcohol",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "clean_cloth",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "splint",
+          "weight": 10,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "painkiller",
+          "weight": 10,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "antibiotics",
+          "weight": 35,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "serum",
+          "weight": 20,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "strong_painkiller",
+          "weight": 20,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "stimulant",
+          "weight": 15,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "sleeping_pill",
+          "weight": 10,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "travel": {
+      "name": "旅行随身用品",
+      "count": "S",
+      "normal": [
+        {
+          "id": "ration",
+          "weight": 25,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "water",
+          "weight": 20,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "bandage",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "cloth",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "cigarette",
+          "weight": 15,
+          "quantity": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "paper",
+          "weight": 10,
+          "quantity": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "id": "wristwatch",
+          "weight": 40,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "camera",
+          "weight": 35,
+          "quantity": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "canvas_pack",
+          "weight": 25,
+          "quantity": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "points": {
+    "C01": {
+      "entity": "drawer",
+      "type": "desk_drawer",
+      "name": "101课桌抽屉",
+      "pool": "school",
+      "grade": "普通"
+    },
+    "C04": {
+      "entity": "locker",
+      "type": "material_cabinet",
+      "name": "维修材料柜",
+      "pool": "materials",
+      "grade": "普通"
+    },
+    "C05": {
+      "entity": "toolbox",
+      "type": "tool_chest",
+      "name": "维修工具箱",
+      "pool": "tools",
+      "grade": "高值"
+    },
+    "C06": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "医务药柜",
+      "pool": "first_aid",
+      "grade": "普通"
+    },
+    "C08": {
+      "entity": "crate",
+      "type": "supply_crate",
+      "name": "后勤补给箱",
+      "pool": "dry_food",
+      "grade": "高值",
+      "required_tool": "bolt_cutters"
+    },
+    "C09": {
+      "entity": "drawer",
+      "type": "desk_drawer",
+      "name": "201课桌抽屉",
+      "pool": "school",
+      "grade": "普通"
+    },
+    "C10": {
+      "entity": "toolbox",
+      "type": "tool_chest",
+      "name": "电脑零件箱",
+      "pool": "computer",
+      "grade": "高值"
+    },
+    "C11": {
+      "entity": "locker",
+      "type": "lab_cabinet",
+      "name": "实验材料柜",
+      "pool": "laboratory",
+      "grade": "普通"
+    },
+    "C12": {
+      "entity": "locker",
+      "type": "student_cabinet",
+      "name": "美术材料柜",
+      "pool": "art",
+      "grade": "普通"
+    },
+    "C03": {
+      "entity": "locker",
+      "type": "student_cabinet",
+      "name": "学生储物柜",
+      "pool": "clothing",
+      "grade": "普通"
+    },
+    "C15": {
+      "entity": "locker",
+      "type": "student_cabinet",
+      "name": "学生储物柜",
+      "pool": "clothing",
+      "grade": "普通"
+    },
+    "C13": {
+      "entity": "drawer",
+      "type": "filing_cabinet",
+      "name": "图书资料柜",
+      "pool": "office",
+      "grade": "高值"
+    },
+    "C07": {
+      "entity": "locker",
+      "type": "student_cabinet",
+      "name": "学生储物柜",
+      "pool": "clothing",
+      "grade": "普通"
+    },
+    "C02": {
+      "entity": "drawer",
+      "type": "filing_cabinet",
+      "name": "教师文件柜",
+      "pool": "office",
+      "grade": "高值",
+      "required_tool": "crowbar"
+    },
+    "C14": {
+      "entity": "safe",
+      "type": "safe",
+      "name": "档案保险柜",
+      "pool": "safe",
+      "grade": "重点",
+      "required_tool": "crowbar"
+    },
+    "C16": {
+      "entity": "locker",
+      "type": "lab_cabinet",
+      "name": "实验器材柜",
+      "pool": "laboratory",
+      "grade": "重点",
+      "required_tool": "crowbar"
+    },
+    "S01": {
+      "entity": "crate",
+      "type": "supply_crate",
+      "name": "食堂补给箱",
+      "pool": "dry_food",
+      "grade": "普通"
+    },
+    "S02": {
+      "entity": "crate",
+      "type": "supply_crate",
+      "name": "干货周转箱",
+      "pool": "dry_food",
+      "grade": "普通"
+    },
+    "S03": {
+      "entity": "locker",
+      "type": "student_cabinet",
+      "name": "体育馆更衣柜",
+      "pool": "clothing",
+      "grade": "普通"
+    },
+    "S04": {
+      "entity": "toolbox",
+      "type": "tool_chest",
+      "name": "体育馆维护箱",
+      "pool": "tools",
+      "grade": "普通"
+    },
+    "S05": {
+      "entity": "drawer",
+      "type": "filing_cabinet",
+      "name": "门卫抽屉柜",
+      "pool": "office",
+      "grade": "普通"
+    },
+    "S06": {
+      "entity": "crate",
+      "type": "supply_crate",
+      "name": "维修屋周转箱",
+      "pool": "materials",
+      "grade": "普通"
+    },
+    "H01": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "药窗药柜",
+      "pool": "first_aid",
+      "grade": "普通"
+    },
+    "H02": {
+      "entity": "medkit",
+      "type": "medical_case",
+      "name": "药窗备用医药箱",
+      "pool": "first_aid",
+      "grade": "高值"
+    },
+    "H03": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "诊室墙柜",
+      "pool": "first_aid",
+      "grade": "普通"
+    },
+    "H04": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "布草储物柜",
+      "pool": "clothing",
+      "grade": "普通"
+    },
+    "H05": {
+      "entity": "drawer",
+      "type": "filing_cabinet",
+      "name": "挂号抽屉",
+      "pool": "office",
+      "grade": "普通"
+    },
+    "H06": {
+      "entity": "pc",
+      "type": "computer_case",
+      "name": "挂号电脑主机",
+      "pool": "computer",
+      "grade": "普通"
+    },
+    "H07": {
+      "entity": "medkit",
+      "type": "medical_case",
+      "name": "普通处置医药箱",
+      "pool": "first_aid",
+      "grade": "高值"
+    },
+    "H08": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "检验器材柜",
+      "pool": "laboratory",
+      "grade": "高值"
+    },
+    "H09": {
+      "entity": "pc",
+      "type": "computer_case",
+      "name": "影像设备主机",
+      "pool": "computer",
+      "grade": "高值"
+    },
+    "H10": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "急诊分诊柜",
+      "pool": "first_aid",
+      "grade": "高值"
+    },
+    "H11": {
+      "entity": "medkit",
+      "type": "medical_case",
+      "name": "急诊床边医药箱",
+      "pool": "first_aid",
+      "grade": "普通"
+    },
+    "H12": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "急诊处置医疗柜",
+      "pool": "medical",
+      "grade": "高值"
+    },
+    "H13": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "护理工作站药柜",
+      "pool": "medical",
+      "grade": "普通"
+    },
+    "H14": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "护理准备柜",
+      "pool": "first_aid",
+      "grade": "普通"
+    },
+    "H15": {
+      "entity": "bag",
+      "type": "travel_bag",
+      "name": "留观室旅行袋",
+      "pool": "travel",
+      "grade": "普通"
+    },
+    "H16": {
+      "entity": "toolbox",
+      "type": "tool_chest",
+      "name": "维修工具箱",
+      "pool": "tools",
+      "grade": "高值"
+    },
+    "H17": {
+      "entity": "crate",
+      "type": "supply_crate",
+      "name": "维修周转箱",
+      "pool": "materials",
+      "grade": "普通"
+    },
+    "H18": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "后勤布草柜",
+      "pool": "clothing",
+      "grade": "普通"
+    },
+    "H19": {
+      "entity": "cupboard",
+      "type": "kitchen_cupboard",
+      "name": "后勤干粮橱柜",
+      "pool": "dry_food",
+      "grade": "普通"
+    },
+    "H20": {
+      "entity": "medkit",
+      "type": "medical_case",
+      "name": "救护车侧医药箱",
+      "pool": "first_aid",
+      "grade": "高值"
+    },
+    "H21": {
+      "entity": "toolbox",
+      "type": "tool_chest",
+      "name": "设备维护工具箱",
+      "pool": "tools",
+      "grade": "普通"
+    },
+    "H22": {
+      "entity": "bag",
+      "type": "travel_bag",
+      "name": "前厅遗留旅行袋",
+      "pool": "travel",
+      "grade": "普通"
+    },
+    "H23": {
+      "entity": "drawer",
+      "type": "filing_cabinet",
+      "name": "职工办公抽屉",
+      "pool": "office",
+      "grade": "普通"
+    },
+    "H24": {
+      "entity": "pc",
+      "type": "computer_case",
+      "name": "职工电脑主机",
+      "pool": "computer",
+      "grade": "普通"
+    },
+    "H25": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "上锁病历柜",
+      "pool": "office",
+      "grade": "高值",
+      "required_tool": "crowbar"
+    },
+    "H26": {
+      "entity": "cupboard",
+      "type": "kitchen_cupboard",
+      "name": "休息室干粮橱柜",
+      "pool": "dry_food",
+      "grade": "普通"
+    },
+    "H27": {
+      "entity": "bag",
+      "type": "travel_bag",
+      "name": "201病房旅行袋",
+      "pool": "travel",
+      "grade": "普通"
+    },
+    "H28": {
+      "entity": "bag",
+      "type": "travel_bag",
+      "name": "202病房旅行袋",
+      "pool": "travel",
+      "grade": "普通"
+    },
+    "H29": {
+      "entity": "bag",
+      "type": "travel_bag",
+      "name": "单人病房旅行袋",
+      "pool": "travel",
+      "grade": "高值"
+    },
+    "H30": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "值班室医疗柜",
+      "pool": "medical",
+      "grade": "高值"
+    },
+    "H31": {
+      "entity": "drawer",
+      "type": "filing_cabinet",
+      "name": "会议室抽屉",
+      "pool": "office",
+      "grade": "普通"
+    },
+    "H32": {
+      "entity": "medkit",
+      "type": "medical_case",
+      "name": "手术室医药箱",
+      "pool": "medical",
+      "grade": "高值"
+    },
+    "H33": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "术前准备柜",
+      "pool": "medical",
+      "grade": "高值"
+    },
+    "H34": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "上锁医疗储备柜",
+      "pool": "medical",
+      "grade": "重点",
+      "required_tool": "crowbar"
+    },
+    "H35": {
+      "entity": "crate",
+      "type": "supply_crate",
+      "name": "医疗储备包装箱",
+      "pool": "medical",
+      "grade": "高值"
+    },
+    "H36": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "消毒备品柜",
+      "pool": "medical",
+      "grade": "普通"
+    },
+    "H37": {
+      "entity": "medkit",
+      "type": "medical_case",
+      "name": "消毒备品台急救箱",
+      "pool": "first_aid",
+      "grade": "高值"
+    },
+    "H38": {
+      "entity": "locker",
+      "type": "medical_cabinet",
+      "name": "手术器械柜",
+      "pool": "laboratory",
+      "grade": "高值"
+    }
+  },
+  "cooldown_hours": 72,
+  "max_candidates": 9,
+  "approved_source_sha256": "bdf2151583fb61934d73758221a760852d50e9253f7834415669a980618c73a9"
+}

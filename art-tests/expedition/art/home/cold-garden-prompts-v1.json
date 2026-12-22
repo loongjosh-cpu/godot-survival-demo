@@ -1,0 +1,34 @@
+{
+  "mode": "built-in image_gen",
+  "prompts": [
+    {
+      "key": "coldStorageArt",
+      "ref": "battery-source-v1.png",
+      "prompt": "Use case: stylized-concept. Transparent pixel-art sprite atlas EXACT2 columns2 rows equal square cells, ample transparent padding. Four isolated post-apocalyptic appliances. TOP LEFT: CLOSED upright olive-grey refrigerator, two stacked doors, cream worn handles, small rusty edges, bottom feet. TOP RIGHT: same refrigerator OPEN main lower door revealing shelves; SAME camera, body height, scale and base center as top-left; door swings right. BOTTOM LEFT: CLOSED chest freezer broad low insulated metal box, lid on top, two latches and short feet, olive-grey. BOTTOM RIGHT: same chest freezer with lid lifted up revealing dark insulated cavity, SAME base/camera/scale as bottom-left. Reference is color/pixel-art style ONLY, do not draw batteries. Front-facing slight top-down orthographic, horizontal front edge, no isometric sideways angle. Crisp readable pixel clusters, muted olive steel, charcoal shading, restrained rust, no text/logos/scenery/items in shelves/grid/borders. Each isolated within its own cell, no overlap. True transparent alpha."
+    },
+    {
+      "key": "gardenPowerArt",
+      "ref": "planter-source-v1.png",
+      "prompt": "Use case: stylized-concept. Transparent pixel-art prop atlas EXACT2 columns1 row equal square cells, large transparent padding. LEFT CELL: one compact electrically heated seedling planter, wooden olive-metal tray filled dark soil, clear low glass canopy with small heater switch, rectangular footprint1x2 cells; NO sprouts/plants. RIGHT CELL: one small broad greenhouse planting unit, six dark soil pockets visible in two rows of three under clear low sloped glass roof on olive-metal and wood frame, no plants, footprint4x3 world cells, no separate room, self-contained buildable appliance. Reference style old brown wood/olive metal, front-facing slightly top-down orthographic, horizontal front edge, crisp pixel clusters, sparse rust, transparent glass lightly tinted blue-grey so dynamic plants can be drawn over. No characters/text/grid/borders/scenery/floor. Both distinct silhouettes, feet bottom centered, true transparent alpha."
+    }
+  ],
+  "runtime_maxima": {
+    "fridge": [
+      46,
+      68
+    ],
+    "freezer": [
+      70,
+      54
+    ],
+    "nursery": [
+      26,
+      48
+    ],
+    "greenhouse": [
+      94,
+      74
+    ]
+  },
+  "garden_actual_crop": "left36% and right64%, observed unequal generated atlas"
+}

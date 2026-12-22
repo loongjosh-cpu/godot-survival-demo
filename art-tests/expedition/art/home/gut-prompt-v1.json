@@ -1,0 +1,6 @@
+{
+  "prompt": "Use case: style-transfer. Make one transparent game status icon strip, exactly THREE equal square cells in one horizontal row, no grid or text, match muted chunky survival pixel art and dark outlines of provided medical icon sheet. Each complete isolated symbol centered with at least20% empty transparent margins, readable at20px. Left: green-gray stylized stomach with a small blue water droplet, representing gastrointestinal illness from untreated water. Middle: small brown slice of spoiled bread bearing three green mold spots and purple nausea marks, representing food poisoning. Right: pale curled worm silhouette above a muted red food/belly circle, representing parasites. Symbolic only, no graphic gore, no realistic medical photography. Distinct silhouettes and colors, upper-left light, no extra objects, no borders, no lettering, no scene/background or shadow. Three icons only, entirely within their cells, no stray pixels or overlap.",
+  "generations": 1,
+  "PixelSpriteCalls": 0,
+  "reference": "injury-source-v1.png"
+}

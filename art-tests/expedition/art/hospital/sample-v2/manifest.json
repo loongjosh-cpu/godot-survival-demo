@@ -1,0 +1,18 @@
+{
+  "seats": {
+    "size": [
+      144,
+      89
+    ],
+    "source_sha256": "77f44743b140de0a6af405d9a690c1f16608b6fc31ad939e5324d82508eafd74"
+  },
+  "counter": {
+    "size": [
+      288,
+      170
+    ],
+    "source_sha256": "1bf377fa37bd9f11ed29dd6582d542a8bc399bcd4ae40dc2d099273b138c9d96"
+  },
+  "floor": "Two 8x8 continuous-phase sets from accepted terrazzo; lobby and ER only, 96-world-pixel joints.",
+  "layout_sha256": "a366b39bd2847f1e74ce7a46f1d6c05261460ee927852aec9d25328f4b2e992e"
+}

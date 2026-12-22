@@ -1,0 +1,275 @@
+{
+  "PixelSpriteCalls": 0,
+  "assets": [
+    {
+      "body": [
+        20,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/onion.png",
+      "sha256": "c75f4f72de8669ba0723074732fa1069e2c835687b1fe5361dd7d829d7a664ef"
+    },
+    {
+      "body": [
+        25,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/beet.png",
+      "sha256": "d2a0264fa608e2d59c2865db02b9a5e25b8e3ae3003a52cc753b6aee2b9d6791"
+    },
+    {
+      "body": [
+        27,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/hops.png",
+      "sha256": "e1b95b0dc43aa5656c1d8562d035fb37c75ab44319d94ca0345da071d5674618"
+    },
+    {
+      "body": [
+        23,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/chili.png",
+      "sha256": "3c399629d40a7e401cd7bb9b12d647b311b347f399e1eaef7fedce7427d48314"
+    },
+    {
+      "body": [
+        28,
+        25
+      ],
+      "runtime": "res://expedition/art/icons/sweet_potato.png",
+      "sha256": "af414bec188e645fbd1657673b565a4aa2076a1879c7d37c3120a43be21d809d"
+    },
+    {
+      "body": [
+        21,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/tobacco.png",
+      "sha256": "f49752f2223b3e739ec4d2dc01f1be8fb11bf29e33e8358bbb8535b320f00078"
+    },
+    {
+      "body": [
+        28,
+        20
+      ],
+      "runtime": "res://expedition/art/icons/coffee_beans.png",
+      "sha256": "de606c18499803facdb1a2e120bee18e077873dcef25ee876288751a42a0d13b"
+    },
+    {
+      "body": [
+        26,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/grape.png",
+      "sha256": "16529c5cf5cf6aa1a38d8d380b1c8fbf443e1e03df9dd1a9aef504e8eee24e96"
+    },
+    {
+      "body": [
+        28,
+        20
+      ],
+      "runtime": "res://expedition/art/icons/cocoa_beans.png",
+      "sha256": "2a453f6e40cf2d2321fed2a933c409f8aa4db7da79b440a1481168f60c66b479"
+    },
+    {
+      "body": [
+        28,
+        23
+      ],
+      "runtime": "res://expedition/art/icons/roasted_sweet_potato.png",
+      "sha256": "1f06cbaac5c0aa84f97a05069eded8ebf0ccb260fe7cf87064794a6a00e8bce0"
+    },
+    {
+      "body": [
+        28,
+        25
+      ],
+      "runtime": "res://expedition/art/icons/cocoa_cookie.png",
+      "sha256": "87b898788a44774b7d7dc7e67ade8cd736ac2f7791774a737744a3f72b422f43"
+    },
+    {
+      "body": [
+        28,
+        23
+      ],
+      "runtime": "res://expedition/art/icons/meat_stew.png",
+      "sha256": "19fd83aafe8cf7f45d0d6694aa80e0dc4895a60a86b99e82f0505ff7c40b8c6f"
+    },
+    {
+      "body": [
+        28,
+        20
+      ],
+      "runtime": "res://expedition/art/icons/feast.png",
+      "sha256": "42cb6977ccf12e964fa4b4b8e85ae24bf2fc464599c48a395af8adf481fecdc6"
+    },
+    {
+      "body": [
+        28,
+        24
+      ],
+      "runtime": "res://expedition/art/icons/candied_fruit.png",
+      "sha256": "f48350bda7cf94b1f428b9c4b61e436d205c4260236a5b94c7cee1eebbfb8c60"
+    },
+    {
+      "body": [
+        28,
+        26
+      ],
+      "runtime": "res://expedition/art/icons/coffee.png",
+      "sha256": "3f907ba4cc9c922cc47af47a53fe6e8683a11d277156efc2a54c991c00a239a6"
+    },
+    {
+      "body": [
+        19,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/chili_sauce.png",
+      "sha256": "1a7483c55fd9adee5790ff091b362262b765958bbb752fcef329ad0aaac30647"
+    },
+    {
+      "body": [
+        28,
+        17
+      ],
+      "runtime": "res://expedition/art/icons/raisins.png",
+      "sha256": "389e8110fb376c2cf6994f48b3ec93806ee0e34ad2164b2f115b3ffa5218ecf2"
+    },
+    {
+      "body": [
+        20,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/jarred_vegetables.png",
+      "sha256": "6c0576ea48c353cad97b28daf1320e207108ca742b25812adb51ee867162263b"
+    },
+    {
+      "body": [
+        28,
+        26
+      ],
+      "runtime": "res://expedition/art/icons/marching_ration.png",
+      "sha256": "b2c92f84c80979e478f03e5a3935a24a612f5ee270d382880f725eebc3997a7e"
+    },
+    {
+      "body": [
+        20,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/glass_jar.png",
+      "sha256": "b8d38e73c7954cd1e029f6aa0dd511c061a0d50eb8cbb07abf4be59ebdc21223"
+    },
+    {
+      "body": [
+        28,
+        23
+      ],
+      "runtime": "res://expedition/art/icons/cocoa_powder.png",
+      "sha256": "010efc3f8d0f6efea5bb623f3389759163d0eec31037261b4b42e0c8a9f975f5"
+    },
+    {
+      "body": [
+        28,
+        23
+      ],
+      "runtime": "res://expedition/art/icons/chocolate.png",
+      "sha256": "2538f7b9832e9c856c3589d0e3d0baba711aa711b9e9726476161172b87d8006"
+    },
+    {
+      "body": [
+        28,
+        27
+      ],
+      "runtime": "res://expedition/art/icons/hot_cocoa.png",
+      "sha256": "bb4f376d54f56d2ec8624099486a5df1bf8ad9ccae4031d71470687cde250af5"
+    },
+    {
+      "body": [
+        28,
+        22
+      ],
+      "runtime": "res://expedition/art/icons/cigarette.png",
+      "sha256": "c36ffd01509a55e6573e3c7c54ac23906bbffa94b311896cce49f69c1852ef9d"
+    },
+    {
+      "body": [
+        24,
+        26
+      ],
+      "runtime": "res://expedition/art/icons/onion_plant.png",
+      "sha256": "d78be40f0fb55eab673b1b4b2a2a14cd4c56db7495aa9dc5ecf848428ec41a6b"
+    },
+    {
+      "body": [
+        24,
+        24
+      ],
+      "runtime": "res://expedition/art/icons/beet_plant.png",
+      "sha256": "d6a3311bd628f4a0b2144e48fff1a27f57965179d5e123d5193a8fbf128fc5c9"
+    },
+    {
+      "body": [
+        23,
+        32
+      ],
+      "runtime": "res://expedition/art/icons/hops_plant.png",
+      "sha256": "a89187cd80f761ea30e15a24f573e2ab046f83f05f7277f16a0ea28ae179c83b"
+    },
+    {
+      "body": [
+        24,
+        22
+      ],
+      "runtime": "res://expedition/art/icons/chili_plant.png",
+      "sha256": "541abbefa25de889e20d0c0238812f243f886fe45bc79c0fb4bae5460dd08ea3"
+    },
+    {
+      "body": [
+        24,
+        21
+      ],
+      "runtime": "res://expedition/art/icons/sweet_potato_plant.png",
+      "sha256": "a2d62e6ded46d1d28e1b5d2cc6548961b870272a3059cd2d88a453672d25ed03"
+    },
+    {
+      "body": [
+        24,
+        30
+      ],
+      "runtime": "res://expedition/art/icons/tobacco_plant.png",
+      "sha256": "040bff22cc4168999e89f6ad1ef6d30c958e73e38a9c881ff6c40b852ea9381f"
+    },
+    {
+      "body": [
+        24,
+        23
+      ],
+      "runtime": "res://expedition/art/icons/coffee_beans_plant.png",
+      "sha256": "59cbce9f9e328306f350fa8e90107d60fa9bad20a910559e6950dc6d91a46d0f"
+    },
+    {
+      "body": [
+        24,
+        21
+      ],
+      "runtime": "res://expedition/art/icons/grape_plant.png",
+      "sha256": "6d5b1b9ebe2ec423935b69ce3cda4afedaf850331031b1bc1cd3c14b60e591c4"
+    },
+    {
+      "body": [
+        24,
+        25
+      ],
+      "runtime": "res://expedition/art/icons/cocoa_beans_plant.png",
+      "sha256": "918094ed2cc29ea071308f6324331b60837fd9c18cd98337db98b2d024c5d1d0"
+    }
+  ],
+  "processing": "inspected normalized gutters; alpha .38; nearest tight fit28x28 inventory/24x32 plant; padding4",
+  "sha256": "b1f7f66299b7c7dffbf7bb46472a82baa0cbfd0967afb8c268d63b3b131d79e2",
+  "source": "res://expedition/art/home/agriculture-finish-source-v1.png",
+  "tool": "built-in image_gen",
+  "prompt": "res://expedition/art/home/agriculture-finish-prompt-v1.txt",
+  "source_c_copy_removed_after_sha256_check": true
+}

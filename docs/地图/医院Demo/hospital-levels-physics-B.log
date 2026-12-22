@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+{"directed_stair_transfers":["A1_up","B2_up","C3_down","A2_down","B1_up","C2_down","C1_up","C2_up","B3_down","B2_down"],"failed":0,"negative_checks":20,"physics_waypoints":1314,"scope":"independent real body collision/landing lab; not formal game transitions, pause, AI or congestion","walk_legs":11}

@@ -1,0 +1,57 @@
+[
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-idle-raw/front.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-2x2-4frames.zip",
+    "sha256": "4A817376A374F746FB52403F9B4A52E5BC99A8499A5641CB498282E1DCB67D32"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-idle-raw/left.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-2x2-4frames (1).zip",
+    "sha256": "BC05B3C9A5C13E0758A3698DC4DC0AF10916605225214C326EE82168F7DA47A0"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-idle-raw/right.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-2x2-4frames (2).zip",
+    "sha256": "7CF06B4274C5B77B37BEEE3A6D3CF1F549C276DC37DFC3338241681C1F3D3041"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-idle-raw/back.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-2x2-4frames (3).zip",
+    "sha256": "EE3C95B729BCD75E30B7A2CBB04A569273E00FA7D721161106883D61AB19E26B"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-club-raw/front.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-3x3-9frames.zip",
+    "sha256": "B3A9CF28343D2F3AD14DD794F019C8289D52DF1C7A58D6768475CD8714AB7368"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-club-raw/left.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-3x3-9frames (1).zip",
+    "sha256": "5CA38AAC9E6D213A09CBA48731A2EBB4CB914977340891A1F4595E8BEBE8F532"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-club-raw/right.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-3x3-9frames (2).zip",
+    "sha256": "D5774331ED1FB32E735FCB17DF7546B87A0864FF24319E1CC7722B804E1D6CA8"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-club-raw/back.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-3x3-9frames (3).zip",
+    "sha256": "7B75CDCA21E6AF37936C040C3E95250182E5121A4DF3BE16B67A41A1F477E81C"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-club-v2-raw/front.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-3x3-9frames (4).zip",
+    "sha256": "EAC869D80F8132C54BD4073AF15D94806F330508A14C9E8E7A91FEC03D0F920A"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-club-v2-raw/back.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-3x3-9frames (5).zip",
+    "sha256": "3181A68E254BF9B613162252305E8FE1D8E5C893BEDE2545973D717F2CDD5522"
+  },
+  {
+    "destination": "D:/文件.9/文件/godot项目尝试/art-tests/pixelsprite/survivor-club-v3-raw/back.zip",
+    "source": "C:/Users/20694/Downloads/pixelsprite-3x3-9frames (6).zip",
+    "sha256": "0DCC34B7FD9D66FCD9F3F1386506F6FFBCE70834252C2A59AD408F3BF5F9EDD2"
+  }
+]

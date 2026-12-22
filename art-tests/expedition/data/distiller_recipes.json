@@ -1,0 +1,17 @@
+[
+  {
+    "id": "FUEL-001",
+    "name": "酒精",
+    "inputs": {
+      "fermented_liquid": 2
+    },
+    "outputs": {
+      "alcohol": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "facility": "蒸馏器",
+    "approval": "2026-10-21用户确认保留原配方及既列工时/精力/能源并接入；不改成本",
+    "heat": 3
+  }
+]

@@ -1,0 +1,17 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				45,
+				44
+			],
+			"runtime": "res://expedition/art/home/generator-runtime-v1.png",
+			"runtime_sha256": "4ff86251b4ceacf70853b1366264f743daf36e139d3b95fee7bb6b392bef9418",
+			"source": "res://expedition/art/home/generator-source-v1.png",
+			"source_sha256": "06779af33ad11369d36738e86a4d82d449427afb5c9a71c902a96bfc1921ef56"
+		}
+	],
+	"new_generations": 1,
+	"processing": "alpha .38, crop, proportional nearest; four pixel canvas padding"
+}

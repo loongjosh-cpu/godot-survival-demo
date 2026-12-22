@@ -1,0 +1,66 @@
+extends "res://expedition/verify_home_raid.gd"
+func close_dialog():
+	if is_instance_valid(arena.ui.active_dialog):arena.ui.close_notice(arena.ui.active_dialog)
+func verify():
+	await setup();arena.raids.enabled=false
+	var id: String=make("treadmill",Vector2(600,1104));var battery: String=make("small_battery",Vector2(744,1104))
+	var train=arena.training;near(id);arena.survival.hunger=50;arena.survival.sanity=50
+	check(arena.home_site.stations[id].kind=="treadmill" and arena.home_durability.ledger.assets.has(id),"real construction registers durable treadmill")
+	check(int(arena.construction.spec("treadmill").inputs.sheet)==2 and int(arena.construction.spec("treadmill").inputs.cloth)==2 and int(arena.construction.spec("treadmill").inputs.fasteners)==3,"approved original recipe uses correct item ids")
+	check(arena.power.supply(arena.world_time)==0,"idle treadmill never generates power")
+	train.open(id);check(is_instance_valid(arena.ui.active_dialog) and train.progress==0,"interaction opens explicit instructions without training")
+	close_dialog();check(train.begin(id),"nearby player starts training")
+	var start: float=arena.world_time;var energy: float=arena.survival.energy
+	train.step(7.5)
+	check(is_equal_approx(train.progress,1800) and arena.world_time==start+1800,"half progress advances thirty game minutes")
+	check(is_equal_approx(arena.survival.energy,energy-7.5) and is_equal_approx(arena.power.charge,500),"actual partial progress consumes energy and supplies shared battery once")
+	check(arena.survival.energy_base_max==100 and train.completed_day==-1 and train.tired_until==0,"partial training grants no reward fatigue or quota")
+	var old: float=train.progress;train.advance(1)
+	check(train.progress==old and arena.power.supply(arena.world_time)==0,"releasing key preserves progress without power")
+	arena.ui.toggle_character();train.step(10)
+	check(train.progress==old and arena.world_time==start+1800,"inventory pause freezes training clock energy and output")
+	arena.ui.back();paused=false;train.step(7.5)
+	check(train.progress==0 and train.completed_day==floori(arena.world_time/86400),"one-hour completion records day and resets progress")
+	check(arena.survival.energy_base_max==110 and is_equal_approx(arena.survival.energy,energy-15),"permanent cap grows ten without refilling current energy")
+	check(is_equal_approx(arena.power.charge,1000) and is_equal_approx(train.tired_until,arena.world_time+43200),"completion produces one thousand Wh and twelve-hour fatigue")
+	check(is_equal_approx(train.regen_scale(),0.8) and train.statuses().size()==1,"fatigue exposes status and recovery penalty")
+	check(not train.begin(id),"same-day repeat cannot train even for energy")
+	close_dialog();arena.world_time=train.tired_until;check(train.regen_scale()==1 and train.statuses().is_empty(),"fatigue expires exactly at twelve hours")
+	check(not train.begin(id),"daily quota still blocks after fatigue expires")
+	close_dialog();arena.world_time=172700;train.completed_day=-1;train.tired_until=0;arena.survival.energy=100;arena.survival.hunger=50;arena.survival.water=100
+	check(train.begin(id),"new day permits training")
+	train.step(1);check(train.progress==240 and floori(arena.world_time/86400)==2,"partial progress crosses midnight without reset")
+	train.step(14);check(train.completed_day==2 and arena.survival.energy_base_max==120,"completion across midnight counts completion day")
+	train.completed_day=-1;train.tired_until=0;arena.survival.energy_base_max=200;arena.survival.energy=50;arena.survival.hunger=50;arena.survival.water=100
+	train.begin(id);train.step(15);check(arena.survival.energy_base_max==200 and train.completed_day==2,"cap remains two hundred while normal daily training completes")
+	train.completed_day=-1;train.tired_until=0;arena.survival.energy=1;arena.survival.hunger=50;arena.survival.sanity=50;arena.survival.water=100;train.begin(id)
+	var produced: float=arena.power.produced;train.step(15)
+	check(is_equal_approx(train.progress,240) and arena.survival.energy==0,"energy depletion stops exactly without completing training")
+	check(is_equal_approx(arena.power.produced-produced,1000.0/15),"final energy interval still generates exact proportional power")
+	check(train.completed_day==-1 and train.tired_until==0,"exhaustion cannot grant completion quota or fatigue")
+	old=train.progress;train.step(15);check(train.progress==old,"zero energy cannot advance")
+	arena.survival.energy=100;near(id);train.begin(id);arena.home_site.stations[id].maintenance=true;train.advance(1)
+	check(train.station_id=="" and train.progress==old,"maintenance interrupts machine while preserving player progress")
+	arena.home_site.stations[id].maintenance=false;near(id);train.begin(id);arena.home_site.stations[id].destroyed=true;train.advance(1)
+	check(train.station_id=="" and train.progress==old,"destroyed facility cannot keep training or generating")
+	arena.home_site.stations[id].destroyed=false;near(id);train.begin(id);arena.player.position+=Vector2(300,0);train.advance(1)
+	check(train.station_id=="" and train.progress==old,"walking away pauses progress without remote operation")
+	near(id);arena.survival.energy=100;train.begin(id);train.step(0.1);arena.activity_visual.tick(0.1)
+	check(arena.activity_visual.visible and not arena.sprite.visible and arena.activity_visual.active_kind=="training","training reuses existing PixelSprite walk frames and hides standing duplicate")
+	train.station_id="";arena.activity_visual.tick(0);check(arena.sprite.visible,"ending training restores normal character")
+	near(id);train.station_id="";train.progress=0;train.completed_day=-1;train.tired_until=arena.world_time+1
+	check(not train.begin(id),"fatigue independently blocks next-day training")
+	close_dialog();train.tired_until=0;arena.survival.hunger=100;arena.survival.sanity=100;arena.survival.energy=100;arena.survival.water=100
+	train.begin(id);var before_energy: float=arena.survival.energy;train.step(1)
+	check(is_equal_approx(before_energy-arena.survival.energy,0.56),"training uses existing full-food and high-sanity multiplicative cost modifiers")
+	var ev:=InputEventKey.new();ev.physical_keycode=KEY_E;ev.pressed=true;arena._unhandled_input(ev)
+	check(not arena.ui.menu_open and not is_instance_valid(arena.ui.active_dialog),"held E advances selected training without reopening confirmation")
+	train.station_id="";train.progress=0;train.completed_day=-1;train.tired_until=0
+	arena.power.charge=arena.power.capacity();arena.survival.hunger=50;arena.survival.sanity=50;arena.survival.energy=100
+	train.begin(id);var spilled: float=arena.power.spilled;train.step(1)
+	check(is_equal_approx(arena.power.spilled-spilled,1000.0/15) and arena.power.charge==arena.power.capacity(),"full storage spills actual output without free extra capacity")
+	arena.raids.enabled=true;arena.raids.schedule.stage="lockdown";arena.world_time=Schedule.FIRST;arena.raids.sync(arena.world_time)
+	old=train.progress;train.advance(1)
+	check(train.station_id=="" and train.progress==old and arena.power.supply(arena.world_time)==0,"raid interrupts training and human generation while retaining progress")
+	check(not arena.persistence_enabled,"training preserves no-save testing")
+	arena.free();paused=false;await process_frame;print("TREADMILL: ",checks," checks; failed=",failed);quit(1 if failed else 0)

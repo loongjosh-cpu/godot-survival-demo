@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-25",
+  "generation": "GPT one five-column single-row transparent inventory sheet",
+  "processing": "alpha .38, equal fifths, tight crop, nearest fit32x32 with four pixel transparent canvas padding",
+  "PixelSpriteCalls": 0,
+  "assets": [
+    {
+      "path": "home/stealth-sheet-source-v1.png",
+      "sha256": "b959e6b500ffa01103eb81eef73cc691b4e71bc59aad5712fe502c036d184d24"
+    },
+    {
+      "path": "icons/soft_shoes.png",
+      "sha256": "43a6e9614a1977543b3af32f553321316256fa24c5871ae083fcc0b49d17eacc"
+    },
+    {
+      "path": "icons/tactical_boots.png",
+      "sha256": "f23ff899ede345b5f8badce13c67c9831122ae9e3f6e35f405ebb2275edcf892"
+    },
+    {
+      "path": "icons/military_boots.png",
+      "sha256": "2ec009656d0f09292006072e59092306f680da85b0f712f6790a163cd72e3f12"
+    },
+    {
+      "path": "icons/camouflage_cloak.png",
+      "sha256": "1f70083ea54c094bb94c395099c791491064db8c01c6a371ef3989a9378315bc"
+    },
+    {
+      "path": "icons/night_suit.png",
+      "sha256": "23c6a03fb7d4ede8ec1a9b2124b3f579c156e0633cb5d73a78014336db864f8b"
+    }
+  ]
+}

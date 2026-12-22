@@ -1,0 +1,18 @@
+{
+  "mode": "built-in imagegen",
+  "view": "slightly top-down orthographic front, no isometric corner",
+  "runtime_envelope": [
+    48,
+    56
+  ],
+  "assets": [
+    {
+      "id": "well",
+      "prompt": "Game environment asset, single abandoned hand-crank water well with a short weathered circular grey stone rim, old timber frame, simple crank and small bucket, front-facing slightly top-down orthographic view; front edge horizontal, vertical posts straight, modest top surface visible, NO isometric side-angle. Muted olive-grey and warm brown cartoon pixel art, crisp chunky pixel clusters, minimal noise, restrained outline, matching a small survival game wooden workbench. Transparent background, centered isolated entire object, bottom feet/rim touching a consistent baseline, no ground tile, no separate cast shadow, no scenery, characters, text, interface. Intended runtime body 48 pixels wide by approximately 56 tall; keep recognizable when tiny. Produce one asset only."
+    },
+    {
+      "id": "furnace",
+      "prompt": "Game environment asset, single small improvised charcoal furnace: squat worn stone and dark iron kiln with a closed rectangular firebox door, subtle warm ember glow through a tiny vent, short chimney, front-facing slightly top-down orthographic view, horizontal front edge and upright vertical sides, NO isometric right-side perspective. Muted olive-grey stone, dark iron and small rusty brown details, cartoon pixel art with crisp chunky pixel clusters and restrained dark outline, minimal grain, no glossy rendering. Transparent background, entire isolated object centered, flat foot baseline, no ground tile, no separate cast shadow, no scenery, characters, text, interface. Intended runtime body 48 pixels wide by 56 tall, readable when tiny. Produce one asset only."
+    }
+  ]
+}

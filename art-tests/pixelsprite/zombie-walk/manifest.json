@@ -1,0 +1,69 @@
+{
+  "canvas": [
+    226,
+    334
+  ],
+  "visible_height": 326,
+  "directions": {
+    "front": {
+      "frames": 9,
+      "body_heights": [
+        325,
+        325,
+        326,
+        322,
+        321,
+        322,
+        323,
+        322,
+        323
+      ],
+      "fixed_direction_scale": 1.0
+    },
+    "left": {
+      "frames": 9,
+      "body_heights": [
+        321,
+        324,
+        323,
+        326,
+        326,
+        326,
+        320,
+        320,
+        320
+      ],
+      "fixed_direction_scale": 1.0723684210526316
+    },
+    "right": {
+      "frames": 9,
+      "body_heights": [
+        326,
+        325,
+        325,
+        321,
+        321,
+        323,
+        321,
+        321,
+        320
+      ],
+      "fixed_direction_scale": 1.0092879256965945
+    },
+    "back": {
+      "frames": 9,
+      "body_heights": [
+        326,
+        326,
+        326,
+        326,
+        320,
+        326,
+        322,
+        321,
+        321
+      ],
+      "fixed_direction_scale": 1.0382165605095541
+    }
+  }
+}

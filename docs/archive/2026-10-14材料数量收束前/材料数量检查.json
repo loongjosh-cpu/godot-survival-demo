@@ -1,0 +1,104 @@
+[
+  {
+    "recipe": "MAT-001 木板",
+    "structural_input_count": 3,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-002 铁皮",
+    "structural_input_count": 3,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-003 紧固件",
+    "structural_input_count": 2,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-004 铜导线",
+    "structural_input_count": 2,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-005 绳索",
+    "structural_input_count": 3,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-006 清洁布",
+    "structural_input_count": 2,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-007 木炭",
+    "structural_input_count": 3,
+    "output_count": 2,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-008 胶料",
+    "structural_input_count": 2,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-009 机械组件",
+    "structural_input_count": 8,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-010 控制板",
+    "structural_input_count": 5,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-011 电源组件",
+    "structural_input_count": 4,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-012 过滤组件",
+    "structural_input_count": 5,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-013 加固板",
+    "structural_input_count": 7,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-014 电子元件",
+    "structural_input_count": 5,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-015 高分子材料",
+    "structural_input_count": 7,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-016 碳纤维板",
+    "structural_input_count": 8,
+    "output_count": 1,
+    "passed": true
+  },
+  {
+    "recipe": "MAT-017 高级容器",
+    "structural_input_count": 9,
+    "output_count": 1,
+    "passed": true
+  }
+]

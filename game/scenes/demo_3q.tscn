@@ -1,0 +1,110 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/demo_3q.gd" id="1_cfuk4"]
+[ext_resource type="Texture2D" path="res://assets/demo_3q/floor_big.png" id="2_7dcw2"]
+[ext_resource type="Texture2D" path="res://assets/demo_3q/tiles/wall.png" id="3_t4xow"]
+[ext_resource type="Texture2D" path="res://assets/demo_3q/boy1.png" id="4_v6gca"]
+[ext_resource type="Texture2D" path="res://assets/demo_3q/boy1_zombie.png" id="5_2ft7w"]
+
+[node name="Demo3Q" type="Node2D" unique_id=900914739]
+y_sort_enabled = true
+script = ExtResource("1_cfuk4")
+
+[node name="Floor" type="Sprite2D" parent="." unique_id=765644809]
+z_index = -100
+texture = ExtResource("2_7dcw2")
+
+[node name="Wall1" type="Sprite2D" parent="." unique_id=1743951023]
+position = Vector2(-80, -100)
+texture = ExtResource("3_t4xow")
+
+[node name="Wall2" type="Sprite2D" parent="." unique_id=1224848031]
+position = Vector2(-40, -100)
+texture = ExtResource("3_t4xow")
+
+[node name="Wall3" type="Sprite2D" parent="." unique_id=1633230274]
+position = Vector2(0, -100)
+texture = ExtResource("3_t4xow")
+
+[node name="Wall4" type="Sprite2D" parent="." unique_id=1051561544]
+position = Vector2(40, -100)
+texture = ExtResource("3_t4xow")
+
+[node name="Wall5" type="Sprite2D" parent="." unique_id=1735413626]
+position = Vector2(80, -100)
+texture = ExtResource("3_t4xow")
+
+[node name="Wall6" type="Sprite2D" parent="." unique_id=616641267]
+position = Vector2(175, -30)
+texture = ExtResource("3_t4xow")
+
+[node name="Wall7" type="Sprite2D" parent="." unique_id=1160720904]
+position = Vector2(175, 10)
+texture = ExtResource("3_t4xow")
+
+[node name="Wall8" type="Sprite2D" parent="." unique_id=172830245]
+position = Vector2(175, 50)
+texture = ExtResource("3_t4xow")
+
+[node name="Wall9" type="Sprite2D" parent="." unique_id=1248334004]
+position = Vector2(175, 90)
+texture = ExtResource("3_t4xow")
+
+[node name="Player" type="Sprite2D" parent="." unique_id=2060434007]
+texture = ExtResource("4_v6gca")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 40)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=990174981]
+zoom = Vector2(1.15, 1.15)
+
+[node name="Zombie1" type="Sprite2D" parent="." unique_id=1373151423 groups=["zombies"]]
+position = Vector2(140, -90)
+texture = ExtResource("5_2ft7w")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 40)
+
+[node name="Zombie2" type="Sprite2D" parent="." unique_id=1209906679 groups=["zombies"]]
+position = Vector2(-150, 85)
+texture = ExtResource("5_2ft7w")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 40)
+
+[node name="Zombie3" type="Sprite2D" parent="." unique_id=82414855 groups=["zombies"]]
+position = Vector2(170, 95)
+texture = ExtResource("5_2ft7w")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 40)
+
+[node name="Zombie4" type="Sprite2D" parent="." unique_id=346270680 groups=["zombies"]]
+position = Vector2(-120, -105)
+texture = ExtResource("5_2ft7w")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 40)
+
+[node name="Zombie5" type="Sprite2D" parent="." unique_id=857441350 groups=["zombies"]]
+position = Vector2(70, 115)
+texture = ExtResource("5_2ft7w")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 40)
+
+[node name="Zombie6" type="Sprite2D" parent="." unique_id=1282306594 groups=["zombies"]]
+position = Vector2(-185, -50)
+texture = ExtResource("5_2ft7w")
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 40)
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1392903177]
+
+[node name="Hint" type="Label" parent="UI" unique_id=201054616]
+offset_left = 10.0
+offset_top = 6.0
+offset_right = 10.0
+offset_bottom = 6.0
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/shadow_outline_size = 1
+text = "演示 B｜3/4 斜俯视（curt 素材）　WASD / 方向键移动　试试绕到墙后面"

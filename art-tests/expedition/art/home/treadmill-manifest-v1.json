@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-25",
+  "generation": "GPT static single image",
+  "PixelSpriteCalls": 0,
+  "character": "reuse existing nine front walk frames",
+  "assets": [
+    {
+      "path": "treadmill-source-v1.png",
+      "sha256": "82d026a683c5285b01ebdf5d8643268643107d0c0b98f2894ba1bb309d9e2d3d"
+    },
+    {
+      "path": "treadmill-runtime-v1.png",
+      "sha256": "fc3d2aabe7575e24415b5b5615800d351423cbf67a0f433b0d8bff01323ec00e"
+    }
+  ],
+  "processing": "alpha threshold .38, tight crop, proportional nearest fit 56x64 with four-pixel canvas padding"
+}

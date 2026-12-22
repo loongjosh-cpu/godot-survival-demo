@@ -1,0 +1,119 @@
+[
+  {
+    "id": "rat",
+    "name": "田鼠",
+    "carcass": "carcass_rat",
+    "weight": 17,
+    "body": "small",
+    "bird": false,
+    "large_weight": 8
+  },
+  {
+    "id": "rabbit",
+    "name": "野兔",
+    "carcass": "carcass_rabbit",
+    "weight": 17,
+    "body": "medium",
+    "bird": false,
+    "large_weight": 12
+  },
+  {
+    "id": "pigeon",
+    "name": "鸽子",
+    "carcass": "carcass_pigeon",
+    "weight": 12,
+    "body": "small",
+    "bird": true,
+    "large_weight": 7
+  },
+  {
+    "id": "pheasant",
+    "name": "野鸡",
+    "carcass": "carcass_pheasant",
+    "weight": 12,
+    "body": "medium",
+    "bird": true,
+    "large_weight": 7
+  },
+  {
+    "id": "duck",
+    "name": "野鸭",
+    "carcass": "carcass_duck",
+    "weight": 10,
+    "body": "medium",
+    "bird": true,
+    "large_weight": 7
+  },
+  {
+    "id": "squirrel",
+    "name": "松鼠",
+    "carcass": "carcass_squirrel",
+    "weight": 10,
+    "body": "medium",
+    "bird": false,
+    "large_weight": 5
+  },
+  {
+    "id": "frog",
+    "name": "青蛙",
+    "carcass": "carcass_frog",
+    "weight": 9,
+    "body": "small",
+    "bird": false,
+    "large_weight": 4
+  },
+  {
+    "id": "snake",
+    "name": "蛇",
+    "carcass": "carcass_snake",
+    "weight": 5,
+    "body": "medium",
+    "bird": false,
+    "large_weight": 4
+  },
+  {
+    "id": "weasel",
+    "name": "黄鼠狼",
+    "carcass": "carcass_weasel",
+    "weight": 5,
+    "body": "medium",
+    "bird": false,
+    "large_weight": 4
+  },
+  {
+    "id": "badger",
+    "name": "獾",
+    "carcass": "carcass_badger",
+    "weight": 3,
+    "body": "medium",
+    "bird": false,
+    "large_weight": 2
+  },
+  {
+    "id": "goat",
+    "name": "野山羊",
+    "carcass": "carcass_goat",
+    "weight": 0,
+    "body": "large",
+    "bird": false,
+    "large_weight": 14
+  },
+  {
+    "id": "boar",
+    "name": "野猪",
+    "carcass": "carcass_boar",
+    "weight": 0,
+    "body": "large",
+    "bird": false,
+    "large_weight": 18
+  },
+  {
+    "id": "deer",
+    "name": "鹿",
+    "carcass": "carcass_deer",
+    "weight": 0,
+    "body": "large",
+    "bird": false,
+    "large_weight": 8
+  }
+]

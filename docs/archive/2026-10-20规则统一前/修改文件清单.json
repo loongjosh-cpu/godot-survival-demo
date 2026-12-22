@@ -1,0 +1,92 @@
+[
+  {
+    "path": "交易与贵重品设计.md",
+    "before_sha256": "4629bde17b7e3812aad07e9ec9867de72694e3b13c8cc6c313e49e0200342c71",
+    "after_sha256": "ed3f4ee26a533c56d9b0515b3c0193877b4c671347aed7c05024c3332975c651"
+  },
+  {
+    "path": "人物状态系统设计.md",
+    "before_sha256": "7983b5cf5a5efc411dded0f338b7cad61f532ecdb99656791f7f771a6f83faee",
+    "after_sha256": "3a17c6421f0daccfaded137f2ea80ec818cea985664a578e67f232535bacd1f7"
+  },
+  {
+    "path": "家园建造参数.md",
+    "before_sha256": "4f96d6a6eaeca6c754789fff5579c4e1c355448e702bd904bc4b75219f98da7c",
+    "after_sha256": "384f423e3ec71757bafe8bfa452d0e90590110ba377235a69d89e90cfa705a09"
+  },
+  {
+    "path": "家园设施清单.md",
+    "before_sha256": "2d09cdbe3df73ebc6cf22cf473a3a8e3daf33d1cdc28f0f882926d6c0fb2e744",
+    "after_sha256": "e56e26ba970835ba2211b70789f2db8253a06d5d8f30e324ba17172587274a2f"
+  },
+  {
+    "path": "家园防御设计.md",
+    "before_sha256": "7feebc7ae001c6b615e9ffeae3c89a7f8d3bdda0018ad77fe4b049662e55de39",
+    "after_sha256": "e77a50616f37f356b0ce47ebe2b76e279e0591b7f257b029605efc44f8b880ad"
+  },
+  {
+    "path": "工具系统设计.md",
+    "before_sha256": "27d77f844565ede102418afde70b2d95978c8c9c0259b6670ee850abb22e1d56",
+    "after_sha256": "e7b2d445cfd85aa70ffb3a4c68aa798c233f10a307f094990936137938ebb37f"
+  },
+  {
+    "path": "开发状态.md",
+    "before_sha256": "6e70820818b856032bb20318c5dc71dd9aef7ae7ef8beaa399f58dfe8710742e",
+    "after_sha256": "10acd5acebcf2e7888ad5b3318a2eb66d8b903e111013ad2ce4281e2d27dea32"
+  },
+  {
+    "path": "文档冲突与待定清单.md",
+    "before_sha256": "096243061f82c92580ca44e5ebe3b82f19d8d42066ce1fd2c062f54146c57ceb",
+    "after_sha256": "3acb4c993ecaadff782974254ca46d1b2af7c0449c201751329fd56c7bcb584b"
+  },
+  {
+    "path": "文档索引.md",
+    "before_sha256": "4cc61cabf742ffa0503e7f4f64b519e4201d9876adcdebeca5c05d9cfcd79975",
+    "after_sha256": "6e72a39a27bdaa08e7de9da0adb49760d93fcdaa357e144a969bbf1aa9ef27bb"
+  },
+  {
+    "path": "游戏规则.md",
+    "before_sha256": "e7def7dd85240cbca67cd90d4ca9107a875e66a1edf043564faef173277e2e0e",
+    "after_sha256": "7cff63f4ce12c24ab43a3465d08bb809c260c5dd432717471bf0658332ca1708"
+  },
+  {
+    "path": "物品统一目录.md",
+    "before_sha256": "e672fe6ecb381ffd748a7beafba1ae0051dc7066d38a458cc719fcc116425ae0",
+    "after_sha256": "aa76fb25845f35dc3ca004ca25f527a270b4921c1903b75e7362f573f96313ec"
+  },
+  {
+    "path": "狩猎与诱捕设计.md",
+    "before_sha256": "40a45a87fee93978088a057661d7e160350118604df815c1ef30c3f4e638c07c",
+    "after_sha256": "d3ea4c143c65ca651189cb010a960cd3472a86542052789c72b80b19f4afe1d0"
+  },
+  {
+    "path": "生产配方总表.md",
+    "before_sha256": "ddfac6b95daa65c552b854f39867666a366aa12969f279d9af2682c407af5691",
+    "after_sha256": "014c268f66b40474b83bab209ba0734854d8a0d4bdd9bb4e415500d906fdc802"
+  },
+  {
+    "path": "疾病与伤口设计.md",
+    "before_sha256": "5e136e6ecdd69e0dcd4b9f04760e299996ca1875a257a433c7ac9e3d043587bd",
+    "after_sha256": "368ce60e2c537eb7f6d5b112de082dedbc92f19bdbe4af15d1a3a190452ba3a2"
+  },
+  {
+    "path": "种植与烹饪设计.md",
+    "before_sha256": "dc1373be6a883e74d97cf79603882841b5996d6cc508b83f98ddbe06c46b8abe",
+    "after_sha256": "cf4e50963314aab044b4415cd36d365b6679d14ec3d7700068e9450b0a922ced"
+  },
+  {
+    "path": "精力与工作设计.md",
+    "before_sha256": "bfbd5913d3f1a7f2abc21f8c58cc75f3c05343e88fcd64926a40c5184e5eeb56",
+    "after_sha256": "c589484d28854201ecc5eb4b9985990267f763e56ee89f0fb8e6aa7d8ea912e0"
+  },
+  {
+    "path": "能源系统设计.md",
+    "before_sha256": "eac2e04cb1f4007412bb961ef9ef6b1675463131ddff51220db38adfff7cff11",
+    "after_sha256": "fa6a97fcfa749b5f61796505104ce489681e6bf41b7180ea5356f6ed0ba04a30"
+  },
+  {
+    "path": "道具与装备表.md",
+    "before_sha256": "6d058d6fcb1e8a296359f9801d89193d58a06cb83ed143825151e79bbd72579b",
+    "after_sha256": "669a29fc2b7f80376e92d62186142998af715a31472b358617e68404e0acd4d0"
+  }
+]

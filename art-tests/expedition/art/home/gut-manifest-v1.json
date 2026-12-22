@@ -1,0 +1,33 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				26,
+				28
+			],
+			"runtime": "res://expedition/art/icons/status_gastro.png",
+			"sha256": "bbe0a5583e1e33ef4db269aa7b5cc1b9c301fe69eca4818245f27ca301667555"
+		},
+		{
+			"body": [
+				28,
+				28
+			],
+			"runtime": "res://expedition/art/icons/status_food_poisoning.png",
+			"sha256": "c7135d5e13e75fb507f15a36099a764e186d9a20266d73171b3f66bf2b8ecf95"
+		},
+		{
+			"body": [
+				22,
+				28
+			],
+			"runtime": "res://expedition/art/icons/status_parasites.png",
+			"sha256": "aa31282294c5590044913379cc1d15f8b7f2867a2dd54d29d8a6ccfdfae4186b"
+		}
+	],
+	"generations": 1,
+	"processing": "3x1 inset4px,alpha .38,tight proportional nearest,28px body32px canvas",
+	"source": "res://expedition/art/home/gut-source-v1.png",
+	"source_sha256": "d3088c37d233bb66a4f924f0f3eba2fb8350c1b42dd7e129c1a4e905a9159ecc"
+}

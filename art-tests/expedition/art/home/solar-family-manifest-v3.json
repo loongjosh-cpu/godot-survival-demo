@@ -1,0 +1,37 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				26,
+				14
+			],
+			"runtime": "res://expedition/art/home/small-solar-runtime-v3.png",
+			"runtime_sha256": "ff567dade205ef5ea91d1ab215b15ccf50540646f543813978a732c0f9ed0b6e",
+			"source": "res://expedition/art/home/small-solar-source-v3.png",
+			"source_sha256": "4eb23018565abc957a3dfd101eb7145ba166ae4d59595c413787e8fffcc50813"
+		},
+		{
+			"body": [
+				50,
+				15
+			],
+			"runtime": "res://expedition/art/home/medium-solar-runtime-v3.png",
+			"runtime_sha256": "904ca5ce440272c2262920d49cda9592dda1c2c06f9827598e36ca984c795f7c",
+			"source": "res://expedition/art/home/solar-source-v2.png",
+			"source_sha256": "520a390381fcbae7e149ce7c0a1b4cb238aefd024f838ea61f72ac23f50123a4"
+		},
+		{
+			"body": [
+				50,
+				26
+			],
+			"runtime": "res://expedition/art/home/large-solar-runtime-v3.png",
+			"runtime_sha256": "2dbc996cf3570a065ad0b9a55d8a97a7e3f267631e7cfa6051a123bb4a05ae3b",
+			"source": "res://expedition/art/home/medium-solar-source-v1.png",
+			"source_sha256": "7095d9aeb35328ea9a4735d9f6aad33165ed0f8ad92b2d74b90ddfd16e204cba"
+		}
+	],
+	"new_generations": 1,
+	"processing": "alpha .38, crop, proportional nearest; four pixel canvas padding"
+}

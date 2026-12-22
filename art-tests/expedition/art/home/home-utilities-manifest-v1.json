@@ -1,0 +1,109 @@
+{
+  "PixelSpriteCalls": 0,
+  "assets": [
+    {
+      "body": [
+        44,
+        38
+      ],
+      "runtime": "res://expedition/art/home/rain_collector-runtime-v1.png",
+      "sha256": "3883f7439183331bf29251be98e15ff05f08720936d142620861c174cec671de"
+    },
+    {
+      "body": [
+        42,
+        52
+      ],
+      "runtime": "res://expedition/art/home/water_tank-runtime-v1.png",
+      "sha256": "4eea2919ab7486d94e157619d334956e7230b751ad4eee0ff55063c196671c47"
+    },
+    {
+      "body": [
+        35,
+        52
+      ],
+      "runtime": "res://expedition/art/home/wind_generator-runtime-v1.png",
+      "sha256": "8b164ed46d29357e8bb43057ff8e73ff87f6ecd34417a4ed85319239203659a1"
+    },
+    {
+      "body": [
+        34,
+        52
+      ],
+      "runtime": "res://expedition/art/home/weather_station-runtime-v1.png",
+      "sha256": "575176786ab74e3ca8401f876d74501ee14562ff4a1527a6056e2cec306c9d62"
+    },
+    {
+      "body": [
+        44,
+        48
+      ],
+      "runtime": "res://expedition/art/home/advanced_cabinet-runtime-v1.png",
+      "sha256": "5dd3c1f141c5fac36bdc55285ad5e95aa3578c26d5ad0bb790208c0d2fe5883f"
+    },
+    {
+      "body": [
+        22,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/diesel.png",
+      "sha256": "74e1dd10b64c712ea2183ccff31793cc3e378e5439f6a01fa88a752f55a0b1a4"
+    },
+    {
+      "body": [
+        22,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/gasoline.png",
+      "sha256": "517e5e633b7b40b86f68eb7b703845610ac4791b628107c89a92e582520ca406"
+    },
+    {
+      "pivot": "inspected hub centered",
+      "runtime": "res://expedition/art/home/wind_rotor-runtime-v1.png",
+      "sha256": "ee7e7bba9896d98a6315e7d8b27d604621b74f3956e978958b4e2fe1a490bf70"
+    },
+    {
+      "body": [
+        28,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/weather_clear.png",
+      "sha256": "7f1361d780117158f45c13c195fa9705d9b9e5e0cc6034b62dd9a7e3009a7d60"
+    },
+    {
+      "body": [
+        28,
+        17
+      ],
+      "runtime": "res://expedition/art/icons/weather_cloudy.png",
+      "sha256": "92a44b34b8eb9aa117653ca6f75573e70007845b95cade1334cef2a228de014f"
+    },
+    {
+      "body": [
+        27,
+        28
+      ],
+      "runtime": "res://expedition/art/icons/weather_rain.png",
+      "sha256": "9c4548da286c972379b3927903b3ea114b0b4cd624d93b5420f6f1a9ff854da5"
+    },
+    {
+      "body": [
+        28,
+        26
+      ],
+      "runtime": "res://expedition/art/icons/weather_wind.png",
+      "sha256": "2c993570cf97722e727d684267a528ac9c91918fbac1dcd0febc1574bc8ac93b"
+    },
+    {
+      "purpose": "static catalogue composite of mast and rotor",
+      "runtime": "res://expedition/art/home/wind_generator-preview-v1.png",
+      "sha256": "40eca5b08298653d6c1a08a3557239f89d834a240318f2cd84c794835cc9363d"
+    }
+  ],
+  "processing": "inspected unequal cell gutters; alpha .38; nearest fit; rotor hub preserved",
+  "sha256": "b40be13afc015d1ebede65a6dd74d37c49deb19af5b6b99360ddd48b917f72ea",
+  "source": "res://expedition/art/home/home-utilities-source-v1.png",
+  "tool": "built-in image_gen",
+  "prompt": "res://expedition/art/home/home-utilities-prompt-v1.txt",
+  "source_c_copy_removed_after_sha256_check": true
+}

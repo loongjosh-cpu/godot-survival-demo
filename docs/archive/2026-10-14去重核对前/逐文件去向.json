@@ -1,0 +1,366 @@
+[
+  {
+    "file": "丧尸种类与密度方案.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 6286,
+    "new_bytes": 4272
+  },
+  {
+    "file": "主角动画资源规格.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": false,
+    "old_bytes": 2930,
+    "new_bytes": 2930
+  },
+  {
+    "file": "交易与贵重品设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 20467,
+    "new_bytes": 19086
+  },
+  {
+    "file": "人物状态系统设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 10496,
+    "new_bytes": 9997
+  },
+  {
+    "file": "剩余系统设计Agent任务说明.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 13027,
+    "new_bytes": 13443
+  },
+  {
+    "file": "剩余系统设计进度.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 8335,
+    "new_bytes": 430
+  },
+  {
+    "file": "参考游戏调研.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": false,
+    "old_bytes": 8249,
+    "new_bytes": 8249
+  },
+  {
+    "file": "四项机制修订建议.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 8393,
+    "new_bytes": 493
+  },
+  {
+    "file": "学校地图与战斗UI改进.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 8309,
+    "new_bytes": 427
+  },
+  {
+    "file": "学校容器类型与外观.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 4803,
+    "new_bytes": 1986
+  },
+  {
+    "file": "家园建造参数.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 11011,
+    "new_bytes": 11063
+  },
+  {
+    "file": "家园设施清单.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 13768,
+    "new_bytes": 10323
+  },
+  {
+    "file": "家园防御设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 16430,
+    "new_bytes": 15939
+  },
+  {
+    "file": "容器类型与外貌清单.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": false,
+    "old_bytes": 1204,
+    "new_bytes": 1204
+  },
+  {
+    "file": "工作时长与加速修订方案.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 432,
+    "new_bytes": 376
+  },
+  {
+    "file": "工具系统设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 18790,
+    "new_bytes": 17349
+  },
+  {
+    "file": "建筑与楼层设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 3978,
+    "new_bytes": 2911
+  },
+  {
+    "file": "开发状态-近战历史.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": false,
+    "old_bytes": 6308,
+    "new_bytes": 6308
+  },
+  {
+    "file": "开发状态.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 5412,
+    "new_bytes": 4166
+  },
+  {
+    "file": "战斗与潜行设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": false,
+    "old_bytes": 6168,
+    "new_bytes": 6168
+  },
+  {
+    "file": "房间视野与交互门设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 12568,
+    "new_bytes": 4489
+  },
+  {
+    "file": "教学楼地图设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 10367,
+    "new_bytes": 5599
+  },
+  {
+    "file": "教学楼美术资源规范.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 6846,
+    "new_bytes": 1067
+  },
+  {
+    "file": "文档整理记录.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 4863,
+    "new_bytes": 291
+  },
+  {
+    "file": "文档索引.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 5636,
+    "new_bytes": 6250
+  },
+  {
+    "file": "既有配方出处与继承核对.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 4775,
+    "new_bytes": 456
+  },
+  {
+    "file": "材料与生产配方整组审查.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 16287,
+    "new_bytes": 416
+  },
+  {
+    "file": "材料加工与工具条件收口方案.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 435,
+    "new_bytes": 388
+  },
+  {
+    "file": "材料加工配方.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 5260,
+    "new_bytes": 362
+  },
+  {
+    "file": "材料系统交接.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 1696,
+    "new_bytes": 859
+  },
+  {
+    "file": "游戏规则.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 17468,
+    "new_bytes": 6031
+  },
+  {
+    "file": "游戏设计范式与验收.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": false,
+    "old_bytes": 5648,
+    "new_bytes": 5648
+  },
+  {
+    "file": "物品与交互设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 5477,
+    "new_bytes": 5299
+  },
+  {
+    "file": "物品与材料扩展草案-v0.1历史.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 9245,
+    "new_bytes": 456
+  },
+  {
+    "file": "物品与材料扩展草案.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 12725,
+    "new_bytes": 487
+  },
+  {
+    "file": "物品品质与颜色规范.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": false,
+    "old_bytes": 6598,
+    "new_bytes": 6598
+  },
+  {
+    "file": "物品统一目录.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 4612,
+    "new_bytes": 4496
+  },
+  {
+    "file": "狩猎与诱捕设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 13361,
+    "new_bytes": 11769
+  },
+  {
+    "file": "现行规则总表.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 1241,
+    "new_bytes": 297
+  },
+  {
+    "file": "疾病与伤口设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 13954,
+    "new_bytes": 16504
+  },
+  {
+    "file": "短刀与斧头美术规范.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": false,
+    "old_bytes": 3602,
+    "new_bytes": 3602
+  },
+  {
+    "file": "种植与烹饪设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 33396,
+    "new_bytes": 30570
+  },
+  {
+    "file": "精力与工作设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 23461,
+    "new_bytes": 18077
+  },
+  {
+    "file": "系统初步设计.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 6574,
+    "new_bytes": 374
+  },
+  {
+    "file": "系统设计优化审阅.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 427,
+    "new_bytes": 358
+  },
+  {
+    "file": "素材包候选.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": false,
+    "old_bytes": 6086,
+    "new_bytes": 6086
+  },
+  {
+    "file": "能源系统设计.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 9870,
+    "new_bytes": 8786
+  },
+  {
+    "file": "规则书收口审查.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 435,
+    "new_bytes": 352
+  },
+  {
+    "file": "规则实施准备与分组收口.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 7343,
+    "new_bytes": 408
+  },
+  {
+    "file": "设计审查与优化建议.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 6437,
+    "new_bytes": 374
+  },
+  {
+    "file": "道具与装备表.md",
+    "disposition": "当前入口/专项/研究/证据，职责见文档索引",
+    "changed": true,
+    "old_bytes": 12937,
+    "new_bytes": 11486
+  },
+  {
+    "file": "配方来源冲突与重审.md",
+    "disposition": "归档导航",
+    "changed": true,
+    "old_bytes": 7179,
+    "new_bytes": 395
+  }
+]

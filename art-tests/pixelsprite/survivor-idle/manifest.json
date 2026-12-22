@@ -1,0 +1,216 @@
+{
+  "canvas": [
+    96,
+    88
+  ],
+  "feet": [
+    48,
+    80
+  ],
+  "directions": {
+    "front": {
+      "frames": 4,
+      "scale": 0.11827956989247312,
+      "body_height": 372,
+      "anchors": [
+        {
+          "source_bounds": [
+            116,
+            21,
+            289,
+            393
+          ],
+          "axis_x": 202.09988133392164,
+          "feet_y": 393,
+          "scaled_boots_bottom": 46
+        },
+        {
+          "source_bounds": [
+            115,
+            15,
+            288,
+            393
+          ],
+          "axis_x": 200.98730618302886,
+          "feet_y": 393,
+          "scaled_boots_bottom": 46
+        },
+        {
+          "source_bounds": [
+            116,
+            20,
+            289,
+            393
+          ],
+          "axis_x": 202.05560246076453,
+          "feet_y": 393,
+          "scaled_boots_bottom": 46
+        },
+        {
+          "source_bounds": [
+            116,
+            20,
+            289,
+            393
+          ],
+          "axis_x": 201.0022886300946,
+          "feet_y": 393,
+          "scaled_boots_bottom": 46
+        }
+      ]
+    },
+    "left": {
+      "frames": 4,
+      "scale": 0.12021857923497267,
+      "body_height": 366,
+      "anchors": [
+        {
+          "source_bounds": [
+            133,
+            24,
+            268,
+            390
+          ],
+          "axis_x": 192.91867327040225,
+          "feet_y": 390,
+          "scaled_boots_bottom": 47
+        },
+        {
+          "source_bounds": [
+            132,
+            14,
+            270,
+            391
+          ],
+          "axis_x": 192.9439314674793,
+          "feet_y": 391,
+          "scaled_boots_bottom": 47
+        },
+        {
+          "source_bounds": [
+            133,
+            19,
+            268,
+            390
+          ],
+          "axis_x": 192.82036910094226,
+          "feet_y": 390,
+          "scaled_boots_bottom": 47
+        },
+        {
+          "source_bounds": [
+            135,
+            26,
+            271,
+            390
+          ],
+          "axis_x": 194.5593739764321,
+          "feet_y": 390,
+          "scaled_boots_bottom": 47
+        }
+      ]
+    },
+    "right": {
+      "frames": 4,
+      "scale": 0.11702127659574468,
+      "body_height": 376,
+      "anchors": [
+        {
+          "source_bounds": [
+            135,
+            19,
+            271,
+            395
+          ],
+          "axis_x": 212.6801642979172,
+          "feet_y": 395,
+          "scaled_boots_bottom": 46
+        },
+        {
+          "source_bounds": [
+            133,
+            15,
+            269,
+            395
+          ],
+          "axis_x": 211.06192750274448,
+          "feet_y": 395,
+          "scaled_boots_bottom": 46
+        },
+        {
+          "source_bounds": [
+            135,
+            29,
+            271,
+            396
+          ],
+          "axis_x": 213.32468570724575,
+          "feet_y": 395,
+          "scaled_boots_bottom": 46
+        },
+        {
+          "source_bounds": [
+            133,
+            29,
+            270,
+            396
+          ],
+          "axis_x": 211.30509566686365,
+          "feet_y": 396,
+          "scaled_boots_bottom": 46
+        }
+      ]
+    },
+    "back": {
+      "frames": 4,
+      "scale": 0.12188365650969529,
+      "body_height": 361,
+      "anchors": [
+        {
+          "source_bounds": [
+            120,
+            21,
+            285,
+            382
+          ],
+          "axis_x": 201.5988930242081,
+          "feet_y": 382,
+          "scaled_boots_bottom": 46
+        },
+        {
+          "source_bounds": [
+            119,
+            21,
+            284,
+            382
+          ],
+          "axis_x": 200.67562910483866,
+          "feet_y": 382,
+          "scaled_boots_bottom": 46
+        },
+        {
+          "source_bounds": [
+            119,
+            22,
+            285,
+            383
+          ],
+          "axis_x": 201.32290798638988,
+          "feet_y": 383,
+          "scaled_boots_bottom": 46
+        },
+        {
+          "source_bounds": [
+            119,
+            22,
+            285,
+            383
+          ],
+          "axis_x": 200.92881412300795,
+          "feet_y": 383,
+          "scaled_boots_bottom": 46
+        }
+      ]
+    }
+  }
+}

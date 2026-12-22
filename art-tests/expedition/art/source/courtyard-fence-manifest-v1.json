@@ -1,0 +1,9 @@
+{
+  "source": "art-tests\\expedition\\art\\source\\courtyard-fence-v1.png",
+  "runtime": "art-tests/expedition/art/home/wood-fence-v1.png",
+  "size": [
+    96,
+    48
+  ],
+  "sha256": "ee788a8d591348c22539ef127466ed2b469e8a8ac8a26f9f3d646426f3f78be8"
+}

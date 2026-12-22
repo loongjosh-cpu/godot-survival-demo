@@ -1,0 +1,117 @@
+{
+  "prompt_id": "605aeef6-ee8e-4eec-83af-aded34c88347",
+  "seconds": 62.26,
+  "workflow": {
+    "1": {
+      "class_type": "CheckpointLoaderSimple",
+      "inputs": {
+        "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+      }
+    },
+    "2": {
+      "class_type": "LoraLoader",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "clip": [
+          "1",
+          1
+        ],
+        "lora_name": "pixel-art-xl.safetensors",
+        "strength_model": 0.28,
+        "strength_clip": 0.28
+      }
+    },
+    "3": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "2",
+          1
+        ],
+        "text": "detailed pixel art hospital bed game sprite, north south orientation, pillow at back and footboard at front, LOW slightly elevated orthographic view from SOUTH, camera elevation THIRTY degrees, shortened foreshortened mattress top, clearly visible vertical front face of footboard and steel bed base, visible legs under bed, warm ivory linen and muted sage gray metal, follow reference geometry exactly, complete single isolated bed on uniform warm ivory background, coherent small pixel clusters, soft upper left light"
+      }
+    },
+    "4": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "2",
+          1
+        ],
+        "text": "overhead top down view, flat plan view, long flat mattress, isometric diamond, diagonal bed, perspective vanishing point, extra objects, people, medical device, text, watermark, room, floor, missing legs, cropped object"
+      }
+    },
+    "6": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "2",
+          0
+        ],
+        "positive": [
+          "3",
+          0
+        ],
+        "negative": [
+          "4",
+          0
+        ],
+        "latent_image": [
+          "9",
+          0
+        ],
+        "seed": 20113121,
+        "steps": 28,
+        "cfg": 6.0,
+        "sampler_name": "euler",
+        "scheduler": "normal",
+        "denoise": 0.42
+      }
+    },
+    "7": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "6",
+          0
+        ],
+        "vae": [
+          "1",
+          2
+        ]
+      }
+    },
+    "8": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "7",
+          0
+        ],
+        "filename_prefix": "ward/bed-projection"
+      }
+    },
+    "5": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "bed-projection-reference.png"
+      }
+    },
+    "9": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "5",
+          0
+        ],
+        "vae": [
+          "1",
+          2
+        ]
+      }
+    }
+  }
+}

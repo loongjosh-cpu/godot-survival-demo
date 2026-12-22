@@ -1,0 +1,15 @@
+{
+  "snapshot_count": 52,
+  "current_md_files": 55,
+  "local_links_checked": 419,
+  "tables_checked": 172,
+  "recipe_record_count": 193,
+  "extra_records": 8,
+  "table_migrations": 29,
+  "checks": [
+    "52份去重前原文SHA256匹配",
+    "193迁移配方编号唯一，8条补充/缺字段独立记录",
+    "已确认核心规则与最新材料约束存在性检查"
+  ],
+  "problems": []
+}

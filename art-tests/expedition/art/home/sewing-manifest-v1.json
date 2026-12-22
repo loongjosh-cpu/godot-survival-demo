@@ -1,0 +1,51 @@
+{
+	"assets": [
+		{
+			"body": [
+				50,
+				48
+			],
+			"canvas": [
+				68,
+				52
+			],
+			"processing": "alpha threshold .38; used region; nearest-neighbor proportional fit",
+			"runtime": "res://expedition/art/home/sewing-runtime-v1.png",
+			"runtime_sha256": "e2ae9977732b2fa82e0086a2c5950c61fee6dc16bdec75f9835d81f6341bb33a",
+			"source": "res://expedition/art/home/sewing-source-v1.png",
+			"source_sha256": "ae0f9f9b21baaf55737dfa1456330376a6bacd86226b40cdb15368f9adcf6435"
+		},
+		{
+			"body": [
+				26,
+				28
+			],
+			"canvas": [
+				32,
+				32
+			],
+			"processing": "alpha threshold .38; used region; nearest-neighbor proportional fit",
+			"runtime": "res://expedition/art/icons/cloth_bag.png",
+			"runtime_sha256": "3784e334f00a514241eecb17f03f9458a8de7771d3f68bf371163ad2794ac943",
+			"source": "res://expedition/art/home/cloth-bag-source-v1.png",
+			"source_sha256": "fa3de064058a4ea07ad2467f82181387cd1f1548edf66b9bfd160f589a7dd438"
+		},
+		{
+			"body": [
+				27,
+				28
+			],
+			"canvas": [
+				32,
+				32
+			],
+			"processing": "alpha threshold .38; used region; nearest-neighbor proportional fit",
+			"runtime": "res://expedition/art/icons/canvas_pack.png",
+			"runtime_sha256": "4ab79de370b6fab201ecaa562e420e2a89e366835446e569298ed943cc35e113",
+			"source": "res://expedition/art/home/canvas-pack-source-v1.png",
+			"source_sha256": "1cad9dd46f58b74e05d392ee74661b08c4fad5a92c046102b77aa15e8d4e5563"
+		}
+	],
+	"mode": "built-in image_gen",
+	"pixelSpriteCalls": 0
+}

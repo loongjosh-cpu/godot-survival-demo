@@ -1,0 +1,12 @@
+{
+  "recipe_records": 202,
+  "existing_records_updated": 144,
+  "local_links": 422,
+  "tables": 180,
+  "errors": [],
+  "preserved_multi_portion_recipes": 4,
+  "approved_shared_storage_recipes": 2,
+  "new_draft_recipes": 4,
+  "existing_component_completed": 1,
+  "scope": "documentation only; no Godot/gameplay/art changes"
+}

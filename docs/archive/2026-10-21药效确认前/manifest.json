@@ -1,0 +1,30 @@
+[
+  {
+    "path": "AGENTS.md",
+    "sha256": "4539f1aabb9254962e710acb05cc3bd936c2ab2d142b335348b1ea9975ffa7de"
+  },
+  {
+    "path": "开发状态.md",
+    "sha256": "d66814202db7dc39d7ad8d48d6827000b188392a62ec5c449cad328bba5ab0d9"
+  },
+  {
+    "path": "文档冲突与待定清单.md",
+    "sha256": "a3cab0762bd420c75ba785e979030944f83829198934f95c0bbf1ec53f7eaf14"
+  },
+  {
+    "path": "文档索引.md",
+    "sha256": "6e72a39a27bdaa08e7de9da0adb49760d93fcdaa357e144a969bbf1aa9ef27bb"
+  },
+  {
+    "path": "疾病与伤口设计.md",
+    "sha256": "368ce60e2c537eb7f6d5b112de082dedbc92f19bdbe4af15d1a3a190452ba3a2"
+  },
+  {
+    "path": "种植与烹饪设计.md",
+    "sha256": "cf4e50963314aab044b4415cd36d365b6679d14ec3d7700068e9450b0a922ced"
+  },
+  {
+    "path": "道具与装备表.md",
+    "sha256": "669a29fc2b7f80376e92d62186142998af715a31472b358617e68404e0acd4d0"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "view": "略俯视正交，前脸朝屏幕下方；非等距",
+  "production": "GPT imagegen静态货架1次；PixelSprite0次；其余箱柜复用项目静态资源",
+  "source": "heavy-storage-rack-v1.png",
+  "runtime": "heavy-storage-rack-runtime-v1.png",
+  "runtime_size": [
+    48,
+    81
+  ],
+  "alpha_threshold": 96,
+  "sampling": "nearest",
+  "sha256": "baad2ead1883f4de88fc7bab8e0886d8205c4e30ee61e8465ef67c84e30e0795",
+  "c_source_verified_and_removed": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-a2460de7-1100-401c-92a7-79849d8468fd.png",
+  "prompt": "Single freestanding three-tier heavy steel warehouse shelf stocked with neutral crates, rolled cloth and metal scraps; slightly top-down orthographic front view; muted olive brown gray cartoon pixel art; transparent background; compact tall 2:3 silhouette; crisp large pixel clusters, four feet aligned, no scenery, people, text or UI. Intended 48px-wide runtime sprite."
+}

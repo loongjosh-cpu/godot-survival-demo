@@ -1,0 +1,21 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "wristwatch-source-v1.png",
+  "jobs": [
+    [
+      "crowbar",
+      "One isolated inventory sprite for our post-apocalyptic cartoon pixel-art survival game. Match the reference style ONLY: muted warm colors, crisp chunky pixel clusters, dark brown contour, slight top-down front view, upper-left light, worn but recognizable silhouette. Truly transparent background, no text, no labels, no UI tile, no ground or cast shadow. A single long slim worn blue-gray steel crowbar oriented mostly vertical, hooked flattened claw at the top, straight shaft with a small faded red paint band and wedge tip at the bottom. Full object visible, generous transparent margin. Readable at16x48 pixels. No hand."
+    ],
+    [
+      "bolt_cutters",
+      "One isolated inventory sprite for our post-apocalyptic cartoon pixel-art survival game. Match the reference style ONLY: muted warm colors, crisp chunky pixel clusters, dark brown contour, slight top-down front view, upper-left light, worn but recognizable silhouette. Truly transparent background, no text, no labels, no UI tile, no ground or cast shadow. A single pair of heavy bolt cutters oriented vertically: steel cutting jaws and dark hinge at top, two narrow slightly spread long rusty red handles with dark rubber grips below. Full object visible, slightly open jaws, generous transparent margin. Readable at20x48 pixels. No hand."
+    ],
+    [
+      "chain_seal",
+      "Create ONE transparent pixel-art overlay for a game container: a small X-shaped pair of dull steel chain strands with a small rust-brown padlock joining them at the center. No background, NO chest/cabinet, no person, no UI panel, no text, no ground shadow. Chunky clear dark brown edges, muted warm gray metal, matching the attached cartoon pixel inventory style. Very simple readable shape at24x16 pixels. Wide3:2 silhouette, generous transparent margin; only chain and lock."
+    ]
+  ],
+  "spec": "slightly elevated front,1x3 backpack tools; recognizable at16x48; chain overlay24x16; preserve transparency; no animation",
+  "generations": 3,
+  "PixelSpriteCalls": 0
+}

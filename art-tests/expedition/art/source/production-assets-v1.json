@@ -1,0 +1,32 @@
+[
+  {
+    "id": "filter_module",
+    "source": "art-tests\\expedition\\art\\source\\filter_module-v1.png",
+    "runtime": "art-tests\\expedition\\art\\icons\\filter_module.png",
+    "sha256": "235dde712a8dcc51cabc7716dbd040b62bdd35806c9083f50a1852e407b69ff1",
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "reinforced_plate",
+    "source": "art-tests\\expedition\\art\\source\\reinforced_plate-v1.png",
+    "runtime": "art-tests\\expedition\\art\\icons\\reinforced_plate.png",
+    "sha256": "9db762abcd174bd477136d0d282b7dcaddd731925280eb3d11aa3470fc272c19",
+    "alpha_range": [
+      0,
+      254
+    ]
+  },
+  {
+    "id": "workbench",
+    "source": "art-tests\\expedition\\art\\source\\workbench-v1.png",
+    "runtime": "art-tests\\expedition\\art\\workbench-v1.png",
+    "sha256": "7cc317cac65a4ee9ec1bb3df36ee91626694b25802b9c20a551178c946838fb3",
+    "size": [
+      96,
+      64
+    ]
+  }
+]

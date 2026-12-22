@@ -1,0 +1,258 @@
+[
+  {
+    "id": "BREW-001",
+    "name": "葡萄发酵",
+    "source_name": "发酵液（葡萄）",
+    "inputs": {
+      "grape": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 4
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/周期，投料即时基础精力2、不跳时、无能源，沿已有后台规则"
+  },
+  {
+    "id": "BREW-002",
+    "name": "甜菜发酵",
+    "source_name": "发酵液（甜菜）",
+    "inputs": {
+      "beet": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 3
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/周期，投料即时基础精力2、不跳时、无能源，沿已有后台规则"
+  },
+  {
+    "id": "BREW-003",
+    "name": "玉米发酵",
+    "source_name": "发酵液（玉米）",
+    "inputs": {
+      "corn": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 2
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-004",
+    "name": "土豆发酵",
+    "source_name": "发酵液（土豆）",
+    "inputs": {
+      "potato": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 2
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-005",
+    "name": "小麦发酵",
+    "source_name": "发酵液（小麦）",
+    "inputs": {
+      "wheat": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 2
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-006",
+    "name": "稻谷发酵",
+    "source_name": "发酵液（水稻）",
+    "inputs": {
+      "paddy": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 2
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-007",
+    "name": "番茄发酵",
+    "source_name": "发酵液（番茄）",
+    "inputs": {
+      "tomato": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-008",
+    "name": "西瓜发酵",
+    "source_name": "发酵液（西瓜）",
+    "inputs": {
+      "watermelon": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-009",
+    "name": "南瓜发酵",
+    "source_name": "发酵液（南瓜）",
+    "inputs": {
+      "pumpkin": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-010",
+    "name": "胡萝卜发酵",
+    "source_name": "发酵液（胡萝卜）",
+    "inputs": {
+      "carrot": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-011",
+    "name": "草莓发酵",
+    "source_name": "发酵液（草莓）",
+    "inputs": {
+      "strawberry": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-012",
+    "name": "洋葱发酵",
+    "source_name": "发酵液（洋葱）",
+    "inputs": {
+      "onion": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/周期，投料即时基础精力2、不跳时、无能源，沿已有后台规则"
+  },
+  {
+    "id": "BREW-013",
+    "name": "辣椒发酵",
+    "source_name": "发酵液（辣椒）",
+    "inputs": {
+      "chili": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/周期，投料即时基础精力2、不跳时、无能源，沿已有后台规则"
+  },
+  {
+    "id": "BREW-014",
+    "name": "黄瓜发酵",
+    "source_name": "发酵液（黄瓜）",
+    "inputs": {
+      "cucumber": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  },
+  {
+    "id": "BREW-015",
+    "name": "甜薯发酵",
+    "source_name": "发酵液（甜薯）",
+    "inputs": {
+      "sweet_potato": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-25用户确认整批保留原配方/产出/周期，投料即时基础精力2、不跳时、无能源，沿已有后台规则"
+  },
+  {
+    "id": "BREW-016",
+    "name": "甘蔗发酵",
+    "source_name": "发酵液（甘蔗）",
+    "inputs": {
+      "sugarcane": 5,
+      "raw_water": 2
+    },
+    "outputs": {
+      "fermented_liquid": 1
+    },
+    "minutes": 720,
+    "energy": 2,
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-21用户确认保留配方并采用后台规则；精力2仅投料即时扣，12小时后台不额外扣精力/能源"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "source": "C:\\Users\\20694\\Downloads\\pixelsprite-3x3-9frames.zip",
+    "copy": "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\pixelsprite\\zombie-swift-raw\\front.zip",
+    "sha256": "1881377a198cf690b9057da0b34cbda0eef93f756eef16f032d0b0dc6e1d9af7"
+  },
+  {
+    "source": "C:\\Users\\20694\\Downloads\\pixelsprite-3x3-9frames (1).zip",
+    "copy": "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\pixelsprite\\zombie-swift-raw\\left.zip",
+    "sha256": "6bc9b4a9a1365c78f8f9851777aa208cad7969cf14378eea905167e818c2edc1"
+  },
+  {
+    "source": "C:\\Users\\20694\\Downloads\\pixelsprite-3x3-9frames (2).zip",
+    "copy": "D:\\\u6587\u4ef6.9\\\u6587\u4ef6\\godot\u9879\u76ee\u5c1d\u8bd5\\art-tests\\pixelsprite\\zombie-swift-raw\\back.zip",
+    "sha256": "ef3ab220e4db8a95e8502bedf2b97697aa55cdb54641c27a3fd51db43d884b9b"
+  }
+]

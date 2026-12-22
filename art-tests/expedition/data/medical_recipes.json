@@ -1,0 +1,52 @@
+[
+  {
+    "id": "MED-002",
+    "name": "药品",
+    "inputs": {
+      "clean_cloth": 2,
+      "alcohol": 1,
+      "herb": 1
+    },
+    "outputs": {
+      "medicine": 1
+    },
+    "minutes": 30,
+    "energy": 4,
+    "facility": "医疗台",
+    "approval": "原医疗记录；药草修订为明确用户决定；只补已确认药草，不改变时长或水质。；设施/作业能源本轮已确认；适用公共补值规则R0",
+    "electric_wh": 100
+  },
+  {
+    "id": "MED-003",
+    "name": "止痛药",
+    "inputs": {
+      "clean_cloth": 1,
+      "alcohol": 1,
+      "herb": 1
+    },
+    "outputs": {
+      "painkiller": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "facility": "医疗台",
+    "approval": "原医疗记录；药草修订为明确用户决定；只补已确认药草，不改变时长或水质。；设施/作业能源本轮已确认；适用公共补值规则R0",
+    "electric_wh": 100
+  },
+  {
+    "id": "GEAR-016",
+    "name": "兴奋剂",
+    "inputs": {
+      "alcohol": 1,
+      "plastic": 1
+    },
+    "outputs": {
+      "stimulant": 1
+    },
+    "minutes": 15,
+    "energy": 2,
+    "facility": "医疗台",
+    "approval": "2026-10-21用户确认保留原配方及既列工时/精力/能源并接入；不改成本",
+    "electric_wh": 100
+  }
+]

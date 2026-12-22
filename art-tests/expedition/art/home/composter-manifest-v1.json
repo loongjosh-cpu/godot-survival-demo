@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-22",
+  "tool": "imagegen builtin",
+  "calls": 1,
+  "pixelsprite_calls": 0,
+  "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\composter-source-v1.png",
+  "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\composter-runtime-v1.png",
+  "sha256": "4b146af25ffb347eca1a938c2d0855139f29813ba28c5a8d835f22bb76ea2e73",
+  "runtime_sha256": "4b146af25ffb347eca1a938c2d0855139f29813ba28c5a8d835f22bb76ea2e73",
+  "spec": "1x1 tile;30x36 world maximum;weathered olive wood bin, slight top down front, transparent;normal Grounding alpha trim",
+  "c_source": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-4b8bc729-afd9-4390-b64a-f6402bf0087a.png",
+  "cleanup": "3 hashes matched; exact C source removed and absence verified"
+}

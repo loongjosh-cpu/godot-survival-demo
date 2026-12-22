@@ -1,0 +1,465 @@
+{
+  "operating-table": {
+    "seconds": 86.0,
+    "prompt_id": "d74c1081-4eab-4e7a-96bd-6dea1ab0d32b",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.28,
+          "strength_clip": 0.28
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture sprite, single HORIZONTAL surgical operating table, head section LEFT, THREE dark muted sage padded sections on stainless steel platform, central hydraulic pedestal and broad low steel base, medical side rails, orthographic camera thirty degrees above ground, clear shortened top plane and visible front thickness, no pillow, no mattress blanket, no overhead lamp, coherent fine metal and upholstery pixel clusters, subtle wear, soft upper left light, whole isolated object on uniform warm ivory background, follow reference proportions exactly"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "top down plan view, diagonal isometric diamond, perspective vanishing point, room, floor, extra objects, person, text, watermark, wooden crate, blood, exaggerated scratches, glossy 3D render, blurry, flat vector icon"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20114101,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.48
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "surgery/operating-table"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "operating-table-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "50, 3711",
+      "53, 3813",
+      "53, 5388",
+      "53, 5664",
+      "52, 6722",
+      "54, 7263",
+      "54, 7231",
+      "55, 7230",
+      "55, 7225",
+      "55, 7227",
+      "56, 7231",
+      "55, 7232",
+      "55, 7224",
+      "56, 7230",
+      "55, 7232",
+      "55, 7238",
+      "57, 7239",
+      "56, 7243",
+      "57, 7243",
+      "57, 7245",
+      "57, 7249",
+      "57, 7250",
+      "57, 7250",
+      "56, 7251",
+      "57, 7251",
+      "58, 7251",
+      "57, 7251",
+      "59, 7251",
+      "57, 7251",
+      "56, 7251",
+      "58, 7251",
+      "58, 7251",
+      "58, 7251",
+      "58, 7257",
+      "58, 7258",
+      "58, 7258",
+      "58, 7258",
+      "57, 7343",
+      "57, 7312",
+      "57, 7382",
+      "56, 3030",
+      "56, 3030"
+    ]
+  },
+  "instrument-wide": {
+    "seconds": 66.93,
+    "prompt_id": "7e957563-614b-4a8d-ad19-59b768e623dc",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.28,
+          "strength_clip": 0.28
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture sprite, single hospital surgical instrument storage cupboard, horizontal front edge, two closed pale sage steel doors with metal handles and small paper label, brushed matte stainless steel worktop, sturdy plinth, wide low cabinet, orthographic camera thirty degrees above ground, shortened top plane and clear vertical front face, medical furniture not a wooden supply crate, coherent fine metal and upholstery pixel clusters, subtle wear, soft upper left light, whole isolated object on uniform warm ivory background, follow reference proportions exactly"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "top down plan view, diagonal isometric diamond, perspective vanishing point, room, floor, extra objects, person, text, watermark, wooden crate, blood, exaggerated scratches, glossy 3D render, blurry, flat vector icon"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20114202,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.48
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "surgery/instrument-wide"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "instrument-wide-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "54, 3019",
+      "56, 4394",
+      "57, 6250",
+      "57, 7316",
+      "57, 7300",
+      "58, 7332",
+      "57, 7332",
+      "58, 7332",
+      "60, 7332",
+      "57, 7332",
+      "58, 7332",
+      "57, 7335",
+      "59, 7335",
+      "58, 7335",
+      "58, 7335",
+      "58, 7335",
+      "58, 7335",
+      "60, 7335",
+      "58, 7336",
+      "59, 7336",
+      "57, 7336",
+      "58, 7336",
+      "58, 7336",
+      "60, 7336",
+      "61, 7336",
+      "58, 7338",
+      "59, 7338",
+      "59, 7338",
+      "58, 7338",
+      "58, 7411",
+      "58, 7251",
+      "57, 7251",
+      "56, 2931"
+    ]
+  },
+  "instrument-deep": {
+    "seconds": 63.06,
+    "prompt_id": "43f2f078-ec60-4783-b5f8-3860b9cc2610",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0_0.9vae.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoraLoader",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "lora_name": "pixel-art-xl.safetensors",
+          "strength_model": 0.28,
+          "strength_clip": 0.28
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "detailed pixel art survival RPG furniture sprite, single hospital surgical instrument storage cupboard, horizontal front edge, two closed pale sage steel doors with metal handles and small paper label, brushed matte stainless steel worktop, sturdy plinth, deep top extending backwards, orthographic camera thirty degrees above ground, shortened top plane and clear vertical front face, medical furniture not a wooden supply crate, coherent fine metal and upholstery pixel clusters, subtle wear, soft upper left light, whole isolated object on uniform warm ivory background, follow reference proportions exactly"
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            1
+          ],
+          "text": "top down plan view, diagonal isometric diamond, perspective vanishing point, room, floor, extra objects, person, text, watermark, wooden crate, blood, exaggerated scratches, glossy 3D render, blurry, flat vector icon"
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "latent_image": [
+            "9",
+            0
+          ],
+          "seed": 20114303,
+          "steps": 28,
+          "cfg": 6.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 0.48
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "surgery/instrument-deep"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "instrument-deep-reference.png"
+        }
+      },
+      "9": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "pixels": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      }
+    },
+    "gpu_samples": [
+      "56, 2931",
+      "57, 4435",
+      "58, 6355",
+      "57, 7379",
+      "57, 7334",
+      "57, 7366",
+      "58, 7367",
+      "58, 7368",
+      "59, 7336",
+      "60, 7337",
+      "60, 7339",
+      "59, 7335",
+      "60, 7339",
+      "58, 7339",
+      "60, 7340",
+      "60, 7337",
+      "59, 7335",
+      "60, 7333",
+      "59, 7332",
+      "58, 7333",
+      "59, 7332",
+      "58, 7332",
+      "59, 7334",
+      "59, 7334",
+      "59, 7335",
+      "60, 7335",
+      "59, 7335",
+      "59, 7335",
+      "60, 7335",
+      "58, 7304",
+      "58, 2857"
+    ]
+  }
+}

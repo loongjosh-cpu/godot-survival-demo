@@ -1,0 +1,9 @@
+{
+  "mode": "built-in image_gen edit",
+  "new_asset": "small-solar-source-v3.png",
+  "reference": "solar-source-v2.png",
+  "prompt": "Use case: precise-object-edit. Asset type: transparent pixel-art game prop. Reference image is the approved MEDIUM solar panel; create its SMALL sibling. Same front-facing slightly top-down perspective, muted blue solar cells, weathered olive metal frame, restrained rusty chips, crisp pixel clusters, two short feet. Change wide six-column panel into a compact approximately square single module with only THREE columns and two rows of cells, one short frame. Compact silhouette, width about 1.2 times total height including feet. Designed for a 24x24 world grid cell and readable at ~26x24 pixels. No text, no scenery, no extra panels. Genuine transparent background, isolated and centered. Preserve reference visual family, do not use isometric diamond projection.",
+  "reused_medium": "solar-source-v2.png",
+  "reused_large": "medium-solar-source-v1.png",
+  "PixelSpriteCalls": 0
+}

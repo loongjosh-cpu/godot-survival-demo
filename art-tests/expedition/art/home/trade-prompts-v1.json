@@ -1,0 +1,24 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "staples-source-v1.png",
+  "jobs": [
+    [
+      "wristwatch",
+      "One isolated inventory sprite for a post-apocalyptic cartoon pixel-art survival game. Match reference style only: crisp chunky pixel clusters, warm muted colors, dark brown contour, slightly elevated front view, upper-left lighting. Transparent background, generous padding, centered single object, no text, no letters, no UI tile, no ground, no shadow, no photorealism. Must read clearly when downsampled to 28px. An old silver analog wristwatch, round cream dial with dark hands, worn brown leather strap running diagonally southwest to northeast. No numerals."
+    ],
+    [
+      "commemorative_coin",
+      "One isolated inventory sprite for a post-apocalyptic cartoon pixel-art survival game. Match reference style only: crisp chunky pixel clusters, warm muted colors, dark brown contour, slightly elevated front view, upper-left lighting. Transparent background, generous padding, centered single object, no text, no letters, no UI tile, no ground, no shadow, no photorealism. Must read clearly when downsampled to 28px. One bronze commemorative coin, thick round circular silhouette seen slightly from above, worn embossed laurel ring and a simple star in center; no currency denomination."
+    ],
+    [
+      "camera",
+      "One isolated inventory sprite for a post-apocalyptic cartoon pixel-art survival game. Match reference style only: crisp chunky pixel clusters, warm muted colors, dark brown contour, slightly elevated front view, upper-left lighting. Transparent background, generous padding, centered single object, no text, no letters, no UI tile, no ground, no shadow, no photorealism. Must read clearly when downsampled to 28px. An old compact black-and-silver film camera, broad rectangular body, large blue-black round lens slightly left of center, small shutter button on top, short worn strap loop. No branding."
+    ],
+    [
+      "merchant_stall",
+      "Create ONE static environmental game prop: an abandoned-world traveling merchant's compact wooden pushcart display. No human, no character, no animation. Slightly elevated front top-down2D view consistent with reference game pixel art, dark brown chunky outline, muted tan planks and faded olive cloth draped over low display surface; a small closed supply box and rolled canvas tied down, two iron wheels below and slim handles at the rear. One coherent integrated object, wider than tall, clear ground-contact lower edge. No canopy/roof, no sign/lettering, no background/ground or shadow. Transparent background. Will be fitted to64wide50high world pixels; enough breathing room. Style reference only."
+    ]
+  ],
+  "generations": 4,
+  "PixelSpriteCalls": 0
+}

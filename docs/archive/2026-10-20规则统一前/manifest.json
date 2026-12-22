@@ -1,0 +1,317 @@
+[
+  {
+    "path": "丧尸种类与密度方案.md",
+    "bytes": 4272,
+    "sha256": "af7f36dfd1e45087092dcb5c74c0ff1b3a1375a67646e9c9a3e7eae3112c6da3"
+  },
+  {
+    "path": "主角动画资源规格.md",
+    "bytes": 2930,
+    "sha256": "d684226ea486263e0d39536261d6ce2e19640f3a2fbc6808cdc88eff0dad124c"
+  },
+  {
+    "path": "交易与贵重品设计.md",
+    "bytes": 20890,
+    "sha256": "4629bde17b7e3812aad07e9ec9867de72694e3b13c8cc6c313e49e0200342c71"
+  },
+  {
+    "path": "人物状态系统设计.md",
+    "bytes": 11815,
+    "sha256": "7983b5cf5a5efc411dded0f338b7cad61f532ecdb99656791f7f771a6f83faee"
+  },
+  {
+    "path": "修车院家园地图实施.md",
+    "bytes": 7732,
+    "sha256": "d219fc619a983036fd825486e925fdf6d00e003386bbd5c09538f781234484e7"
+  },
+  {
+    "path": "剩余系统设计Agent任务说明.md",
+    "bytes": 13443,
+    "sha256": "93026d9709fa0e5c5d2289050e9ccc5e866e9cb6eee2532133dcfec1a49bbbd0"
+  },
+  {
+    "path": "剩余系统设计进度.md",
+    "bytes": 430,
+    "sha256": "00d5b6fc8ff5180b279b5de8e3a3bcbd6e18eb9ff69e4e52fbe420ce7f29b29e"
+  },
+  {
+    "path": "参考游戏调研.md",
+    "bytes": 8249,
+    "sha256": "c27ed4169d33821afbc20f9aa28fb56a8686ff3b509ec79e9522c8b0b547d03a"
+  },
+  {
+    "path": "四项机制修订建议.md",
+    "bytes": 493,
+    "sha256": "d1537665df0b111440e975674d67dd2b7907f66a765bc0974cae68d073b1e6b0"
+  },
+  {
+    "path": "地图/家园防御尺寸与坐标-v1.md",
+    "bytes": 3122,
+    "sha256": "08a0d90940c315de9718cdbdf2d1ba35a3c80715d3837e506d0a2ffe95d328ea"
+  },
+  {
+    "path": "地图/家园防御尺寸与坐标-v2.md",
+    "bytes": 2096,
+    "sha256": "e67f29154ba7c58b9be426fcc217fb543891bef332818c5b936edadc2e018941"
+  },
+  {
+    "path": "地图/家园防御尺寸与坐标-v3.md",
+    "bytes": 1330,
+    "sha256": "3225eb2c2df50afddf3368b1032c66e5308e993413f222cfc3acdc91e3780d3c"
+  },
+  {
+    "path": "地面物品与拾取设计.md",
+    "bytes": 3164,
+    "sha256": "39783022fe9f49a3e69ce56795e653ee07a23bdfec60570b3c7f653d77d814a4"
+  },
+  {
+    "path": "场景美术校准规范.md",
+    "bytes": 8625,
+    "sha256": "597afb86e0a0ce65a161afbc23e5f7d94c5b384147d623e8aaab72014f63f962"
+  },
+  {
+    "path": "学校地图与战斗UI改进.md",
+    "bytes": 427,
+    "sha256": "955cb392987ab93edfc4ffb6012ee5d93a18d40337a423b2e95251028684c74a"
+  },
+  {
+    "path": "学校容器类型与外观.md",
+    "bytes": 3281,
+    "sha256": "dc8226a9afef8676d2906085f587b0cfe4c894747c7a5445c9a6ef0227be591b"
+  },
+  {
+    "path": "家园v5美术验收规格.md",
+    "bytes": 1452,
+    "sha256": "e5bc1fba9e686f4d61f5b4bc7b85e3c1e45ed1ec58270ae027b445212f69370b"
+  },
+  {
+    "path": "家园建造参数.md",
+    "bytes": 12305,
+    "sha256": "4f96d6a6eaeca6c754789fff5579c4e1c355448e702bd904bc4b75219f98da7c"
+  },
+  {
+    "path": "家园设施清单.md",
+    "bytes": 14019,
+    "sha256": "2d09cdbe3df73ebc6cf22cf473a3a8e3daf33d1cdc28f0f882926d6c0fb2e744"
+  },
+  {
+    "path": "家园防御设计.md",
+    "bytes": 28016,
+    "sha256": "7feebc7ae001c6b615e9ffeae3c89a7f8d3bdda0018ad77fe4b049662e55de39"
+  },
+  {
+    "path": "容器类型与外貌清单.md",
+    "bytes": 1204,
+    "sha256": "f37a2b5cda585b6da956714cfe0a42278b7543481a2023bc8ccafcb09a6c4e79"
+  },
+  {
+    "path": "工作时长与加速修订方案.md",
+    "bytes": 376,
+    "sha256": "d237f2be60bc4e264ae8d0cbc9eaf170c9eaab83067d0a88628ac3461271dbe1"
+  },
+  {
+    "path": "工具系统设计.md",
+    "bytes": 18060,
+    "sha256": "27d77f844565ede102418afde70b2d95978c8c9c0259b6670ee850abb22e1d56"
+  },
+  {
+    "path": "建筑与楼层设计.md",
+    "bytes": 4142,
+    "sha256": "ee2c5fb536ecc435836a8a838c2781fd6146745de7cf600314a53a164eff0fa5"
+  },
+  {
+    "path": "开发状态-近战历史.md",
+    "bytes": 6308,
+    "sha256": "443944c0ecc73121765ac3b461e1941b7108cd8bbc523d970e838220be37aa32"
+  },
+  {
+    "path": "开发状态.md",
+    "bytes": 173251,
+    "sha256": "6e70820818b856032bb20318c5dc71dd9aef7ae7ef8beaa399f58dfe8710742e"
+  },
+  {
+    "path": "战斗与潜行设计.md",
+    "bytes": 6168,
+    "sha256": "1e2331241b70b2d69ba737b1fd711b36fa74d9102ddc0b234cea5feaba90c629"
+  },
+  {
+    "path": "房间视野与交互门设计.md",
+    "bytes": 7112,
+    "sha256": "2d08619e44aaf49b5cef52149a0bc453a2724f192a10a95a3ca4aa26db295564"
+  },
+  {
+    "path": "教学楼地图设计.md",
+    "bytes": 5599,
+    "sha256": "495a80a2d95e605faf69191f5853b827beafacfcc31bbe5215b801f539c14498"
+  },
+  {
+    "path": "教学楼美术资源规范.md",
+    "bytes": 1067,
+    "sha256": "d6b04fc22768a0e914296fa9c5836508716d2632d53724b57f9a17422febe485"
+  },
+  {
+    "path": "文档冲突与待定清单.md",
+    "bytes": 20875,
+    "sha256": "096243061f82c92580ca44e5ebe3b82f19d8d42066ce1fd2c062f54146c57ceb"
+  },
+  {
+    "path": "文档整理记录.md",
+    "bytes": 291,
+    "sha256": "ce9385eed828e53ba9195a75f9e0522d9e8e833e65dade1c7ccf7e921655057c"
+  },
+  {
+    "path": "文档索引.md",
+    "bytes": 7046,
+    "sha256": "4cc61cabf742ffa0503e7f4f64b519e4201d9876adcdebeca5c05d9cfcd79975"
+  },
+  {
+    "path": "既有配方出处与继承核对.md",
+    "bytes": 456,
+    "sha256": "ad7b8a76a8fd857dae012404ea410a4741986226f1887a01b26ba89f0a00b147"
+  },
+  {
+    "path": "材料与生产配方整组审查.md",
+    "bytes": 416,
+    "sha256": "ef63d0976accc77f3784fd684a209176772c54ab5f4d76fe1a9a424be6e1869d"
+  },
+  {
+    "path": "材料加工与工具条件收口方案.md",
+    "bytes": 388,
+    "sha256": "e4537c0d118333c71bf25af20478d84ddb79c79748f8165a6e24d63dee90d7d5"
+  },
+  {
+    "path": "材料加工配方.md",
+    "bytes": 362,
+    "sha256": "09866e83027925e16abdc42931864f451e2526604beb709ef4138ef6b31256db"
+  },
+  {
+    "path": "材料系统交接.md",
+    "bytes": 859,
+    "sha256": "ec6f7320bd028fbe9a8e9942649ff89da1aba62771d44950e3df3627a5203233"
+  },
+  {
+    "path": "游戏规则.md",
+    "bytes": 6696,
+    "sha256": "e7def7dd85240cbca67cd90d4ca9107a875e66a1edf043564faef173277e2e0e"
+  },
+  {
+    "path": "游戏设计范式与验收.md",
+    "bytes": 41230,
+    "sha256": "57b4f98758f8b6e64ebe1e5df6731c209201d34f22ff90a59a237a40b151e31c"
+  },
+  {
+    "path": "物品与交互设计.md",
+    "bytes": 15602,
+    "sha256": "9912f2747672cf1ab95e74db245dee7e29cfc6c2c56165902f9eebb6c2ac1f25"
+  },
+  {
+    "path": "物品与材料扩展草案-v0.1历史.md",
+    "bytes": 456,
+    "sha256": "29e2e9a4ba6fa552b9e7fd9b86693988cc433acde262f1dcf9f9650c766698dc"
+  },
+  {
+    "path": "物品与材料扩展草案.md",
+    "bytes": 487,
+    "sha256": "602c7c218dcf5be320c59b842d5fa935b9e6648ee2b3f828d2ae7d9e1b0749d4"
+  },
+  {
+    "path": "物品品质与颜色规范.md",
+    "bytes": 9620,
+    "sha256": "bd6e2e2f92eac8a9e4ebdd3ba2c876f985d90c86aa07d920e65b56286f152c2e"
+  },
+  {
+    "path": "物品统一目录.md",
+    "bytes": 10947,
+    "sha256": "e672fe6ecb381ffd748a7beafba1ae0051dc7066d38a458cc719fcc116425ae0"
+  },
+  {
+    "path": "狩猎与诱捕设计.md",
+    "bytes": 11754,
+    "sha256": "40a45a87fee93978088a057661d7e160350118604df815c1ef30c3f4e638c07c"
+  },
+  {
+    "path": "现行规则总表.md",
+    "bytes": 297,
+    "sha256": "5c84080848ad47cc1592ea2e81871c2665b8ef536a5f92a0156ac76aa65c09d0"
+  },
+  {
+    "path": "生产配方总表.md",
+    "bytes": 78052,
+    "sha256": "ddfac6b95daa65c552b854f39867666a366aa12969f279d9af2682c407af5691"
+  },
+  {
+    "path": "疾病与伤口设计.md",
+    "bytes": 17987,
+    "sha256": "5e136e6ecdd69e0dcd4b9f04760e299996ca1875a257a433c7ac9e3d043587bd"
+  },
+  {
+    "path": "短刀与斧头美术规范.md",
+    "bytes": 3602,
+    "sha256": "f2820e192397da7946d37ccc889118baa19ada69299c37cf65a9264a9304ab3b"
+  },
+  {
+    "path": "种植与烹饪设计.md",
+    "bytes": 35825,
+    "sha256": "dc1373be6a883e74d97cf79603882841b5996d6cc508b83f98ddbe06c46b8abe"
+  },
+  {
+    "path": "精力与工作设计.md",
+    "bytes": 21581,
+    "sha256": "bfbd5913d3f1a7f2abc21f8c58cc75f3c05343e88fcd64926a40c5184e5eeb56"
+  },
+  {
+    "path": "系统初步设计.md",
+    "bytes": 374,
+    "sha256": "04a1bc1edf865c324a30f592ccc706494367476e4ace829bcef691d4d00b46f5"
+  },
+  {
+    "path": "系统设计优化审阅.md",
+    "bytes": 358,
+    "sha256": "747908848bc9ade832b84f44adaf417b75ce545182783231dd8b949f9238e617"
+  },
+  {
+    "path": "素材包候选.md",
+    "bytes": 6086,
+    "sha256": "e2228d62d78fd573e3c2ec286796139de9c79f998c0b4434d426a33eebfe7bfb"
+  },
+  {
+    "path": "能源系统设计.md",
+    "bytes": 16749,
+    "sha256": "eac2e04cb1f4007412bb961ef9ef6b1675463131ddff51220db38adfff7cff11"
+  },
+  {
+    "path": "规则书收口审查.md",
+    "bytes": 352,
+    "sha256": "da127cb9009089c0ecba5de0708c97be3d6f87aca5ed8329aff4a0d7c5a99278"
+  },
+  {
+    "path": "规则实施准备与分组收口.md",
+    "bytes": 408,
+    "sha256": "46ab38d8a023ca5165f65ec680365d7daddd2b5c46f292a2e68077ba018b9e32"
+  },
+  {
+    "path": "规则文档去重报告.md",
+    "bytes": 3515,
+    "sha256": "bc11938975def8cf87472cd7885e3aabf9365a0fabbed9ed2fd7eced5170bcf0"
+  },
+  {
+    "path": "设计审查与优化建议.md",
+    "bytes": 374,
+    "sha256": "5207178f35d05cd8fc7660a502748596d4f642ac3e28aac38002130797b47f3d"
+  },
+  {
+    "path": "道具与装备表.md",
+    "bytes": 17624,
+    "sha256": "6d058d6fcb1e8a296359f9801d89193d58a06cb83ed143825151e79bbd72579b"
+  },
+  {
+    "path": "配方来源冲突与重审.md",
+    "bytes": 395,
+    "sha256": "f9f35d2ee5d5ba2712d79da3b31118f09d118375e6fc4792ddb0341c24504851"
+  },
+  {
+    "path": "首批生产闭环实施.md",
+    "bytes": 2698,
+    "sha256": "595ef657668477d5a47c4246149d2ec2532eef7ce914d5b164cdb85929a96f51"
+  }
+]

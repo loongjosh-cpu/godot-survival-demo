@@ -1,0 +1,131 @@
+{
+  "scope": "hospital only; gameplay geometry unchanged",
+  "density": 2,
+  "logical_grid": 24,
+  "atlas_tile_pixels": 48,
+  "materials": [
+    "grass",
+    "asphalt",
+    "paving",
+    "old",
+    "medical",
+    "ward",
+    "sterile",
+    "utility"
+  ],
+  "variants": 16,
+  "props": {
+    "bed": {
+      "canvas": [
+        144,
+        132
+      ],
+      "world": [
+        72.0,
+        66.0
+      ],
+      "anchor": "bottom-center"
+    },
+    "cabinet": {
+      "canvas": [
+        96,
+        144
+      ],
+      "world": [
+        48.0,
+        72.0
+      ],
+      "anchor": "bottom-center"
+    },
+    "ambulance": {
+      "canvas": [
+        240,
+        144
+      ],
+      "world": [
+        120.0,
+        72.0
+      ],
+      "anchor": "bottom-center"
+    },
+    "bag": {
+      "canvas": [
+        64,
+        48
+      ],
+      "world": [
+        32.0,
+        24.0
+      ],
+      "anchor": "bottom-center"
+    },
+    "tree": {
+      "canvas": [
+        192,
+        264
+      ],
+      "world": [
+        96.0,
+        132.0
+      ],
+      "anchor": "bottom-center"
+    }
+  },
+  "sources": {
+    "ambulance-flat-reference-rejected.png": "5d164cc10338c71700de259696c62b9ea819302008d7f601b4c9fa3769bbb3eb",
+    "ambulance.png": "733676feab7166b7bfd00b51f4ecbb7460a3f346e00f9883f38407b513d48a29",
+    "bag-flat-reference-rejected.png": "45ba7846f0b74e26cb96172e4801650dcaaf10fc2a701c31f4c3aad7bb2947a9",
+    "bag.png": "8dcf773f4d9ab7ba833bb3896681b3b0ac2434c8daf9fefa3c7f253289cbd9af",
+    "bed-cropped-v4-rejected.png": "f4a5b8f2402dbfe0a0f7b27eab8f16749b8c8ea95688c792dbac835af51d6c8b",
+    "bed-flat-reference-rejected.png": "ce837f71cf291667a0374c84ad05c1fd7febbcee85656fad611549c40f3f0bd1",
+    "bed-template-v2-rejected.png": "8c312eeb3969991e5c53815807b55cd6c088b11ecb1b004b2b4f8647f90f0b3b",
+    "bed-wooden-v3-rejected.png": "e898b4dcd88974e2b6e9f7cb9b85c733b7a7b9ac55f6cb27be50529ef6669d61",
+    "bed.png": "01d7205dacb77105da4046e9c404f9d21f83daa9f9225adb962843ae324fd7ed",
+    "cabinet-flat-reference-rejected.png": "243c1ba86f512a0169f40d8ddf6d92f4367397741bf6bb7b96f9ca898c1327e2",
+    "cabinet.png": "bceebf6ec2310786d2583d920ea97f89cdb9ada8952d4c1415952e3d32e096eb",
+    "linoleum-raised-grid-rejected.png": "2dece88ed6bf461b85a5ec7a2fe80d83b7a91a0f9c89d988dc50102e944f9a5f",
+    "linoleum.png": "0e0faac71ccafd4abee9e31879a45fd79f5fe23db8b3fa4a9e95d43df6271a7a",
+    "plaster.png": "ebcbd7fecc1fca57afdc493d156d8d1689fb55eb4dc091ca52952374f17494aa",
+    "terrazzo.png": "e4a34c4885f4567e8298ce9d8e74c31153bd8d4c2f4e8735093900fcf35a6033",
+    "tree-flat-reference-rejected.png": "a754715b2465fe15d09e6856d72ca321ee782038c81d32f81a37f44a7cad11aa",
+    "tree.png": "8e6517c3a791f9c9b9f8b87391d42f53199065659ae084b122c709aff3ec81ac"
+  },
+  "references": [
+    "https://www.slynyrd.com/blog/2023/3/26/pixelblog-43-top-down-tiles-part-2",
+    "https://saint11.art/blog/consistency/",
+    "https://andrewmaul.com/posts/2025-02-17_dev-log_retro-asset-pipeline/"
+  ],
+  "selection": {
+    "bed": "Detailed reference-guided v3, brown frame recoloured to hospital gray steel; flat v1/v2 and cropped text-only v4 rejected.",
+    "cabinet": "Largest connected component retained; disconnected hallucinated bottle removed.",
+    "planters": "Modular foliage clipped from reviewed school planter-0, regenerated frames at hospital density; school file unchanged.",
+    "linoleum": "Both generated raised-grid/panel sources excluded; derive a smooth quiet material from the accepted continuous terrazzo grain with the medical colour ramp."
+  },
+  "road_display": "16 four-corner dual-grid masks; world road cells remain unchanged; no new physics/navigation.",
+  "reused_furniture": {
+    "desk": {
+      "source": "art-tests\\expedition\\art\\school\\office-desk-v1.png",
+      "sha256": "0a49899244d9aacf56a29ff7d480667a8d3c6ebfa9650d24f53c576388ca7ccc",
+      "world_widths": [
+        48,
+        72,
+        96
+      ]
+    },
+    "workbench": {
+      "source": "art-tests\\expedition\\art\\school\\maintenance-bench-v1.png",
+      "sha256": "4deab211264c790a8fd3483a58dbaee268d5434d612945d6c701ed870e1b91f9",
+      "world_widths": [
+        72
+      ]
+    },
+    "filing": {
+      "source": "art-tests\\expedition\\art\\school\\container-file-closed-v1.png",
+      "sha256": "c75dbe87e1089597ac348eb8e6db00f56bef4a8581873983b51568106d0b7bea"
+    },
+    "supply": {
+      "source": "art-tests\\expedition\\art\\school\\container-material-closed-v1.png",
+      "sha256": "bbff6b07b463e525b0238dcf750406065763f7706e5f198be4312f269f1948cb"
+    }
+  }
+}

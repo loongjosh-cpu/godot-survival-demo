@@ -1,0 +1,118 @@
+{
+  "started": "2026-11-04T23:33:00.8689445+08:00",
+  "before": [
+    {
+      "DeviceID": "C:",
+      "FreeSpace": 7544905728,
+      "Size": 214749409280
+    },
+    {
+      "DeviceID": "D:",
+      "FreeSpace": 80853590016,
+      "Size": 807072165888
+    }
+  ],
+  "actions": [
+    {
+      "action": "clear_cache_files",
+      "path": "C:\\Users\\20694\\AppData\\Local\\NVIDIA\\DXCache",
+      "removedBytes": 4848818176,
+      "removedFiles": 524,
+      "skippedFiles": 22
+    },
+    {
+      "action": "clear_cache_files",
+      "path": "C:\\Users\\20694\\AppData\\Local\\NVIDIA\\GLCache",
+      "removedBytes": 6762062,
+      "removedFiles": 10,
+      "skippedFiles": 0
+    },
+    {
+      "action": "clear_cache_files",
+      "path": "C:\\Users\\20694\\AppData\\LocalLow\\NVIDIA\\PerDriverVersion\\DXCache",
+      "removedBytes": 3952836608,
+      "removedFiles": 1534,
+      "skippedFiles": 0
+    },
+    {
+      "action": "delete_game_installer",
+      "path": "C:\\Users\\20694\\Downloads\\Game+of+Sultans_7.802_APKPure.xapk",
+      "removedBytes": 1637476290
+    },
+    {
+      "action": "verified_migration",
+      "source": "C:\\Users\\20694\\Desktop\\文件\\杂七杂八\\VMware 16 Pro\\VMware-workstation-full-16.2.2-19200509.exe",
+      "destination": "D:\\C盘迁移\\2026-11-04\\VMware-workstation-full-16.2.2-19200509.exe",
+      "bytes": 645319168,
+      "sha256": "1D490EE32539C2EB8D5D1B726D8F64195CD30D6FC23CF0D5E7EAEF50E156CA98"
+    },
+    {
+      "action": "clear_cache_files",
+      "path": "C:\\Users\\20694\\AppData\\Local\\NVIDIA\\DXCache",
+      "minimumAgeDays": 0,
+      "removedBytes": 0,
+      "removedFiles": 0,
+      "skippedFiles": 22
+    },
+    {
+      "action": "clear_cache_files",
+      "path": "C:\\Users\\20694\\AppData\\Local\\NVIDIA\\GLCache",
+      "minimumAgeDays": 0,
+      "removedBytes": 0,
+      "removedFiles": 0,
+      "skippedFiles": 0
+    },
+    {
+      "action": "clear_cache_files",
+      "path": "C:\\Users\\20694\\AppData\\LocalLow\\NVIDIA\\PerDriverVersion\\DXCache",
+      "minimumAgeDays": 0,
+      "removedBytes": 0,
+      "removedFiles": 0,
+      "skippedFiles": 0
+    },
+    {
+      "action": "clear_cache_files",
+      "path": "C:\\Users\\20694\\AppData\\Roaming\\Code\\CachedExtensionVSIXs",
+      "minimumAgeDays": 0,
+      "removedBytes": 1503072402,
+      "removedFiles": 49,
+      "skippedFiles": 0
+    },
+    {
+      "action": "clear_cache_files",
+      "path": "C:\\Users\\20694\\AppData\\Local\\pip\\cache",
+      "minimumAgeDays": 0,
+      "removedBytes": 626313675,
+      "removedFiles": 1254,
+      "skippedFiles": 0
+    },
+    {
+      "action": "clear_cache_files",
+      "path": "C:\\Users\\20694\\AppData\\Local\\Temp",
+      "minimumAgeDays": 7,
+      "removedBytes": 155210478,
+      "removedFiles": 1670,
+      "skippedFiles": 1086
+    },
+    {
+      "action": "verified_migration",
+      "source": "C:\\Users\\20694\\Downloads\\Clash.Verge_2.4.7_x64-setup.exe",
+      "destination": "D:\\C盘迁移\\2026-11-04\\Clash.Verge_2.4.7_x64-setup.exe",
+      "bytes": 38672014,
+      "sha256": "6642881B212BCD4766E81D56AEC7497063BA5198C287F7D00A2ECF13B6F8B61A"
+    }
+  ],
+  "after": [
+    {
+      "DeviceID": "C:",
+      "FreeSpace": 21193060352,
+      "Size": 214749409280
+    },
+    {
+      "DeviceID": "D:",
+      "FreeSpace": 80169521152,
+      "Size": 807072165888
+    }
+  ],
+  "finished": "2026-11-04T23:34:56.3165816+08:00"
+}

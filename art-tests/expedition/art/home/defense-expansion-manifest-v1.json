@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-19",
+  "imagegen_calls": 2,
+  "PixelSprite_calls": 0,
+  "assets": [
+    {
+      "path": "railgun-head-source-v1.png",
+      "sha256": "1906f6277296e7234d77e1b73a2e532bf077250cd350c59ca4b46e7db17b6680"
+    },
+    {
+      "path": "railgun-head-runtime-v1.png",
+      "sha256": "e9324fe3d39d03ebb41dfd7b058d9c55dfa51498b3ccb1cb1b914dc7011b9d50"
+    },
+    {
+      "path": "railgun-runtime-v1.png",
+      "sha256": "da0e2ba575e9a7925d8d5e553ea4d9095da6869f0cbcc6f2e21f08debf03ef48"
+    },
+    {
+      "path": "barbed-wire-source-v1.png",
+      "sha256": "5748bd776b562f787ded65686be314c9bbca7cb9f5048a51eb21258b5a7f66eb"
+    },
+    {
+      "path": "barbed-wire-runtime-v1.png",
+      "sha256": "fa425d580f27c40eb26ecd279f84e1a715060c0444287a52c3ace1f1518c7bb7"
+    }
+  ],
+  "processing": "alpha>=0.38; nearest pixel preparation; railgun proportional head fit40x60 plus existing rotating turret base; wire single tile normalized26x16 on30x20 canvas; composite preview from actual Godot visual",
+  "c_sources_removed_after_sha256_match": [
+    "exec-e78a26b5-abc6-4d52-b9f8-42aa646d890f.png",
+    "exec-2c985bf3-b14d-45a3-9191-024833f64afd.png"
+  ]
+}

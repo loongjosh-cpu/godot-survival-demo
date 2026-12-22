@@ -1,0 +1,351 @@
+{
+  "density": 2,
+  "world_cell": 24,
+  "tile_pixels": 48,
+  "connection_masks": 16,
+  "phase_grid": 8,
+  "phase_period_world": 192.0,
+  "road_cells": 2139,
+  "overlays": [
+    {
+      "center": [
+        1212,
+        372
+      ],
+      "kind": 0,
+      "variant": 3,
+      "world_size": 48
+    },
+    {
+      "center": [
+        3300,
+        1788
+      ],
+      "kind": 0,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        3252,
+        1980
+      ],
+      "kind": 0,
+      "variant": 3,
+      "world_size": 48
+    },
+    {
+      "center": [
+        900,
+        228
+      ],
+      "kind": 1,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        1812,
+        2316
+      ],
+      "kind": 1,
+      "variant": 3,
+      "world_size": 48
+    },
+    {
+      "center": [
+        3324,
+        1452
+      ],
+      "kind": 2,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        732,
+        252
+      ],
+      "kind": 2,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        2220,
+        2268
+      ],
+      "kind": 3,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        1188,
+        2436
+      ],
+      "kind": 0,
+      "variant": 3,
+      "world_size": 48
+    },
+    {
+      "center": [
+        2916,
+        1284
+      ],
+      "kind": 0,
+      "variant": 1,
+      "world_size": 48
+    },
+    {
+      "center": [
+        156,
+        2484
+      ],
+      "kind": 0,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        2940,
+        1620
+      ],
+      "kind": 1,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        852,
+        2484
+      ],
+      "kind": 1,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        1356,
+        2508
+      ],
+      "kind": 2,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        2724,
+        2292
+      ],
+      "kind": 2,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        468,
+        2460
+      ],
+      "kind": 3,
+      "variant": 3,
+      "world_size": 48
+    },
+    {
+      "center": [
+        2460,
+        2268
+      ],
+      "kind": 0,
+      "variant": 1,
+      "world_size": 48
+    },
+    {
+      "center": [
+        2892,
+        2244
+      ],
+      "kind": 0,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        1044,
+        2484
+      ],
+      "kind": 0,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        3036,
+        2196
+      ],
+      "kind": 1,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        3060,
+        1140
+      ],
+      "kind": 1,
+      "variant": 1,
+      "world_size": 48
+    },
+    {
+      "center": [
+        276,
+        228
+      ],
+      "kind": 2,
+      "variant": 3,
+      "world_size": 48
+    },
+    {
+      "center": [
+        1380,
+        372
+      ],
+      "kind": 2,
+      "variant": 1,
+      "world_size": 48
+    },
+    {
+      "center": [
+        540,
+        252
+      ],
+      "kind": 3,
+      "variant": 3,
+      "world_size": 48
+    },
+    {
+      "center": [
+        1596,
+        2364
+      ],
+      "kind": 0,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        3324,
+        1620
+      ],
+      "kind": 0,
+      "variant": 3,
+      "world_size": 48
+    },
+    {
+      "center": [
+        636,
+        2460
+      ],
+      "kind": 0,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        1980,
+        2268
+      ],
+      "kind": 1,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        300,
+        2436
+      ],
+      "kind": 1,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        2988,
+        1836
+      ],
+      "kind": 2,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        1188,
+        2244
+      ],
+      "kind": 2,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        3252,
+        1260
+      ],
+      "kind": 3,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        1044,
+        276
+      ],
+      "kind": 0,
+      "variant": 2,
+      "world_size": 48
+    },
+    {
+      "center": [
+        3156,
+        1860
+      ],
+      "kind": 0,
+      "variant": 3,
+      "world_size": 48
+    },
+    {
+      "center": [
+        3156,
+        2100
+      ],
+      "kind": 0,
+      "variant": 0,
+      "world_size": 48
+    },
+    {
+      "center": [
+        2916,
+        1452
+      ],
+      "kind": 1,
+      "variant": 3,
+      "world_size": 48
+    }
+  ],
+  "layout_sha256": "a366b39bd2847f1e74ce7a46f1d6c05261460ee927852aec9d25328f4b2e992e",
+  "sources": {
+    "asphalt": {
+      "path": "art-tests\\expedition\\art\\school\\materials-v1\\ground\\asphalt-atlas.png",
+      "sha256": "791f5e8bbdfc2687b4097331473eac914581453512c8923d098e36142fc353ae"
+    },
+    "concrete": {
+      "path": "art-tests\\expedition\\art\\school\\materials-v1\\ground\\concrete-atlas.png",
+      "sha256": "0a906ff1b6f076523e66097962a247a8cafcd3feda366d7df1963943e97188bf"
+    }
+  },
+  "scope": "Hospital visual road only. No geometry, item, movement, noise, weather or RNG changes.",
+  "references": [
+    "https://www.slynyrd.com/blog/2023/3/26/pixelblog-43-top-down-tiles-part-2",
+    "https://github.com/jess-hammer/dual-grid-tilemap-system-godot"
+  ]
+}

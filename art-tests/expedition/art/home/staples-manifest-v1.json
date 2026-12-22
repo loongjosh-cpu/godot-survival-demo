@@ -1,0 +1,97 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				27,
+				28
+			],
+			"runtime": "res://expedition/art/icons/corn.png",
+			"sha256": "e1ff8ac74823d462a5e7155689cf7052cd8849fa20dbdf8af6760a7c3eea8fdf"
+		},
+		{
+			"body": [
+				28,
+				23
+			],
+			"runtime": "res://expedition/art/icons/pumpkin.png",
+			"sha256": "961660ea531e05ca1bab55a038b2b6331a006a9170e6121505a3a68b8d26173b"
+		},
+		{
+			"body": [
+				28,
+				23
+			],
+			"runtime": "res://expedition/art/icons/paddy.png",
+			"sha256": "f5db7998f810c66b358e622ffdc2a25252fbfe0a674c688779b820e904188fea"
+		},
+		{
+			"body": [
+				28,
+				23
+			],
+			"runtime": "res://expedition/art/icons/rice.png",
+			"sha256": "443e14a286166e262c8535a1b1b39b01cc19a1f69e3e0c13f36448967e71659a"
+		},
+		{
+			"body": [
+				28,
+				21
+			],
+			"runtime": "res://expedition/art/icons/corn_cake.png",
+			"sha256": "c32feca984ad0451f4d864574f3cef0b2e8d90c70d9cf26076a60c0c3e7547db"
+		},
+		{
+			"body": [
+				28,
+				23
+			],
+			"runtime": "res://expedition/art/icons/pumpkin_soup.png",
+			"sha256": "6b850537c77c082f028013d772128bd26d1842e649a93dd86c0bbd831c21f075"
+		},
+		{
+			"body": [
+				28,
+				19
+			],
+			"runtime": "res://expedition/art/icons/pumpkin_cake.png",
+			"sha256": "f0bdd825d4f8efefaa7fb5cc09e52ddd4a29459620dd51dc378186f96465a5af"
+		},
+		{
+			"body": [
+				28,
+				25
+			],
+			"runtime": "res://expedition/art/icons/cooked_rice.png",
+			"sha256": "8321c72a2cf7751e106b08e870a9e2841e8ba40b46b52aac0887fbfeff9936fc"
+		},
+		{
+			"body": [
+				28,
+				21
+			],
+			"runtime": "res://expedition/art/icons/fried_rice.png",
+			"sha256": "cd870aa6297cb6c8cf018e975d8bc903413025093aa6a8365b2495d34e64de7e"
+		},
+		{
+			"body": [
+				28,
+				24
+			],
+			"runtime": "res://expedition/art/icons/rice_porridge.png",
+			"sha256": "d033cbc99131b8999191b85e9c339e9c92682a81974ef6e6d02d0317a7dbf88c"
+		},
+		{
+			"body": [
+				28,
+				24
+			],
+			"runtime": "res://expedition/art/icons/pumpkin_porridge.png",
+			"sha256": "7393bda24019b9a42dbe6dbf2032f7055baabf7baf48a3c64cc0e8c9ffcfb396"
+		}
+	],
+	"generations": 1,
+	"processing": "4x3 atlas4px inset,alpha .38,largest connected object bounding crop/proportional nearest,28px body32px canvas",
+	"source": "res://expedition/art/home/staples-source-v1.png",
+	"source_sha256": "01fa38398373bfac5669435eec9bdf4e1b6e1843797f6dd1d749613652b777ea"
+}

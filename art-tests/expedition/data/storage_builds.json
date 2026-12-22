@@ -1,0 +1,146 @@
+[
+  {
+    "id": "wood_box",
+    "recipe": "BUILD-042",
+    "name": "木箱",
+    "footprint": [
+      1,
+      1
+    ],
+    "capacity": [
+      4,
+      4
+    ],
+    "shared": false,
+    "inputs": {
+      "wood": 3
+    },
+    "minutes": 10,
+    "energy": 2,
+    "art": "res://expedition/art/school/container-supply-closed-v1.png",
+    "enabled": true,
+    "reason": "",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "iron_cabinet",
+    "recipe": "BUILD-043",
+    "name": "铁柜",
+    "footprint": [
+      1,
+      2
+    ],
+    "capacity": [
+      5,
+      6
+    ],
+    "shared": false,
+    "inputs": {
+      "sheet": 1,
+      "fasteners": 2
+    },
+    "minutes": 15,
+    "energy": 2,
+    "art": "res://expedition/art/school/container-file-closed-v1.png",
+    "enabled": true,
+    "reason": "",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "advanced_cabinet",
+    "recipe": "BUILD-044",
+    "name": "高级储物柜",
+    "footprint": [
+      2,
+      2
+    ],
+    "capacity": [
+      6,
+      8
+    ],
+    "shared": false,
+    "inputs": {
+      "advanced_container": 1,
+      "fasteners": 3
+    },
+    "minutes": 30,
+    "energy": 4,
+    "art": "res://expedition/art/home/advanced_cabinet-runtime-v1.png",
+    "enabled": true,
+    "reason": "",
+    "source": "docs/生产配方总表.md",
+    "approval": "2026-10-26用户采用家园水/生产建造/天气能源初步方案，保留原输入/产出/工时/精力；用途边界按责任正文"
+  },
+  {
+    "id": "heavy_shelf",
+    "recipe": "BUILD-045",
+    "name": "重型货架",
+    "footprint": [
+      2,
+      3
+    ],
+    "capacity": [
+      8,
+      10
+    ],
+    "shared": false,
+    "inputs": {
+      "reinforced_plate": 1,
+      "fasteners": 4
+    },
+    "minutes": 45,
+    "energy": 6,
+    "art": "res://expedition/art/home/heavy-storage-rack-runtime-v1.png",
+    "enabled": true,
+    "reason": "",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "shared_cabinet",
+    "recipe": "BUILD-046",
+    "name": "共享材料柜",
+    "footprint": [
+      1,
+      2
+    ],
+    "capacity": [
+      4,
+      6
+    ],
+    "shared": true,
+    "inputs": {
+      "sheet": 2,
+      "fasteners": 4
+    },
+    "minutes": 30,
+    "energy": 4,
+    "art": "res://expedition/art/school/container-file-closed-v1.png",
+    "enabled": true,
+    "reason": "",
+    "source": "docs/生产配方总表.md"
+  },
+  {
+    "id": "shared_shelf",
+    "recipe": "BUILD-047",
+    "name": "大型共享材料架",
+    "footprint": [
+      2,
+      3
+    ],
+    "capacity": [
+      6,
+      8
+    ],
+    "shared": true,
+    "inputs": {
+      "reinforced_plate": 2,
+      "fasteners": 6
+    },
+    "minutes": 60,
+    "energy": 8,
+    "art": "res://expedition/art/home/heavy-storage-rack-runtime-v1.png",
+    "enabled": true,
+    "reason": "",
+    "source": "docs/生产配方总表.md"
+  }
+]

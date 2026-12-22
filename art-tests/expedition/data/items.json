@@ -1,0 +1,2497 @@
+{
+  "wood": {
+    "name": "木材",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 0,
+    "description": "基础木质材料，可在制造台加工为木板。",
+    "tier": 0
+  },
+  "iron": {
+    "name": "铁料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 1,
+    "description": "回收铁料，可在制造台加工为铁皮或紧固件。",
+    "tier": 0
+  },
+  "gold": {
+    "name": "贵金属",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "icon": 2,
+    "description": "稀缺贵金属，用于高级电子组装；交易系统尚未开放。",
+    "tier": 0
+  },
+  "paper": {
+    "name": "纸张",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 3,
+    "description": "纸质材料。引火与包装用途待接入。",
+    "tier": 0
+  },
+  "thread": {
+    "name": "丝线",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 4,
+    "description": "缝制材料。修补与陷阱用途待接入。",
+    "tier": 0
+  },
+  "cloth": {
+    "name": "布料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 5,
+    "description": "纺织材料。医疗与装备配方待接入。",
+    "tier": 0
+  },
+  "parts": {
+    "name": "机械零件",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 6,
+    "description": "机械零件，用于制造台的机械组件组装。",
+    "tier": 0
+  },
+  "electronics": {
+    "name": "电子元件",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "icon": 7,
+    "description": "高级电子材料，用于控制板与电源组件，也可在制造台加工。",
+    "tier": 2
+  },
+  "can": {
+    "name": "罐头",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 8,
+    "description": "即食罐头。补充饱腹，精力消耗降低30%，持续108游戏分钟。不恢复体力。",
+    "tier": 0
+  },
+  "ration": {
+    "name": "干粮",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 9,
+    "description": "便携干粮。补充饱腹，精力消耗降低30%，持续108游戏分钟。不恢复体力。",
+    "tier": 0
+  },
+  "bandage": {
+    "name": "绷带",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 10,
+    "description": "恢复25生命并停止当前全部出血；感染风险仍在。无有效作用不消耗。",
+    "tier": 0
+  },
+  "medicine": {
+    "name": "药品",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 11,
+    "description": "恢复50生命，清除当前全部待判定伤口风险并重置咬伤计数，同时治愈肠胃病/食物中毒/寄生虫。不治感冒、已发伤口感染、丧尸感染或骨折。",
+    "tier": 0
+  },
+  "seeds": {
+    "name": "土豆种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "icon": 12,
+    "description": "播种土豆；每次收获返还1颗，可维持品种，扩产仍需搜索。",
+    "tier": 0
+  },
+  "knife": {
+    "name": "短刀",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 1,
+    "icon": 13,
+    "description": "轻巧近战武器，单体攻击，命中暴露较低。",
+    "tier": 0
+  },
+  "club": {
+    "name": "棍棒",
+    "size": [
+      1,
+      3
+    ],
+    "stack": 1,
+    "icon": 14,
+    "description": "近战武器，单体攻击，击退较强。",
+    "tier": 0
+  },
+  "axe": {
+    "name": "消防斧",
+    "size": [
+      2,
+      3
+    ],
+    "stack": 1,
+    "icon": 15,
+    "description": "重型近战武器，可攻击少量多个目标。",
+    "tier": 0
+  },
+  "copper": {
+    "name": "铜料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "电气加工用基础材料。"
+  },
+  "rubber": {
+    "name": "橡胶",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "密封与胶料加工用基础材料。"
+  },
+  "plastic": {
+    "name": "塑料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "组件外壳与容器用基础材料。"
+  },
+  "glass": {
+    "name": "玻璃",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "照明与种植设施用基础材料。"
+  },
+  "plank": {
+    "name": "木板",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级木质加工材料。"
+  },
+  "sheet": {
+    "name": "铁皮",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级金属加工材料。"
+  },
+  "fasteners": {
+    "name": "紧固件",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级连接材料。"
+  },
+  "wire": {
+    "name": "铜导线",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级电气连接材料。"
+  },
+  "rope": {
+    "name": "绳索",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级纤维加工材料。"
+  },
+  "clean_cloth": {
+    "name": "清洁布",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级医疗与过滤材料。"
+  },
+  "adhesive": {
+    "name": "胶料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级粘接材料。"
+  },
+  "charcoal": {
+    "name": "木炭",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 1,
+    "icon": 0,
+    "description": "二级燃料，每份提供10热值。"
+  },
+  "mechanical_module": {
+    "name": "机械组件",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级机械组装材料。"
+  },
+  "controller": {
+    "name": "控制板",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级电子控制材料。"
+  },
+  "power_module": {
+    "name": "电源组件",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级蓄电材料。"
+  },
+  "filter_module": {
+    "name": "过滤组件",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "可安装在雨水收集器上过滤生水。已使用的滤芯保留剩余次数。"
+  },
+  "reinforced_plate": {
+    "name": "加固板",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级防御材料；由木板、铁皮和紧固件组装。"
+  },
+  "water": {
+    "name": "饮用水",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 3,
+    "tier": -1,
+    "icon": 0,
+    "description": "恢复40饮水。不恢复体力；饮水归零会持续失去生命。"
+  },
+  "potato": {
+    "name": "土豆",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 5,
+    "raw_hunger": 10,
+    "description": "生食恢复10饱腹，精神-2，饱腹高于80时获得饱餐。储存5游戏日。"
+  },
+  "cabbage": {
+    "name": "卷心菜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "raw_hunger": 15,
+    "description": "生食恢复15饱腹，精神-2，饱腹高于80时获得饱餐。储存3游戏日。"
+  },
+  "cabbage_seeds": {
+    "name": "卷心菜种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "用于播种卷心菜；收获返还1颗。"
+  },
+  "carrot": {
+    "name": "胡萝卜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 5,
+    "raw_hunger": 18,
+    "description": "生食恢复18饱腹，精神-2，饱腹高于80时获得饱餐。储存5游戏日。"
+  },
+  "carrot_seeds": {
+    "name": "胡萝卜种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "用于播种胡萝卜；收获返还1颗。"
+  },
+  "cooked_meal": {
+    "name": "熟食",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 40,
+    "description": "恢复40饱腹，饱腹高于80时获得饱餐，精力消耗-30%。储存3游戏日。"
+  },
+  "potato_cake": {
+    "name": "土豆饼",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 45,
+    "description": "恢复45饱腹，饱腹高于80时获得饱餐，精力消耗-30%。储存3游戏日。"
+  },
+  "raw_water": {
+    "name": "生水",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "未处理生水，可直接饮用；可能患肠胃病。建议先在厨房烧开，或用于种植/生产。饮用恢复40为沿瓶装水的原型测试值。",
+    "drink_value": 40
+  },
+  "fertilizer": {
+    "name": "肥料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "每株每轮一次，生长速度+30%；使用需10游戏分钟、精力1。"
+  },
+  "spoiled_food": {
+    "name": "变质食物",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "已变质，不能食用；保留供后续堆肥系统使用。"
+  },
+  "well_kit": {
+    "name": "水井装置",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "tier": 2,
+    "icon": 0,
+    "description": "用于建造水井的手动取水组件；需在制造台组装。"
+  },
+  "cloth_bag": {
+    "name": "布袋",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "description": "放入道具槽后增加5格容量（基础20格）。最多装备一个背包；实物占2×2格，卸下需空间足够。",
+    "pack_bonus": 5
+  },
+  "canvas_pack": {
+    "name": "帆布背包",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "description": "放入道具槽后增加10格容量（基础20格）。最多装备一个背包；实物占2×2格，卸下需空间足够。",
+    "pack_bonus": 10
+  },
+  "polymer": {
+    "name": "高分子材料",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 5,
+    "tier": 2,
+    "icon": 0,
+    "description": "高级加工材料，仅用于配方输入，没有直接使用效果。"
+  },
+  "carbon_plate": {
+    "name": "碳纤维板",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 3,
+    "tier": 3,
+    "icon": 0,
+    "description": "高级加工材料，仅用于配方输入，没有直接使用效果。"
+  },
+  "advanced_container": {
+    "name": "高级容器",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "高级加工材料，仅用于配方输入，没有直接使用效果。"
+  },
+  "tactical_pack": {
+    "name": "战术背包",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "description": "放入道具槽增加15格（基础20格）；最多装备一个背包，卸下需容量足够。",
+    "pack_bonus": 15
+  },
+  "expedition_pack": {
+    "name": "远征背包",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "description": "放入道具槽增加20格（基础20格）；最多装备一个背包，卸下需容量足够。",
+    "pack_bonus": 20
+  },
+  "cucumber": {
+    "name": "黄瓜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "raw_hunger": 16,
+    "raw_sanity": 0,
+    "food_water": 0,
+    "description": "生食饱腹+16，无精神惩罚；饱腹高于80时获得饱餐，储存3游戏日。"
+  },
+  "cucumber_seeds": {
+    "name": "黄瓜种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "cucumber",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "tomato": {
+    "name": "番茄",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "raw_hunger": 20,
+    "raw_sanity": 0,
+    "food_water": 0,
+    "description": "生食饱腹+20，无精神惩罚；饱腹高于80时获得饱餐，储存3游戏日。"
+  },
+  "tomato_seeds": {
+    "name": "番茄种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "tomato",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "strawberry": {
+    "name": "草莓",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 2,
+    "raw_hunger": 18,
+    "raw_sanity": 0,
+    "food_water": 0,
+    "description": "生食饱腹+18，无精神惩罚；饱腹高于80时获得饱餐，储存2游戏日。"
+  },
+  "strawberry_seeds": {
+    "name": "草莓种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "strawberry",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "watermelon": {
+    "name": "西瓜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 5,
+    "raw_hunger": 20,
+    "raw_sanity": 0,
+    "food_water": 15,
+    "description": "生食饱腹+20，无精神惩罚、饮水+15；饱腹高于80时获得饱餐，储存5游戏日。"
+  },
+  "watermelon_seeds": {
+    "name": "西瓜种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "watermelon",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "tomato_stew": {
+    "name": "番茄炖菜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 40,
+    "food_water": 0,
+    "food_sanity": 5,
+    "fullness": true,
+    "description": "饱腹+40、饮水+0、精神+5；饱腹高于80时获得饱餐，精力消耗-30%。储存3游戏日；同菜当日精神收益递减。"
+  },
+  "salad": {
+    "name": "蔬菜沙拉",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 2,
+    "cooked_hunger": 40,
+    "food_water": 0,
+    "food_sanity": 4,
+    "fullness": false,
+    "description": "饱腹+40、饮水+0、精神+4；冷加工不消耗燃料/电费，饱腹高于80时获得饱餐。储存2游戏日；同菜当日精神收益递减。"
+  },
+  "watermelon_juice": {
+    "name": "西瓜汁",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 2,
+    "cooked_hunger": 10,
+    "food_water": 30,
+    "food_sanity": 0,
+    "fullness": false,
+    "description": "饱腹+10、饮水+30、精神+0；冷加工不消耗燃料/电费，饱腹高于80时获得饱餐。储存2游戏日；同菜当日精神收益递减。"
+  },
+  "wheat": {
+    "name": "小麦",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "raw_hunger": 5,
+    "raw_sanity": -2,
+    "food_water": 0,
+    "description": "可生食，但更适合用石磨加工；生食饱腹高于80时获得饱餐，精神-2。"
+  },
+  "wheat_seeds": {
+    "name": "小麦种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "wheat",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "sugarcane": {
+    "name": "甘蔗",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "raw_hunger": 10,
+    "raw_sanity": -2,
+    "food_water": 10,
+    "description": "可生食，但更适合用石磨加工；生食饱腹高于80时获得饱餐，精神-2。",
+    "shelf_days": 5
+  },
+  "sugarcane_seeds": {
+    "name": "甘蔗种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "sugarcane",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "sweet_tomato": {
+    "name": "糖拌番茄",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 30,
+    "food_sanity": 4,
+    "food_water": 0,
+    "fullness": false,
+    "description": "饱腹+30、精神+4；冷拌饱腹高于80时获得饱餐；保存3游戏日。同菜当日精神收益递减。",
+    "shelf_days": 3,
+    "food_buff": "sweet"
+  },
+  "bread": {
+    "name": "面包",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 50,
+    "food_sanity": 0,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+50、精神+0；饱腹高于80时获得饱餐，精力消耗-30%；保存5游戏日。同菜当日精神收益递减。",
+    "shelf_days": 5
+  },
+  "biscuits": {
+    "name": "饼干",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 30,
+    "food_sanity": 2,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+30、精神+2；饱腹高于80时获得饱餐，精力消耗-30%；不腐坏。同菜当日精神收益递减。",
+    "food_buff": "sweet"
+  },
+  "vegetable_stew": {
+    "name": "素烩",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 45,
+    "food_sanity": 3,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+45、精神+3；饱腹高于80时获得饱餐，精力消耗-30%；保存3游戏日。同菜当日精神收益递减。",
+    "shelf_days": 3,
+    "food_buff": "warm"
+  },
+  "jam": {
+    "name": "果酱",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 15,
+    "food_sanity": 4,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+15、精神+4；饱腹高于80时获得饱餐，精力消耗-30%；不腐坏。同菜当日精神收益递减。",
+    "food_buff": "sweet"
+  },
+  "flour": {
+    "name": "面粉",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 1,
+    "icon": 0,
+    "description": "石磨加工中间品，不腐坏，用于食品配方；不能直接使用。"
+  },
+  "sugar": {
+    "name": "糖",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 1,
+    "icon": 0,
+    "description": "石磨加工中间品，不腐坏，用于食品配方；不能直接使用。"
+  },
+  "corn": {
+    "name": "玉米",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "可生食或作为厨房原料，生食饱腹高于80时获得饱餐、精神-2。",
+    "raw_hunger": 10,
+    "raw_sanity": -2,
+    "shelf_days": 5
+  },
+  "corn_seeds": {
+    "name": "玉米种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "corn",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "paddy": {
+    "name": "稻谷",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "收获的水稻，不能生食；用石磨碾成米，不腐坏。"
+  },
+  "paddy_seeds": {
+    "name": "水稻种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "paddy",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "pumpkin": {
+    "name": "南瓜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "可生食或作为厨房原料，生食饱腹高于80时获得饱餐、精神-2。",
+    "raw_hunger": 18,
+    "raw_sanity": -2,
+    "shelf_days": 10
+  },
+  "pumpkin_seeds": {
+    "name": "南瓜种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "pumpkin",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "corn_cake": {
+    "name": "玉米饼",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 45,
+    "food_sanity": 0,
+    "food_water": 0,
+    "fullness": true,
+    "description": "每份饱腹+45、精神+0、饮水+0；饱腹高于80时获得饱餐、精力消耗-30%；保存3游戏日，同菜当日精神收益递减。"
+  },
+  "pumpkin_soup": {
+    "name": "南瓜汤",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 45,
+    "food_sanity": 3,
+    "food_water": 0,
+    "fullness": true,
+    "description": "每份饱腹+45、精神+3、饮水+0；饱腹高于80时获得饱餐、精力消耗-30%；保存3游戏日，同菜当日精神收益递减。",
+    "food_buff": "warm"
+  },
+  "pumpkin_cake": {
+    "name": "南瓜饼",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 55,
+    "food_sanity": 3,
+    "food_water": 0,
+    "fullness": true,
+    "description": "每份饱腹+55、精神+3、饮水+0；饱腹高于80时获得饱餐、精力消耗-30%；保存3游戏日，同菜当日精神收益递减。",
+    "food_buff": "sweet"
+  },
+  "cooked_rice": {
+    "name": "米饭",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 50,
+    "food_sanity": 0,
+    "food_water": 0,
+    "fullness": true,
+    "description": "每份饱腹+50、精神+0、饮水+0；饱腹高于80时获得饱餐、精力消耗-30%；保存3游戏日，同菜当日精神收益递减。"
+  },
+  "fried_rice": {
+    "name": "炒饭",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 55,
+    "food_sanity": 0,
+    "food_water": 0,
+    "fullness": true,
+    "description": "每份饱腹+55、精神+0、饮水+0；饱腹高于80时获得饱餐、精力消耗-30%；保存3游戏日，同菜当日精神收益递减。"
+  },
+  "rice_porridge": {
+    "name": "稀粥",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 35,
+    "food_sanity": 0,
+    "food_water": 15,
+    "fullness": true,
+    "description": "每份饱腹+35、精神+0、饮水+15；饱腹高于80时获得饱餐、精力消耗-30%；保存3游戏日，同菜当日精神收益递减。",
+    "food_buff": "warm"
+  },
+  "pumpkin_porridge": {
+    "name": "南瓜粥",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 50,
+    "food_sanity": 3,
+    "food_water": 0,
+    "fullness": true,
+    "description": "每份饱腹+50、精神+3、饮水+0；饱腹高于80时获得饱餐、精力消耗-30%；保存3游戏日，同菜当日精神收益递减。",
+    "food_buff": "warm"
+  },
+  "rice": {
+    "name": "米",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 1,
+    "icon": 0,
+    "description": "石磨将稻谷碾成米；不腐坏，不能直接食用，可烹饪米饭与粥。"
+  },
+  "antibiotics": {
+    "name": "抗生素",
+    "description": "治愈伤口感染；不治疗丧尸感染。",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "medical": true
+  },
+  "serum": {
+    "name": "血清",
+    "description": "治愈丧尸感染，清除当前咬伤待判定风险并重置计数。",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "medical": true
+  },
+  "splint": {
+    "name": "夹板",
+    "description": "固定骨折，解除骨折造成的移动减速；不恢复生命。",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "medical": true
+  },
+  "garlic": {
+    "name": "大蒜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "raw_hunger": 8,
+    "raw_sanity": -2,
+    "shelf_days": 10,
+    "raw_cure": "parasites",
+    "description": "生食饱腹+8、精神-2，立即治愈寄生虫；饱腹高于80时获得饱餐。保存10游戏日，也可用作熟食原料；烹饪后不保留专治作用。"
+  },
+  "garlic_seeds": {
+    "name": "大蒜种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "garlic",
+    "description": "适宜温光条件下可播种；收获后保留同种种子，扩产仍需探索。"
+  },
+  "wristwatch": {
+    "name": "腕表",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "valuable": true,
+    "description": "可交给行商交换补给；没有直接使用效果，也不是货币。"
+  },
+  "commemorative_coin": {
+    "name": "纪念币",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "valuable": true,
+    "description": "可交给行商交换补给；没有直接使用效果，也不是货币。"
+  },
+  "camera": {
+    "name": "相机",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "valuable": true,
+    "description": "可交给行商交换补给；没有直接使用效果，也不是货币。"
+  },
+  "crowbar": {
+    "name": "撬棍",
+    "size": [
+      1,
+      3
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "condition_tool": true,
+    "description": "撬开教师文件柜、档案保险柜和实验器材柜；放在背包即可，不占道具槽，不消耗工具。精力耗尽不可开启，移动/受击可中断并保留进度；普通搜索不额外收费。"
+  },
+  "bolt_cutters": {
+    "name": "断线钳",
+    "size": [
+      1,
+      3
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "condition_tool": true,
+    "description": "剪开后勤补给箱的锁链；放在背包即可，不占道具槽，不消耗工具。精力耗尽不可开启，移动/受击可中断并保留进度；普通搜索不额外收费。"
+  },
+  "repair_kit": {
+    "name": "维修包",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "icon": 0,
+    "description": "和平时靠近受损设施使用，恢复100耐久；需要10游戏分钟、精力1。满耐久或已摧毁不可用。"
+  },
+  "mushroom": {
+    "name": "蘑菇",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "raw_hunger": 15,
+    "raw_sanity": -2,
+    "shelf_days": 2,
+    "description": "生食饱腹+15、精神-2，饱腹高于80时获得饱餐；保存2游戏日。可用于熟食、炒饭、素烩及蘑菇汤。"
+  },
+  "mushroom_spawn": {
+    "name": "蘑菇菌种",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "mushroom",
+    "description": "只能播种菌床；需持续黑暗，48有效暗小时成熟，收获蘑菇5及菌种1。"
+  },
+  "mushroom_soup": {
+    "name": "蘑菇汤",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "tier": 0,
+    "icon": 0,
+    "shelf_days": 3,
+    "cooked_hunger": 45,
+    "food_sanity": 2,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+45、精神+2；饱腹高于80时获得饱餐，精力消耗-30%；保存3游戏日，同菜当日精神收益递减。",
+    "food_buff": "warm"
+  },
+  "painkiller": {
+    "name": "止痛药",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "medical": true,
+    "icon_path": "res://expedition/art/icons/painkiller.png",
+    "description": "60游戏分钟解除骨折减速，不止血、不治感染。到期恢复未愈骨折的原减速；同档不可续时。",
+    "tier": 0
+  },
+  "strong_painkiller": {
+    "name": "强效止痛剂",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "medical": true,
+    "icon_path": "res://expedition/art/icons/strong_painkiller.png",
+    "description": "120游戏分钟解除骨折减速，可替换普通止痛。到期恢复未愈骨折的原减速，不额外恶化。",
+    "tier": 0
+  },
+  "stimulant": {
+    "name": "兴奋剂",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "medical": true,
+    "icon_path": "res://expedition/art/icons/stimulant.png",
+    "description": "体力上限+50%，108游戏分钟，不恢复当前体力。结束后体力恢复-20%持续3游戏小时；药效及疲劳期间不可再用。",
+    "tier": 0
+  },
+  "herb": {
+    "name": "药草",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "医疗制作原料。温度1/光照2，3标准日收获4，不腐；可生食饱腹+8，饱腹高于80时获得饱餐。",
+    "raw_hunger": 8,
+    "raw_sanity": -2
+  },
+  "herb_seeds": {
+    "name": "药草种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "温度1、光照2，3标准日成熟，收获药草4及返种1。",
+    "seed_for": "herb"
+  },
+  "alcohol": {
+    "name": "酒精",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "蒸馏发酵液所得医疗与配方原料，不腐。"
+  },
+  "fermented_liquid": {
+    "name": "发酵液",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "既是蒸馏原料也是普通酒。饮用基础精神+8，同日同种第二次半额、之后无收益；次日精力上限−20。"
+  },
+  "herbal_decoction": {
+    "name": "草药汤剂",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "medical": true,
+    "description": "立即治愈感冒，不恢复生命，不治疗其它疾病。没有感冒时不会消耗。"
+  },
+  "dried_mushrooms": {
+    "name": "干菇",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 25,
+    "food_sanity": 0,
+    "fullness": false,
+    "description": "耐储食品，不腐；饱腹+25；饱腹高于80时获得饱餐。"
+  },
+  "pickled_vegetables": {
+    "name": "腌菜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 20,
+    "food_sanity": 0,
+    "fullness": false,
+    "description": "耐储食品，不腐；饱腹+20；饱腹高于80时获得饱餐。"
+  },
+  "pickled_cucumber": {
+    "name": "酸黄瓜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 18,
+    "food_sanity": 2,
+    "fullness": false,
+    "description": "耐储食品，不腐；饱腹+18、精神+2；饱腹高于80时获得饱餐。"
+  },
+  "sleeping_pill": {
+    "name": "安眠药",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "medical": true,
+    "description": "立即解除失眠，不恢复生命、精神或精力；无失眠不消耗。"
+  },
+  "whiskey": {
+    "name": "威士忌",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "description": "精神基础恢复15；同日同种第二次半额、之后无收益。次日精力上限−30。"
+  },
+  "guitar": {
+    "name": "吉他",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "description": "在家园持有时可从背包弹奏。30游戏分钟、精力0，基础精神+8；角色每日一次，与沙发分别计数。不消耗吉他，无制作配方或耐久。",
+    "source": "学校音乐相关容器（具体地图投放未冻结）"
+  },
+  "cloth_armor": {
+    "name": "布甲",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "armor_reduction": 0.15,
+    "armor_durability": 80,
+    "description": "降低外部直接攻击伤害；原伤50%磨损，其中20%永久损耗。可修上限≤30后不可修。"
+  },
+  "leather_armor": {
+    "name": "皮甲",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "armor_reduction": 0.25,
+    "armor_durability": 160,
+    "description": "降低外部直接攻击伤害；原伤50%磨损，其中20%永久损耗。可修上限≤30后不可修。"
+  },
+  "iron_armor": {
+    "name": "铁片甲",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "armor_reduction": 0.35,
+    "armor_durability": 100,
+    "description": "降低外部直接攻击伤害；原伤50%磨损，其中20%永久损耗。可修上限≤30后不可修。"
+  },
+  "chain_armor": {
+    "name": "链甲",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "armor_reduction": 0.3,
+    "armor_durability": 240,
+    "description": "降低外部直接攻击伤害；原伤50%磨损，其中20%永久损耗。可修上限≤30后不可修。"
+  },
+  "plate_armor": {
+    "name": "插板甲",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "armor_reduction": 0.65,
+    "armor_durability": 70,
+    "description": "降低外部直接攻击伤害；原伤50%磨损，其中20%永久损耗。可修上限≤30后不可修。"
+  },
+  "composite_armor": {
+    "name": "复合甲",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "armor_reduction": 0.5,
+    "armor_durability": 180,
+    "description": "降低外部直接攻击伤害；原伤50%磨损，其中20%永久损耗。可修上限≤30后不可修。"
+  },
+  "military_armor": {
+    "name": "军用防弹衣",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "armor_reduction": 0.75,
+    "armor_durability": 300,
+    "description": "降低外部直接攻击伤害；原伤50%磨损，其中20%永久损耗。可修上限≤30后不可修。"
+  },
+  "basic_armor_patch": {
+    "name": "基础修补料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "description": "缝纫台修补布甲、皮甲、铁片甲或链甲；每份恢复50耐久，不恢复永久损耗。"
+  },
+  "advanced_armor_patch": {
+    "name": "高级修补料",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "description": "缝纫台修补任意护甲；每份恢复100耐久，不恢复永久损耗。"
+  },
+  "leather": {
+    "name": "皮革",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 3,
+    "description": "耐用的动物皮革，仅作为制造材料；不腐败。"
+  },
+  "soft_shoes": {
+    "name": "软底鞋",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 1,
+    "gear_group": "footwear",
+    "aggro_reduction": 0.1,
+    "aggro_condition": "moving",
+    "description": "实际移动时玩家仇恨吸引范围降低10%；需装备，跨类乘算。不改变丧尸自身搜索范围和既有追踪。"
+  },
+  "tactical_boots": {
+    "name": "战术靴",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 1,
+    "gear_group": "footwear",
+    "aggro_reduction": 0.2,
+    "aggro_condition": "moving",
+    "description": "实际移动时玩家仇恨吸引范围降低20%；需装备，跨类乘算。不改变丧尸自身搜索范围和既有追踪。"
+  },
+  "military_boots": {
+    "name": "军靴",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 1,
+    "gear_group": "footwear",
+    "aggro_reduction": 0.25,
+    "aggro_condition": "moving",
+    "description": "实际移动时玩家仇恨吸引范围降低25%；需装备，跨类乘算。不改变丧尸自身搜索范围和既有追踪。"
+  },
+  "camouflage_cloak": {
+    "name": "伪装斗篷",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "gear_group": "concealment",
+    "aggro_reduction": 0.15,
+    "aggro_condition": "always",
+    "description": "所有状态玩家仇恨吸引范围降低15%；需装备，跨类乘算。不改变丧尸自身搜索范围和既有追踪。"
+  },
+  "night_suit": {
+    "name": "夜行衣",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "gear_group": "concealment",
+    "aggro_reduction": 0.3,
+    "aggro_condition": "night",
+    "description": "18:00至次日06:00玩家仇恨吸引范围降低30%；需装备，跨类乘算。不改变丧尸自身搜索范围和既有追踪。"
+  },
+  "carcass_rat": {
+    "name": "田鼠尸体",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "small",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_rabbit": {
+    "name": "野兔尸体",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "medium",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_pigeon": {
+    "name": "鸽子尸体",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "small",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_pheasant": {
+    "name": "野鸡尸体",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "medium",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_duck": {
+    "name": "野鸭尸体",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "medium",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_squirrel": {
+    "name": "松鼠尸体",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "medium",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_frog": {
+    "name": "青蛙尸体",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "small",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_snake": {
+    "name": "蛇尸体",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "medium",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_weasel": {
+    "name": "黄鼠狼尸体",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "medium",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_badger": {
+    "name": "獾尸体",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "medium",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_goat": {
+    "name": "野山羊尸体",
+    "size": [
+      3,
+      2
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "large",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_boar": {
+    "name": "野猪尸体",
+    "size": [
+      3,
+      2
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "large",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "carcass_deer": {
+    "name": "鹿尸体",
+    "size": [
+      4,
+      2
+    ],
+    "stack": 1,
+    "shelf_days": 3,
+    "carcass": true,
+    "body_class": "large",
+    "description": "在屠宰台加工为肉与副产品；从捕获时起3游戏日腐败。"
+  },
+  "raw_meat": {
+    "name": "生肉",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 5,
+    "description": "可暂时充饥，但生食令人不适，并有感染寄生虫的风险。建议先烹饪。",
+    "shelf_days": 3,
+    "raw_hunger": 20,
+    "raw_sanity": -2
+  },
+  "egg": {
+    "name": "蛋",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "description": "狩猎加工原料；用途按已接入的生产配方。",
+    "shelf_days": 3
+  },
+  "feather": {
+    "name": "羽毛",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "description": "狩猎加工原料；用途按已接入的生产配方。"
+  },
+  "animal_fat": {
+    "name": "油脂",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "description": "可为简易厨房和蒸馏器供热，也可保留用于其它加工。"
+  },
+  "bone": {
+    "name": "骨头",
+    "size": [
+      2,
+      1
+    ],
+    "stack": 3,
+    "description": "狩猎加工原料；用途按已接入的生产配方。"
+  },
+  "antler": {
+    "name": "鹿角",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 3,
+    "description": "狩猎加工原料；用途按已接入的生产配方。",
+    "valuable": true
+  },
+  "meat_soup": {
+    "name": "肉汤",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 55,
+    "food_sanity": 3,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+55、精神+3；保存3游戏日。暖胃6游戏小时，体力恢复+25%。饱腹高于80时获得饱餐；同菜当日精神收益递减。",
+    "shelf_days": 3,
+    "food_buff": "warm"
+  },
+  "bone_broth": {
+    "name": "骨汤",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 40,
+    "food_sanity": 2,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+40、精神+2；保存3游戏日。暖胃6游戏小时，体力恢复+25%。饱腹高于80时获得饱餐；同菜当日精神收益递减。",
+    "shelf_days": 3,
+    "food_buff": "warm"
+  },
+  "roast_meat": {
+    "name": "烤肉",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 50,
+    "food_sanity": 3,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+50、精神+3；保存3游戏日。饱腹高于80时获得饱餐；同菜当日精神收益递减。",
+    "shelf_days": 3
+  },
+  "smoked_meat_eggs": {
+    "name": "熏肉煎蛋",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 65,
+    "food_sanity": 5,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+65、精神+5；保存3游戏日。饱腹高于80时获得饱餐；同菜当日精神收益递减。",
+    "shelf_days": 3
+  },
+  "fried_eggs": {
+    "name": "煎蛋",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 35,
+    "food_sanity": 2,
+    "food_water": 0,
+    "fullness": true,
+    "description": "饱腹+35、精神+2；保存3游戏日。饱腹高于80时获得饱餐；同菜当日精神收益递减。",
+    "shelf_days": 3
+  },
+  "smoked_meat": {
+    "name": "熏肉",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "cooked_hunger": 45,
+    "food_sanity": 0,
+    "food_water": 0,
+    "fullness": false,
+    "description": "饱腹+45、精神+0；不腐坏。饱腹高于80时获得饱餐；同菜当日精神收益递减。"
+  },
+  "alfalfa": {
+    "name": "苜蓿",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "raw_hunger": 6,
+    "raw_sanity": -2,
+    "description": "可用于堆肥，也能生食充饥，但会影响心情。干燥后便于长期储存。"
+  },
+  "alfalfa_seeds": {
+    "name": "苜蓿种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "alfalfa",
+    "description": "可在光照充足的种植设施中播种，成熟后收获苜蓿并留种。"
+  },
+  "onion": {
+    "name": "洋葱",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "种植收获的作物，可用于对应加工。",
+    "shelf_days": 20,
+    "raw_hunger": 14,
+    "raw_sanity": -2
+  },
+  "onion_seeds": {
+    "name": "洋葱种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "onion",
+    "description": "可在适宜温度和光照的种植设施中播种。成熟后保底留种。"
+  },
+  "beet": {
+    "name": "甜菜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "种植收获的作物，可用于对应加工。",
+    "shelf_days": 5,
+    "raw_hunger": 12,
+    "raw_sanity": -2
+  },
+  "beet_seeds": {
+    "name": "甜菜种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "beet",
+    "description": "可在适宜温度和光照的种植设施中播种。成熟后保底留种。"
+  },
+  "hops": {
+    "name": "啤酒花",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "种植收获的作物，可用于对应加工。"
+  },
+  "hops_seeds": {
+    "name": "啤酒花种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "hops",
+    "description": "可在适宜温度和光照的种植设施中播种。成熟后保底留种。"
+  },
+  "chili": {
+    "name": "辣椒",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "种植收获的作物，可用于对应加工。",
+    "shelf_days": 5,
+    "raw_hunger": 12,
+    "raw_sanity": -2
+  },
+  "chili_seeds": {
+    "name": "辣椒种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "chili",
+    "description": "可在适宜温度和光照的种植设施中播种。成熟后保底留种。"
+  },
+  "sweet_potato": {
+    "name": "甜薯",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "种植收获的作物，可用于对应加工。",
+    "shelf_days": 10,
+    "raw_hunger": 10,
+    "raw_sanity": -2
+  },
+  "sweet_potato_seeds": {
+    "name": "甜薯种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "sweet_potato",
+    "description": "可在适宜温度和光照的种植设施中播种。成熟后保底留种。"
+  },
+  "tobacco": {
+    "name": "烟草",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "种植收获的作物，可用于对应加工。"
+  },
+  "tobacco_seeds": {
+    "name": "烟草种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "tobacco",
+    "description": "可在适宜温度和光照的种植设施中播种。成熟后保底留种。"
+  },
+  "coffee_beans": {
+    "name": "咖啡豆",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "种植收获的作物，可用于对应加工。"
+  },
+  "coffee_beans_seeds": {
+    "name": "咖啡豆种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "coffee_beans",
+    "description": "可在适宜温度和光照的种植设施中播种。成熟后可反复收获，不返种。"
+  },
+  "grape": {
+    "name": "葡萄",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "种植收获的作物，可用于对应加工。",
+    "shelf_days": 3,
+    "raw_hunger": 15,
+    "raw_sanity": -2
+  },
+  "grape_seeds": {
+    "name": "葡萄种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "grape",
+    "description": "可在适宜温度和光照的种植设施中播种。成熟后可反复收获，不返种。"
+  },
+  "cocoa_beans": {
+    "name": "可可豆",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "种植收获的作物，可用于对应加工。"
+  },
+  "cocoa_beans_seeds": {
+    "name": "可可种子",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "seed_for": "cocoa_beans",
+    "description": "可在适宜温度和光照的种植设施中播种。成熟后保底留种。"
+  },
+  "roasted_sweet_potato": {
+    "name": "烤甜薯",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 50,
+    "food_sanity": 2,
+    "food_water": 0,
+    "shelf_days": 3,
+    "food_buff": "sweet"
+  },
+  "cocoa_cookie": {
+    "name": "可可饼干",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 20,
+    "food_sanity": 3,
+    "food_water": 0,
+    "food_buff": "sweet"
+  },
+  "meat_stew": {
+    "name": "肉烩",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 55,
+    "food_sanity": 4,
+    "food_water": 0,
+    "shelf_days": 3
+  },
+  "feast": {
+    "name": "大餐",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 80,
+    "food_sanity": 8,
+    "food_water": 0,
+    "shelf_days": 3,
+    "food_buff": "sweet"
+  },
+  "candied_fruit": {
+    "name": "蜜饯",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 15,
+    "food_sanity": 5,
+    "food_water": 0,
+    "food_buff": "sweet"
+  },
+  "coffee": {
+    "name": "咖啡",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 0,
+    "food_sanity": 0,
+    "food_water": 0,
+    "shelf_days": 1,
+    "food_buff": "coffee"
+  },
+  "chili_sauce": {
+    "name": "辣酱",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 10,
+    "food_sanity": 3,
+    "food_water": 0,
+    "food_buff": "spicy"
+  },
+  "raisins": {
+    "name": "葡萄干",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 15,
+    "food_sanity": 2,
+    "food_water": 0,
+    "food_buff": "sweet"
+  },
+  "jarred_vegetables": {
+    "name": "瓶装菜",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 30,
+    "food_sanity": 2,
+    "food_water": 0
+  },
+  "marching_ration": {
+    "name": "行军干粮",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 60,
+    "food_sanity": 2,
+    "food_water": 0
+  },
+  "glass_jar": {
+    "name": "玻璃罐",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "用于对应加工的材料。"
+  },
+  "cocoa_powder": {
+    "name": "可可粉",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "用于对应加工的材料。"
+  },
+  "chocolate": {
+    "name": "巧克力",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 0,
+    "food_sanity": 8,
+    "food_water": 0,
+    "food_buff": "sweet"
+  },
+  "hot_cocoa": {
+    "name": "热可可",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 2,
+    "tier": 0,
+    "icon": 0,
+    "description": "可直接食用或饮用的加工食品。",
+    "cooked_hunger": 0,
+    "food_sanity": 5,
+    "food_water": 20,
+    "shelf_days": 1,
+    "food_buff": "sweet"
+  },
+  "cigarette": {
+    "name": "烟",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "可舒缓心情，但会损害健康。同一天反复使用收益降低。",
+    "mental_consumable": true,
+    "food_sanity": 6,
+    "health_cost": 2
+  },
+  "diesel": {
+    "name": "柴油",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "可装入发电机的耐储燃料，也可保留供后续载具使用。"
+  },
+  "gasoline": {
+    "name": "汽油",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "可装入发电机的耐储燃料，也可保留供后续载具使用。"
+  },
+  "canteen": {
+    "name": "水壶",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "description": "可反复灌装净水的便携水壶。饮空后保留空壶，可在背包或打开的储水容器间转移净水。"
+  },
+  "molotov": {
+    "name": "燃烧瓶",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "落地形成火区，也会伤及自己。不能穿墙或关门投掷。"
+  },
+  "extinguisher": {
+    "name": "灭火器",
+    "size": [
+      1,
+      3
+    ],
+    "stack": 1,
+    "tier": 0,
+    "icon": 0,
+    "description": "清除地面火焰。持续喷火可能使地面重新燃烧。"
+  },
+  "drone": {
+    "name": "无人机",
+    "size": [
+      3,
+      2
+    ],
+    "stack": 1,
+    "tier": 2,
+    "icon": 0,
+    "description": "在平台充电、装配并运送网络交易货物。"
+  },
+  "cargo_module": {
+    "name": "载重模块",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "装在无人机上，扩展货舱；可以重复安装。"
+  },
+  "communication_module": {
+    "name": "通讯模块",
+    "size": [
+      1,
+      1
+    ],
+    "stack": 3,
+    "tier": 2,
+    "icon": 0,
+    "description": "装在无人机上，通过家园基站进行网络交易。"
+  },
+  "lure": {
+    "name": "诱饵装置",
+    "size": [
+      1,
+      2
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "投掷后将附近尚未直接发现你的丧尸引向装置。墙和关闭的门会阻挡作用，生效后不能回收。"
+  },
+  "mine": {
+    "name": "地雷",
+    "size": [
+      2,
+      2
+    ],
+    "stack": 3,
+    "tier": 0,
+    "icon": 0,
+    "description": "放置布防后由丧尸触发爆炸，也会伤及自己。未引爆可在近处回收。"
+  }
+}

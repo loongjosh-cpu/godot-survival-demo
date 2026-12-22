@@ -1,0 +1,30 @@
+[
+  {
+    "name": "yard-ground",
+    "source": "art-tests\\expedition\\art\\source\\yard-ground-home-v1.png",
+    "runtime": "art-tests\\expedition\\art\\home\\yard-ground-v1.png",
+    "sha256": "5fca778184f52c55d2d635cfd063508504eb480593c76949602e8963a2933e1b",
+    "size": [
+      48,
+      48
+    ],
+    "alpha": [
+      255,
+      255
+    ]
+  },
+  {
+    "name": "wood-bed",
+    "source": "art-tests\\expedition\\art\\source\\wood-bed-home-v1.png",
+    "runtime": "art-tests\\expedition\\art\\home\\wood-bed-v1.png",
+    "sha256": "7e6dfa55c5f7a81a3824a9c67f6317ac6d4a4952ae424012a82807043d8fa9bc",
+    "size": [
+      48,
+      72
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  }
+]

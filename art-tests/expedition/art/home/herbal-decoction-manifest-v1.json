@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-22",
+  "tool": "imagegen builtin",
+  "calls": 1,
+  "pixelsprite_calls": 0,
+  "source": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\home\\herbal-decoction-source-v1.png",
+  "runtime": "D:\\文件.9\\文件\\godot项目尝试\\art-tests\\expedition\\art\\icons\\herbal_decoction.png",
+  "source_sha256": "6eef9b24daeea511b0d38eadc3469e7d462e802d19c9c64e276d402c78bffaa2",
+  "runtime_sha256": "d2e6d3887ff8b440ae94bb2ff0ed3b595e94d1d10357d833047656c0378596b9",
+  "c_source": "C:/Users/20694/.codex/generated_images/01a1239d-3760-7490-8979-1e73d05e2f3f/exec-225a23e9-89ce-492c-be6b-5a5cb4413624.png",
+  "cleanup": "C source hash matched D source then exact C source deleted; verified absent",
+  "spec": "Transparent olive ceramic mug, herb broth, slight top down front pixel style; alpha crop, nearest32px; reused for status_cold"
+}

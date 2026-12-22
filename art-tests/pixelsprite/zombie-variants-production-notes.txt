@@ -1,0 +1,4 @@
+PixelSprite custom 3x3 composite sheet, original style, only Front/Left/Back selected, right mirrored in engine because unarmed symmetrical clothing.
+Frame order requested: 1 neutral idle / 2 tiny breathing / 3 neutral ready; 4 left foot forward / 5 passing feet / 6 right foot forward; 7 attack windup / 8 directional contact / 9 recovery. Swift: teal tracksuit lean zombie, short fast forward-leaning walk, long-reaching two-handed swipe. Brute: mustard work shirt stocky zombie, heavy slow walk, telegraphed two-arm claw slam. BACK contact toward screen top, LEFT toward screen left. No direction turns, weapons, VFX, additional characters. Exact static reference prompts separately recorded in reference/zombie-variants.
+Budget cap24: initial346; Swift reference3 then poses9 =>334; Brute reference3 =>331, final poses9 completed =>322 verified. Total24, no retries; final screenshot recorded.
+

@@ -1,0 +1,65 @@
+{
+  "camera_elevation": 30,
+  "fit": "uniform, bottom centre",
+  "bank_source_sha256": "8a13e09cc7ff8346fb8c99d1212ae9e6539055c05abb84e3956a8f48807c9305",
+  "assets": {
+    "hardcase": {
+      "canvas": [
+        96,
+        80
+      ],
+      "body": [
+        96,
+        58
+      ],
+      "source_sha256": "93ad1b24c20a752515bef6eed61ee1c135d752aee2f11f18c29ede48f27d3758"
+    },
+    "hvac-unit": {
+      "canvas": [
+        96,
+        192
+      ],
+      "body": [
+        96,
+        173
+      ],
+      "source_sha256": "a53624b36685738213cda739db249755d5f2e222aa644ccafb718e5295e7fad5"
+    },
+    "carton": {
+      "canvas": [
+        144,
+        96
+      ],
+      "body": [
+        144,
+        83
+      ],
+      "source_sha256": "78eea92008a6efe9e9bb139a54c45727d9d64de36e331855b8e207aee5547171"
+    }
+  },
+  "layout_sha256": "a366b39bd2847f1e74ce7a46f1d6c05261460ee927852aec9d25328f4b2e992e",
+  "bank_grain_source_sha256": "b9ace6f72c9976a091fade38fbbe107471fd496b234ac6fae46a223c4a7ee9db",
+  "assembly": "Long banks use one head, repeating middle panels and one foot; family-specific contents on the same carcass. Small carton uses three horizontal slices, never stretches a whole box. HVAC fan grilles are drawn in the shared horizontal top plane.",
+  "outputs": {
+    "bank-filing-120.png": "9bafa8c79c722dafffa74a306a53ffad4d8ac8ef95b0b2578e808c45fedcec79",
+    "bank-filing-168.png": "bffd723f4e6832386233467209e97c26c4e567d42e41b57386d9a892429a5874",
+    "bank-filing-216.png": "fd772f06412d8bd92cc2d844af299283aa231c4f08dfdda9d85af99c0711a4d6",
+    "bank-filing-96.png": "819ab1d5553f8e33747e12ad9f9bb6de9fdb963ccdaa11b137640feb1d47fc1c",
+    "bank-linen-120.png": "c3f2b16e0e4d3ab8c1ae7055d38adc24f35904e9c8d231733fbd2139fad46bcb",
+    "bank-linen-168.png": "e75537cecede58fac31e04edfc6f6fb731bdd426081fb714229598a5d6a57fcb",
+    "bank-linen-216.png": "e1860b0e4949522e00b424f53e01049dd07b04e3281d306f46634b46b7c82276",
+    "bank-linen-96.png": "bbf679f3fbea47110870a3d66742f035371d0090f119d7d1604330c4a73f0b3a",
+    "bank-medical-120.png": "40cb39b4e1dfd587ec7d53d94cacb023ba6e9b0c681a02127a54595ed1da9ca1",
+    "bank-medical-168.png": "af812a453192eefb326d4a8133ba383a5e5ce01b34980de9ebd75e1a3aef8e34",
+    "bank-medical-216.png": "6b6a5860ad7cf80b08917b12a7757ed6defc252ec4625c7ccc36437ac65b77ab",
+    "bank-medical-96.png": "4de9b4b87631991c52e8c3ab22f459d1a313ca4815f9ffed802a026e484a885c",
+    "bank-utility-120.png": "5bb620079f8f59a9872157d4a39f74a11c7bf9fe009c8a2ef568f928a270ba76",
+    "bank-utility-168.png": "bc2ab2f7275b6ace5a1f086996671bc76daf43272c3c4e3f6f820bf70d82a6f6",
+    "bank-utility-216.png": "8cb2099c222a3625dbaaf9a4fdd7728f00b964754e8e0633de48af5af73a3643",
+    "bank-utility-96.png": "062823fbda19bcbf4fd06eaaefb331c2ab7fd3092a24f4d9add4c30b48a346ee",
+    "carton-small.png": "75f9db60570c7a2606f17e12615b39cf337a7e2e2e88f212e8a3f776d05819e4",
+    "carton.png": "757be4b67b7114f193ed4d7badda2eda99747146cf894ab876387e47f693a70a",
+    "hardcase.png": "4fecab41207f8bf0d55d6bf3c0be0d734818098e1dbde1ad5acf196525a90a5a",
+    "hvac-unit.png": "6b6be9638a0f2834607ab59e4a3335d3a804287b0baa0a7b3a73297a59c6d419"
+  }
+}

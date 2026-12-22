@@ -1,0 +1,45 @@
+{
+	"PixelSpriteCalls": 0,
+	"assets": [
+		{
+			"body": [
+				22,
+				28
+			],
+			"runtime": "res://expedition/art/icons/wristwatch.png",
+			"sha256": "188004ee0dc2dc3cee7c71168e0caed68a48a704a8edae995e029938fbb15b32"
+		},
+		{
+			"body": [
+				28,
+				25
+			],
+			"runtime": "res://expedition/art/icons/commemorative_coin.png",
+			"sha256": "906da18c1dec308bfbddbd204cd53f1df462644fe23a628801a4b4e83950c504"
+		},
+		{
+			"body": [
+				28,
+				17
+			],
+			"runtime": "res://expedition/art/icons/camera.png",
+			"sha256": "ce2e914d62a31c59c59d7179670f747bec3bc4af23f1e3e5f428dde29ba1ac87"
+		},
+		{
+			"body": [
+				64,
+				35
+			],
+			"runtime": "res://expedition/art/home/merchant-stall-runtime-v1.png",
+			"sha256": "a36c639991f716aaf45eea892c6cdada5c8c51d634fff08958d6269c35fdec25"
+		}
+	],
+	"generations": 4,
+	"processing": "alpha .38; tight crop proportional nearest; 28px item body32canvas; stall64x50 body68x54canvas",
+	"sources": {
+		"res://expedition/art/home/camera-source-v1.png": "1f07798f210920826db9d9b9ad0e60840002d9608a77df54807da137cd074c31",
+		"res://expedition/art/home/commemorative_coin-source-v1.png": "7cc28f3a7c6899db595e0fabb6b3aaf062876cd580b142363f170420ac161f6a",
+		"res://expedition/art/home/merchant_stall-source-v1.png": "a4ed3023a8583f196db59a14415ac1ec22ca2a3c1370668e73b4aa3409d56bf3",
+		"res://expedition/art/home/wristwatch-source-v1.png": "7e5c078e38c9b4569a29457b65d7a84413f8f6a1240a92f76726eaed57ce2e84"
+	}
+}

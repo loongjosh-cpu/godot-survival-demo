@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-25",
+  "generation": "one GPT transparent sprite sheet, five columns and two rows",
+  "PixelSpriteCalls": 0,
+  "scope": "static inventory icons only; no character outfit animations",
+  "processing": "alpha .38; equal cells 5x2; tight crop; proportional nearest fit32x32 plus four-pixel canvas padding",
+  "assets": [
+    {
+      "path": "home/armor-sheet-source-v1.png",
+      "sha256": "72dd2a195d53ae7ea57ef57911c8bbda3be89d3633938fe1bc896c93d9af8012"
+    },
+    {
+      "path": "icons/cloth_armor.png",
+      "sha256": "bf5724c27b1df8d62be1515eb63bf7ab6d4e699ac7a4e602b5bfd8e3b9a04945"
+    },
+    {
+      "path": "icons/leather_armor.png",
+      "sha256": "118453755d1eb1af40f3fec09be0e6035f39f645d548d437e989ab52c50aeb04"
+    },
+    {
+      "path": "icons/iron_armor.png",
+      "sha256": "350491c2d8cbd6d0bb40e4a6207c7cb0f809924cae21fa73692b8359d0a5cd7a"
+    },
+    {
+      "path": "icons/chain_armor.png",
+      "sha256": "7869e0cfd9a8a5d8ee0a9c1e2acd3fa8d0c3aa72a746bae95d184a7c51cc7d50"
+    },
+    {
+      "path": "icons/plate_armor.png",
+      "sha256": "8458d1afac7c52ef58bbe4e260c94f80f1e7e89558a916dc47f15680eb69fa0b"
+    },
+    {
+      "path": "icons/composite_armor.png",
+      "sha256": "db8c78b812ae7a0fe5dc55de73776fb0e3a8bbbf878d6c2009fb6f94c8d83117"
+    },
+    {
+      "path": "icons/military_armor.png",
+      "sha256": "d824cfe49af1b20b7cb663ff2056d94c4f5fd7d3353edb1ff4536741efe07605"
+    },
+    {
+      "path": "icons/basic_armor_patch.png",
+      "sha256": "810c9f09092ae20a4569b16a06c72381c96cc992dd8b8f05a46be233022416f2"
+    },
+    {
+      "path": "icons/advanced_armor_patch.png",
+      "sha256": "7c8db49bd2b9b2f9a460bb3742565ff0cf85179ee79674d61a33a40d62748cf2"
+    },
+    {
+      "path": "icons/leather.png",
+      "sha256": "6c4ca3ba290e048df092c0390b488a8bd928e2b481d0bc85bcededf09ff790e1"
+    }
+  ]
+}

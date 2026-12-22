@@ -1,0 +1,14 @@
+[
+  [
+    "planter",
+    "Single production-ready Godot game sprite: an EMPTY square low wooden raised planter box filled with dark tilled soil, two small subtle furrows, four weathered brown plank edges, modest olive corner braces. Transparent background. Slightly top-down orthographic view, front face visible, no isometric diamond or rotated perspective. Muted cartoon pixel art, thick clear contours, restrained wear, large crisp pixel clusters matching a brown/olive post-apocalyptic school survival game. One centered object with generous transparent margin, no ground, scenery, plant, text, labels or shadows outside the object. Intended display about 48 by 40 logical pixels, readable at tiny size; square soil footprint, width:height silhouette about 1.3:1. One asset only."
+  ],
+  [
+    "kitchen",
+    "Single production-ready transparent sprite for a Godot 2D survival game: a small improvised solid-fuel kitchen bench, a rusty iron wood-burning cookstove on the LEFT with a short chimney and a black pot resting on top, short weathered wooden prep counter on the RIGHT with a cutting board. Unified compact facility width:height approximately 1.2:1. Slightly top-down orthographic front view, front faces and top surfaces visible, straight axes, NOT isometric or diamond. Muted olive/brown/warm gray cartoon PIXEL ART with dark clear contours and large crisp pixel clusters, readable at 72 by 64 logical pixels, consistent with abandoned-school survival furniture. No visible fire, smoke, food, people, floor, scenery, text, UI or cast shadow outside the feet. One centered isolated complete object, generous transparent padding."
+  ],
+  [
+    "crop-atlas",
+    "Create ONE transparent game ICON SPRITE ATLAS, exact uniform 4 columns by 2 rows, eight equal square cells. Wide canvas aspect ratio 2:1. Each single icon centered within its own cell with generous transparent padding, all fully separated; no visible grid, no letters, numbers, text or labels. Muted olive/brown cartoon pixel art, crisp dark outline, large blocky pixel clusters, readable at 32px per icon, slightly top-down orthographic view, match post-apocalyptic crafting inventory. Cell positions in reading order: TOP ROW 1 three brown POTATO tubers; 2 one round green CABBAGE with visible leaves; 3 two orange CARROTS with short leafy tops; 4 a plain kraft paper SEED PACKET with a tiny green leaf symbol and NO lettering. BOTTOM ROW 1 a ceramic bowl of warm COOKED mixed vegetables; 2 two golden brown POTATO PANCAKES on a small plain plate; 3 a tiny upright green SEEDLING SPROUT with two leaves and minimal stem, no pot, no soil; 4 a fuller bushy leafy vegetable plant with six leaves, no pot, no soil. No scenery, hands, people, decorative frames or floor shadows. All eight icons must stay entirely in their own equal cell; output a single atlas image, not separate variants."
+  ]
+]

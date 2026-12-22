@@ -1,0 +1,12 @@
+{
+	"PixelSpriteCalls": 0,
+	"body": [
+		60,
+		18
+	],
+	"processing": "alpha .38; effective region; proportional nearest fit",
+	"runtime": "res://expedition/art/home/solar-runtime-v2.png",
+	"runtime_sha256": "ea655cdbd2ae8e6fd21d9ed6be2072ab062d20c276c79ee7a9bb1bc4bd14473e",
+	"source": "res://expedition/art/home/solar-source-v2.png",
+	"source_sha256": "520a390381fcbae7e149ce7c0a1b4cb238aefd024f838ea61f72ac23f50123a4"
+}

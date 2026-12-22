@@ -1,0 +1,18 @@
+{
+  "lure": {
+    "range_cells": 6,
+    "windup": 0.4,
+    "flight": 0.3,
+    "duration": 12,
+    "radius_cells": 10
+  },
+  "mine": {
+    "range_cells": 1.5,
+    "windup": 0.8,
+    "arming": 1,
+    "trigger_cells": 0.75,
+    "blast_cells": 2,
+    "damage": 80,
+    "recover": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "mode": "built-in image_gen",
+  "pixelSpriteCalls": 0,
+  "assets": [
+    [
+      "sewing-table",
+      "Create one isolated game environment sprite: a compact old mechanical sewing machine fixed on a worn wood table with four short legs, small fabric strip and thread spool. For a 2D post-apocalyptic survival game. Orthographic near-front elevated top-down view, front table edge perfectly horizontal, vertical legs, show tabletop depth but no strong right-side isometric face. Muted olive-grey and warm desaturated brown, dark readable contour, clean chunky cartoon pixel art, simple broad planes, not photorealistic, no tiny noisy texture. Intended final displayed size only 64 by 48 pixels, must read at that scale. Entire object including feet, centered and isolated with transparent background, no ground, no cast shadow, no scenery, no people, no text, no border. One single object only."
+    ],
+    [
+      "cloth-bag",
+      "Create one isolated inventory icon of a simple handmade cloth carry bag, beige rough fabric, visibly stitched seams, short pair of handles, soft rectangular silhouette. Early tier equipment in a 2D post-apocalyptic cartoon pixel art survival game. Front view with a small amount of top opening visible, chunky readable pixel clusters and dark outline, muted tan and olive palette, simple strong silhouette, no photorealism or excessive fine noise. Intended final icon 32 by 32 pixels so details must be coarse. Centered entire single object with generous clear margins on truly transparent background. No text, no border, no scenery, no other objects, no dramatic lighting."
+    ],
+    [
+      "canvas-pack",
+      "Create one isolated inventory icon of a sturdy canvas backpack, muted olive green with tan leather straps, top flap, two buckles and one front pocket, recognizable worn but maintained. Middle early tier equipment in a 2D post-apocalyptic cartoon pixel art survival game. Near-front view with slight top plane visible, chunky readable pixel clusters and dark outline, muted desaturated olive/tan palette, simple strong silhouette, no photorealism or excessive fine noise. Intended final icon 32 by 32 pixels so details must be coarse. Centered entire single object with generous clear margins on truly transparent background. No text, no border, no scenery, no other objects, no dramatic lighting."
+    ]
+  ]
+}
