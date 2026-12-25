@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 456" width="820" height="456">
+  <defs>
+    <marker id="a2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" /></marker>
+    <marker id="r2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" /></marker>
+    <style>text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="820" height="456" fill="#ffffff" />
+  <text x="16" y="19" font-size="13" font-weight="700" fill="#0f172a">中型探险图 #1：加油站（1.5h）· 2F 司机驿站与站长区蓝图（仅覆盖西侧主楼 · 2F 7怪/7箱 · 双梯对齐）</text>
+  <g transform="translate(0, 24)">
+    <rect x="4" y="4" width="812" height="424" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="410" y="28" font-size="12" fill="#475569" text-anchor="middle">2F 仅覆盖西侧服务主楼（层间差异不复制 1F · 梯A/梯B 与 1F 严格上下对应 · 203室预留NPC偶遇）</text>
+
+    <rect x="598" y="54" width="186" height="334" rx="8" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 4" />
+    <text x="691" y="214" font-size="12" fill="#64748b" text-anchor="middle">下方：1F 6岛大加油顶棚</text>
+    <text x="691" y="234" font-size="11" fill="#64748b" text-anchor="middle">（不可行走 · 观景窗辨位）</text>
+
+    <rect x="46" y="46" width="528" height="348" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="2.6" />
+    <line x1="218" y1="154" x2="218" y2="394" stroke="#0f172a" stroke-width="2" />
+    <line x1="366" y1="154" x2="366" y2="394" stroke="#0f172a" stroke-width="2" />
+    <line x1="46" y1="154" x2="574" y2="154" stroke="#0f172a" stroke-width="2" />
+    <line x1="46" y1="234" x2="218" y2="234" stroke="#0f172a" stroke-width="2" />
+    <line x1="46" y1="312" x2="218" y2="312" stroke="#0f172a" stroke-width="2" />
+    <line x1="366" y1="246" x2="574" y2="246" stroke="#0f172a" stroke-width="2" />
+    <line x1="478" y1="46" x2="478" y2="154" stroke="#0f172a" stroke-width="2" />
+
+    <rect x="46" y="46" width="188" height="108" fill="#fffbeb" stroke="#d97706" stroke-width="2.4" />
+    <rect x="318" y="88" width="70" height="32" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2" />
+    <text x="353" y="108" font-size="11" fill="#1e293b" text-anchor="middle">中央监控台</text>
+
+    <text x="140" y="72" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">站长备件与财务库(撬棍密室)</text>
+    <text x="356" y="68" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">2F 监控办公前厅</text>
+    <text x="132" y="178" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">201 司机钟点房</text>
+    <text x="132" y="258" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">202 司机钟点房</text>
+    <text x="132" y="336" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">淋浴与布草储藏间</text>
+    <text x="292" y="182" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">南北旅社宽走廊</text>
+    <text x="470" y="178" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">东主梯观景前廊</text>
+    <text x="470" y="274" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">203 空置休息室</text>
+
+    <line x1="574" y1="168" x2="574" y2="232" stroke="#2563eb" stroke-width="5" />
+    <line x1="574" y1="274" x2="574" y2="356" stroke="#2563eb" stroke-width="5" />
+
+    <rect x="490" y="64" width="70" height="44" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8" />
+    <text x="525" y="84" font-size="12" font-weight="700" fill="#7c3aed" text-anchor="middle">梯A ↓1F</text>
+    <text x="525" y="100" font-size="11" fill="#7c3aed" text-anchor="middle">(安全前厅)</text>
+    <rect x="234" y="340" width="116" height="42" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8" />
+    <text x="292" y="359" font-size="12" font-weight="700" fill="#7c3aed" text-anchor="middle">梯B ↓1F(后梯)</text>
+    <text x="292" y="375" font-size="11" fill="#7c3aed" text-anchor="middle">(超市/简餐交界)</text>
+
+    <rect x="378" y="186" width="182" height="48" rx="4" fill="#0d9488" fill-opacity="0.14" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="5 3" />
+    <text x="469" y="214" font-size="12" font-weight="600" fill="#0f766e" text-anchor="middle">留白③ 观景窗廊(0怪观察走廊)</text>
+    <rect x="392" y="294" width="156" height="58" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="5 3" />
+    <text x="470" y="320" font-size="12" font-weight="700" fill="#7c3aed" text-anchor="middle">★ 剧情NPC偶遇预留角</text>
+    <text x="470" y="338" font-size="11" fill="#7c3aed" text-anchor="middle">(0怪 · 双梯直达无门禁)</text>
+
+    <rect x="228" y="88" width="12" height="36" rx="2" fill="#d97706" />
+    <text x="274" y="110" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">撬棍防盗门</text>
+    <rect x="276" y="150" width="32" height="8" rx="2" fill="#64748b" />
+    <rect x="474" y="92" width="8" height="28" rx="2" fill="#64748b" />
+    <rect x="510" y="150" width="28" height="8" rx="2" fill="#64748b" />
+    <rect x="214" y="184" width="8" height="26" rx="2" fill="#64748b" />
+    <rect x="214" y="264" width="8" height="26" rx="2" fill="#64748b" />
+    <rect x="214" y="340" width="8" height="26" rx="2" fill="#64748b" />
+    <rect x="362" y="196" width="8" height="26" rx="2" fill="#64748b" />
+    <rect x="362" y="292" width="8" height="26" rx="2" fill="#64748b" />
+    <path d="M 326 106 L 244 106" fill="none" stroke="#d97706" stroke-width="2.4" stroke-dasharray="5 4" marker-end="url(#a2)" />
+
+    <!-- 2F 7 Containers -->
+    <rect x="60" y="86" width="74" height="24" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+    <text x="97" y="102" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">补给箱</text>
+    <rect x="142" y="86" width="74" height="24" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+    <text x="179" y="102" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">工具箱</text>
+    <rect x="96" y="118" width="84" height="24" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+    <text x="138" y="134" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">文件柜</text>
+    <g fill="#0369a1" font-size="12" font-weight="600">
+      <circle cx="72" cy="212" r="4.8" /><text x="82" y="216">旅行袋</text>
+      <circle cx="72" cy="290" r="4.8" /><text x="82" y="294">外套 + 抽屉柜</text>
+      <circle cx="72" cy="368" r="4.8" /><text x="82" y="372">储物柜</text>
+    </g>
+
+    <!-- 2F 7 Zombies -->
+    <rect x="302" y="76" width="106" height="56" rx="14" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.72" />
+    <rect x="401" y="96" width="13" height="13" rx="2" fill="#dc2626" /><text x="420" y="107" font-size="12" font-weight="700" fill="#dc2626">壮硕③</text>
+    <circle cx="276" cy="72" r="4.8" fill="#dc2626" /><circle cx="446" cy="134" r="4.8" fill="#dc2626" />
+    <path d="M 292 198 L 292 316" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4 3" marker-start="url(#r2)" marker-end="url(#r2)" opacity="0.78" />
+    <polygon points="292,248 299,255 292,262 285,255" fill="#dc2626" /><text x="330" y="259" font-size="12" font-weight="700" fill="#dc2626" text-anchor="middle">疾行③</text>
+    <circle cx="156" cy="204" r="4.8" fill="#dc2626" /><circle cx="158" cy="280" r="4.8" fill="#dc2626" /><circle cx="164" cy="360" r="4.8" fill="#dc2626" />
+  </g>
+</svg>
