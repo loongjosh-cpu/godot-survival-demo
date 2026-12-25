@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 456" width="820" height="456">
+  <defs>
+    <marker id="g1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" /></marker>
+    <marker id="b1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" /></marker>
+    <marker id="a1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" /></marker>
+    <marker id="r1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" /></marker>
+    <pattern id="h1" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#94a3b8" stroke-width="1.2" opacity="0.35" />
+    </pattern>
+    <style>text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="820" height="456" fill="#ffffff" />
+  <text x="16" y="19" font-size="13" font-weight="700" fill="#0f172a">中型探险图 #2：五金店（1.5h）· 1F 建材城与露天钢木大院（东进西北撤 · 1F 20怪/17箱 · 约108×82格级）</text>
+  <g transform="translate(0, 24)">
+    <rect x="4" y="4" width="812" height="424" rx="10" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="4" y="4" width="812" height="424" rx="10" fill="url(#h1)" />
+    <text x="150" y="25" font-size="12" fill="#475569">西北旧铁轨护墙（建筑外墙即边界 · 零双线夹缝）</text>
+    <text x="530" y="420" font-size="12" fill="#475569" text-anchor="middle">南侧相邻厂房实心砖墙（主卖场与维修坊共墙封死）</text>
+
+    <path d="M 32 32 L 216 32 L 276 54 L 568 54 L 648 92 L 802 108 L 802 316 L 732 370 L 646 402 L 264 402 L 174 374 L 32 344 Z"
+          fill="#f8fafc" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <path d="M 606 92 L 802 108 L 802 316 L 732 370 L 606 344 Z" fill="#f1f5f9" />
+    <text x="708" y="138" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">东侧装货停车场</text>
+    <path d="M 32 104 L 264 104 L 264 402 L 174 374 L 32 344 Z" fill="#f1f5f9" />
+    <text x="148" y="150" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">露天木材与钢材大院</text>
+
+    <rect x="82" y="182" width="66" height="32" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2" />
+    <text x="115" y="202" font-size="11" fill="#1e293b" text-anchor="middle">木材大垛</text>
+    <rect x="74" y="266" width="68" height="22" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2" />
+    <text x="108" y="281" font-size="11" fill="#1e293b" text-anchor="middle">钢管货架</text>
+
+    <!-- North Cage -->
+    <rect x="276" y="54" width="174" height="72" fill="#fffbeb" stroke="#d97706" stroke-width="2.4" stroke-dasharray="8 3" />
+    <text x="363" y="74" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">特种工具防盗铁丝笼</text>
+    <text x="363" y="88" font-size="11" fill="#b45309" text-anchor="middle">(透视铁笼·断线钳)</text>
+
+    <!-- Main Hardware Building 1F -->
+    <path d="M 264 144 L 606 144 L 606 310 L 668 310 L 668 394 L 646 402 L 264 402 Z"
+          fill="#ffffff" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" />
+    <line x1="358" y1="144" x2="358" y2="402" stroke="#0f172a" stroke-width="2" />
+    <line x1="358" y1="322" x2="516" y2="322" stroke="#0f172a" stroke-width="2" />
+    <line x1="516" y1="322" x2="516" y2="402" stroke="#0f172a" stroke-width="2" />
+    <line x1="488" y1="144" x2="488" y2="188" stroke="#0f172a" stroke-width="2" />
+    <line x1="488" y1="264" x2="488" y2="322" stroke="#0f172a" stroke-width="2" />
+    <line x1="606" y1="310" x2="606" y2="402" stroke="#0f172a" stroke-width="2" />
+
+    <rect x="526" y="198" width="44" height="44" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2" />
+    <text x="548" y="224" font-size="11" fill="#1e293b" text-anchor="middle">展台</text>
+    <rect x="394" y="196" width="52" height="18" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1" />
+    <rect x="394" y="256" width="52" height="18" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1" />
+
+    <text x="311" y="168" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">西装卸内仓</text>
+    <text x="424" y="168" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">型材与建材大厅</text>
+    <text x="546" y="185" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">五金工具展区</text>
+    <text x="437" y="344" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">电动工具维修工作坊</text>
+    <text x="637" y="332" font-size="11" font-weight="600" fill="#0f766e" text-anchor="middle">管材棚</text>
+    <text x="637" y="346" font-size="10.5" fill="#0f766e" text-anchor="middle">(0怪入口)</text>
+
+    <rect x="550" y="148" width="50" height="22" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3" />
+    <text x="575" y="163" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="middle">梯A↑2F</text>
+    <rect x="270" y="182" width="50" height="22" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3" />
+    <text x="295" y="197" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="middle">梯B↑2F</text>
+
+    <rect x="654" y="154" width="114" height="44" rx="5" fill="#0d9488" fill-opacity="0.14" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="5 3" />
+    <text x="711" y="180" font-size="12" font-weight="600" fill="#0f766e" text-anchor="middle">留白① 装货棚(0怪)</text>
+    <polygon points="676,314 786,296 724,364 676,384" fill="#0d9488" fill-opacity="0.14" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="5 3" />
+    <text x="720" y="344" font-size="11" font-weight="600" fill="#0f766e" text-anchor="middle">留白② 南砖道</text>
+    <rect x="372" y="352" width="130" height="20" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="4 2" />
+    <text x="437" y="366" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="middle">★未来拆解(台钻/切割机)</text>
+
+    <line x1="606" y1="168" x2="606" y2="210" stroke="#2563eb" stroke-width="5" />
+    <rect x="600" y="216" width="12" height="34" rx="2" fill="#dc2626" />
+    <line x1="606" y1="256" x2="606" y2="294" stroke="#2563eb" stroke-width="5" />
+    <text x="634" y="192" font-size="11" font-weight="600" fill="#1d4ed8" text-anchor="middle">橱窗</text>
+    <text x="636" y="236" font-size="11" font-weight="700" fill="#b91c1c" text-anchor="middle">✕翻叉车</text>
+
+    <rect x="663" y="336" width="10" height="28" rx="2" fill="#0284c7" />
+    <rect x="601" y="344" width="10" height="26" rx="2" fill="#64748b" />
+    <rect x="259" y="256" width="10" height="32" rx="2" fill="#0284c7" />
+    <rect x="354" y="236" width="8" height="30" rx="2" fill="#64748b" />
+    <rect x="424" y="318" width="28" height="8" rx="2" fill="#64748b" />
+
+    <rect x="506" y="139" width="34" height="10" rx="2" fill="#16a34a" />
+    <text x="524" y="132" font-size="11" font-weight="700" fill="#15803d" text-anchor="middle">↑北消防门(内闩)</text>
+    <path d="M 32 104 L 116 104 M 156 104 L 244 104" fill="none" stroke="#334155" stroke-width="2.2" stroke-dasharray="6 3" />
+    <rect x="118" y="98" width="36" height="11" rx="2" fill="#16a34a" />
+    <text x="196" y="94" font-size="11" font-weight="700" fill="#15803d" text-anchor="middle">↑西北铁门(内闩)</text>
+    <rect x="348" y="121" width="34" height="10" rx="2" fill="#d97706" />
+    <text x="412" y="136" font-size="11" font-weight="700" fill="#b45309" text-anchor="middle">铁链门</text>
+
+    <rect x="688" y="212" width="108" height="54" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+    <text x="742" y="234" font-size="12" font-weight="700" fill="#15803d" text-anchor="middle">★ 东支路出生</text>
+    <text x="742" y="252" font-size="12" font-weight="700" fill="#15803d" text-anchor="middle">主撤离(车+步)</text>
+    <rect x="44" y="42" width="160" height="34" rx="13" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8" />
+    <text x="124" y="63" font-size="12" font-weight="700" fill="#15803d" text-anchor="middle">↖ 西北铁轨撤离(步行)</text>
+
+    <path d="M 736 268 Q 730 338 678 350" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#b1)" />
+    <path d="M 244 134 Q 308 134 344 126" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#a1)" />
+    <path d="M 524 136 Q 624 94 720 206" fill="none" stroke="#16a34a" stroke-width="2.2" marker-end="url(#g1)" />
+    <path d="M 136 96 L 136 78" fill="none" stroke="#16a34a" stroke-width="2.2" marker-end="url(#g1)" />
+
+    <rect x="288" y="94" width="76" height="22" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+    <text x="326" y="109" font-size="11" font-weight="700" fill="#b45309" text-anchor="middle">工具箱 ×2</text>
+    <rect x="372" y="94" width="68" height="22" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+    <text x="406" y="109" font-size="11" font-weight="700" fill="#b45309" text-anchor="middle">补给箱</text>
+    <g fill="#0369a1" font-size="11" font-weight="600">
+      <circle cx="654" cy="116" r="4.4" /><text x="662" y="120">废货车×2</text>
+      <circle cx="618" cy="382" r="4" /><text x="626" y="386">纸箱</text>
+      <circle cx="516" cy="296" r="4.2" /><text x="524" y="300">货架×2+抽屉</text>
+      <circle cx="372" cy="296" r="4.2" /><text x="380" y="300">货架+木补给箱</text>
+      <circle cx="378" cy="390" r="4.2" /><text x="386" y="394">维修工具箱×2</text>
+      <circle cx="276" cy="384" r="4.2" /><text x="284" y="388">纸箱+储物柜</text>
+      <circle cx="48" cy="322" r="4.4" /><text x="56" y="326">平板废车+油桶</text>
+    </g>
+
+    <circle cx="634" cy="144" r="4" fill="#dc2626" /><circle cx="656" cy="272" r="4" fill="#dc2626" /><circle cx="774" cy="184" r="4" fill="#dc2626" />
+    <rect x="514" y="186" width="68" height="68" rx="12" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.7" />
+    <rect x="576" y="212" width="12" height="12" rx="2" fill="#dc2626" /><text x="568" y="274" font-size="11" font-weight="700" fill="#dc2626" text-anchor="middle">壮硕①</text>
+    <circle cx="502" cy="212" r="4" fill="#dc2626" /><circle cx="576" cy="368" r="4" fill="#dc2626" />
+    <path d="M 374 234 L 478 234" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3" marker-start="url(#r1)" marker-end="url(#r1)" opacity="0.75" />
+    <polygon points="426,228 432,234 426,240 420,234" fill="#dc2626" /><text x="426" y="222" font-size="11" font-weight="700" fill="#dc2626" text-anchor="middle">疾行①</text>
+    <circle cx="378" cy="184" r="4" fill="#dc2626" /><circle cx="468" cy="196" r="4" fill="#dc2626" /><circle cx="468" cy="284" r="4" fill="#dc2626" />
+    <circle cx="496" cy="388" r="4" fill="#dc2626" /><circle cx="332" cy="212" r="4" fill="#dc2626" /><circle cx="326" cy="336" r="4" fill="#dc2626" />
+    <rect x="70" y="170" width="90" height="56" rx="12" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.7" />
+    <rect x="154" y="192" width="12" height="12" rx="2" fill="#dc2626" /><text x="184" y="202" font-size="11" font-weight="700" fill="#dc2626">壮硕②</text>
+    <path d="M 206 164 L 206 324" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3" marker-start="url(#r1)" marker-end="url(#r1)" opacity="0.75" />
+    <polygon points="206,240 212,246 206,252 200,246" fill="#dc2626" /><text x="234" y="250" font-size="11" font-weight="700" fill="#dc2626" text-anchor="middle">疾行②</text>
+    <circle cx="52" cy="140" r="4" fill="#dc2626" /><circle cx="56" cy="242" r="4" fill="#dc2626" /><circle cx="152" cy="264" r="4" fill="#dc2626" /><circle cx="152" cy="334" r="4" fill="#dc2626" /><circle cx="226" cy="364" r="4" fill="#dc2626" />
+  </g>
+</svg>
