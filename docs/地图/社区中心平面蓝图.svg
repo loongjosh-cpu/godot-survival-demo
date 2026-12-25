@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" width="760" height="408">
+  <defs>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+    <pattern id="block-hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#94a3b8" stroke-width="1.2" opacity="0.35" />
+    </pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="408" fill="#ffffff" />
+  <text x="16" y="20" font-size="13" font-weight="700" fill="#0f172a">小型探险图 #3：社区中心（1.0h）· 街角公园扇面俯视平面蓝图（东北进西南撤 · 9怪 · 11容器）</text>
+
+  <g transform="translate(0, 24)">
+    <rect x="4" y="4" width="752" height="376" rx="10" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="4" y="4" width="752" height="376" rx="10" fill="url(#block-hatch)" />
+    <text x="148" y="28" font-size="12" fill="#475569">下沉绿化护坡 / 社区球场铁丝网（斜边封界）</text>
+    <text x="580" y="370" font-size="12" fill="#475569" text-anchor="middle">相邻居民楼实心山墙（建筑紧贴封死 · 无屋后夹道）</text>
+
+    <!-- Organic Corner-Park Fan Silhouette -->
+    <path d="M 556 18 L 744 18 L 744 134 L 720 182 L 720 350 L 292 350 L 246 372 L 24 372 L 18 238 L 76 154 L 198 66 L 396 34 Z"
+          fill="#f8fafc" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" />
+
+    <!-- Plaza & SW Park -->
+    <path d="M 564 22 L 738 22 L 738 130 L 664 176 L 340 166 L 266 106 L 398 40 Z"
+          fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3" />
+    <text x="412" y="64" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">社区中庭广场</text>
+    <circle cx="470" cy="108" r="24" fill="#cbd5e1" stroke="#64748b" stroke-width="1.4" />
+    <text x="470" y="112" font-size="12" fill="#1e293b" text-anchor="middle">花坛</text>
+
+    <path d="M 24 242 Q 112 208 214 252 Q 254 274 268 352 L 28 366 Z"
+          fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+    <text x="128" y="256" font-size="12" fill="#64748b" text-anchor="middle">西南社区小公园</text>
+    <path d="M 38 236 L 146 210" fill="none" stroke="#334155" stroke-width="2.2" stroke-dasharray="6 4" />
+
+    <!-- Main Community Center Building -->
+    <path d="M 250 182 L 318 182 L 318 172 L 716 172 L 716 346 L 296 346 L 296 250 L 250 250 Z"
+          fill="#ffffff" stroke="#0f172a" stroke-width="2.5" stroke-linejoin="round" />
+    <line x1="318" y1="182" x2="318" y2="250" stroke="#0f172a" stroke-width="2" />
+    <line x1="528" y1="172" x2="528" y2="202" stroke="#0f172a" stroke-width="2" />
+    <line x1="528" y1="246" x2="528" y2="276" stroke="#0f172a" stroke-width="2" />
+    <line x1="296" y1="276" x2="612" y2="276" stroke="#0f172a" stroke-width="2" />
+    <rect x="612" y="214" width="104" height="132" fill="#fffbeb" stroke="#d97706" stroke-width="2.2" />
+
+    <rect x="394" y="210" width="66" height="28" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2" />
+    <text x="427" y="228" font-size="11" fill="#1e293b" text-anchor="middle">乒乓球台</text>
+
+    <text x="284" y="202" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">西门廊</text>
+    <text x="284" y="216" font-size="11" fill="#0f766e" text-anchor="middle">(0怪缓冲)</text>
+    <text x="424" y="196" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">公共活动 / 阅览大厅</text>
+    <text x="616" y="196" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">接待前厅</text>
+    <text x="454" y="302" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">手工与物业储藏间</text>
+    <text x="664" y="236" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">电脑广播室</text>
+    <text x="664" y="252" font-size="11" fill="#b45309" text-anchor="middle">(断线钳铁拉门)</text>
+
+    <!-- Breathing Zones -->
+    <polygon points="562,92 678,92 678,144 562,134" fill="#0d9488" fill-opacity="0.14" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="5 3" />
+    <text x="620" y="122" font-size="12" font-weight="600" fill="#0f766e" text-anchor="middle">留白① 宣传栏弯角(0怪)</text>
+    <path d="M 106 154 L 222 86 L 266 138 L 154 202 Z" fill="#0d9488" fill-opacity="0.14" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="5 3" />
+    <text x="188" y="148" font-size="12" font-weight="600" fill="#0f766e" text-anchor="middle">留白② 树荫步道(0怪)</text>
+
+    <!-- Doors & Gating -->
+    <line x1="340" y1="172" x2="496" y2="172" stroke="#2563eb" stroke-width="5" />
+    <text x="418" y="162" font-size="12" font-weight="600" fill="#1d4ed8" text-anchor="middle">活动室落地玻璃窗(透视)</text>
+    <rect x="556" y="166" width="52" height="12" rx="2" fill="#dc2626" />
+    <text x="582" y="160" font-size="12" font-weight="700" fill="#b91c1c" text-anchor="middle">✕卡死电动门</text>
+    <rect x="646" y="166" width="38" height="11" rx="2" fill="#16a34a" />
+    <text x="688" y="160" font-size="12" font-weight="700" fill="#15803d" text-anchor="middle">↑消防门(内闩)</text>
+
+    <rect x="245" y="204" width="10" height="28" rx="2" fill="#0284c7" />
+    <rect x="314" y="206" width="8" height="24" rx="2" fill="#64748b" />
+    <rect x="366" y="272" width="26" height="8" rx="2" fill="#64748b" />
+
+    <rect x="291" y="298" width="11" height="28" rx="2" fill="#16a34a" />
+    <text x="244" y="316" font-size="12" font-weight="700" fill="#15803d" text-anchor="middle">←后门(内闩)</text>
+    <rect x="606" y="232" width="12" height="34" rx="2" fill="#d97706" />
+
+    <!-- Spawn & Backup Extract -->
+    <rect x="580" y="24" width="154" height="46" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+    <text x="657" y="44" font-size="12" font-weight="700" fill="#15803d" text-anchor="middle">★ 东北街口出生</text>
+    <text x="657" y="61" font-size="12" font-weight="700" fill="#15803d" text-anchor="middle">主撤离(车+步)</text>
+    <rect x="34" y="324" width="156" height="36" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8" />
+    <text x="112" y="346" font-size="12" font-weight="700" fill="#15803d" text-anchor="middle">↙ 西南公园撤离(步行)</text>
+
+    <!-- Flow Arrows -->
+    <path d="M 578 46 Q 360 36 232 106 Q 196 154 242 216" fill="none" stroke="#2563eb" stroke-width="2.3" stroke-dasharray="5 4" marker-end="url(#arr-blue)" />
+    <path d="M 516 232 L 602 248" fill="none" stroke="#d97706" stroke-width="2.3" stroke-dasharray="5 4" marker-end="url(#arr-amber)" />
+    <path d="M 665 166 L 665 76" fill="none" stroke="#16a34a" stroke-width="2.4" marker-end="url(#arr-green)" />
+    <path d="M 290 314 Q 238 338 194 342" fill="none" stroke="#16a34a" stroke-width="2.4" marker-end="url(#arr-green)" />
+
+    <!-- 11 Containers -->
+    <rect x="620" y="266" width="88" height="24" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+    <text x="664" y="282" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">电脑主机×2</text>
+    <rect x="628" y="298" width="72" height="24" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+    <text x="664" y="314" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">文件柜</text>
+    <g fill="#0369a1" font-size="12" font-weight="600">
+      <circle cx="304" cy="116" r="4.8" /><text x="314" y="120">废面包车</text>
+      <text x="284" y="241" text-anchor="middle">售货/外套</text>
+      <circle cx="344" cy="256" r="4.6" /><text x="354" y="260">书架</text>
+      <circle cx="546" cy="204" r="4.4" /><text x="554" y="208">抽屉</text>
+      <circle cx="330" cy="332" r="4.6" /><text x="340" y="336">储物柜+工具箱</text>
+      <circle cx="62" cy="286" r="4.8" /><text x="72" y="290">旅行袋</text>
+    </g>
+
+    <!-- 9 Zombies -->
+    <path d="M 358 76 L 454 68" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3" marker-start="url(#arr-red)" marker-end="url(#arr-red)" opacity="0.7" />
+    <circle cx="406" cy="72" r="4.8" fill="#dc2626" />
+    <circle cx="294" cy="86" r="4.8" fill="#dc2626" />
+    <circle cx="470" cy="108" r="38" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75" />
+    <rect x="502" y="102" width="13" height="13" rx="2" fill="#dc2626" />
+    <text x="520" y="113" font-size="12" font-weight="700" fill="#dc2626">壮硕</text>
+    <circle cx="364" cy="218" r="4.8" fill="#dc2626" />
+    <circle cx="484" cy="242" r="4.8" fill="#dc2626" />
+    <circle cx="576" cy="252" r="4.8" fill="#dc2626" />
+    <circle cx="566" cy="322" r="4.8" fill="#dc2626" />
+    <path d="M 116 274 L 222 300" fill="none" stroke="#dc2626" stroke-width="1.7" stroke-dasharray="4 3" marker-start="url(#arr-red)" marker-end="url(#arr-red)" opacity="0.8" />
+    <polygon points="172,281 179,288 172,295 165,288" fill="#dc2626" />
+    <text x="172" y="276" font-size="12" font-weight="700" fill="#dc2626" text-anchor="middle">唯一疾行</text>
+    <circle cx="88" cy="264" r="4.8" fill="#dc2626" />
+  </g>
+</svg>
