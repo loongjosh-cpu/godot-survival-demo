@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  </defs>
+  <rect width="760" height="390" rx="8" fill="#111827"/>
+  <rect x="6" y="6" width="748" height="354" rx="6" fill="#1f2937" stroke="#374151" stroke-width="1.5"/>
+
+  <!-- Streets -->
+  <rect x="20" y="16" width="720" height="32" rx="4" fill="#111827"/>
+  <text x="455" y="36" font-size="12" fill="#9ca3af" text-anchor="middle">北侧窄巷（高墙阻隔，仅西北单向门可从院内打通）</text>
+  <rect x="20" y="258" width="720" height="46" rx="4" fill="#111827"/>
+  <line x1="30" y1="281" x2="730" y2="281" stroke="#4b5563" stroke-width="1.2" stroke-dasharray="10 8"/>
+
+  <!-- West Yard -->
+  <rect x="24" y="56" width="156" height="194" rx="4" fill="#182230" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="102" y="75" font-size="12" font-weight="600" fill="#e5e7eb" text-anchor="middle">西侧装卸小院</text>
+
+  <!-- Core Supermarket -->
+  <rect x="196" y="56" width="364" height="194" rx="3" fill="#263244" stroke="#e5e7eb" stroke-width="2.5"/>
+  <rect x="196" y="56" width="116" height="72" fill="#1f2937" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="254" y="75" font-size="12" font-weight="600" fill="#f3f4f6" text-anchor="middle">经理室</text>
+  <rect x="312" y="56" width="58" height="72" fill="#182230" stroke="#cbd5e1" stroke-width="1.8"/>
+  <text x="341" y="75" font-size="12" fill="#93c5fd" text-anchor="middle">缓冲廊</text>
+  <rect x="370" y="56" width="190" height="72" fill="#1f2937" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="465" y="74" font-size="12" font-weight="600" fill="#f3f4f6" text-anchor="middle">后仓（大回廊）</text>
+  <rect x="430" y="84" width="70" height="22" rx="3" fill="#374151" stroke="#9ca3af"/>
+
+  <text x="378" y="146" font-size="12" font-weight="700" fill="#f3f4f6" text-anchor="middle">社区超市 · 宽敞货架卖场</text>
+  <rect x="234" y="168" width="96" height="18" rx="3" fill="#4b5563"/>
+  <rect x="382" y="168" width="96" height="18" rx="3" fill="#4b5563"/>
+  <rect x="234" y="206" width="96" height="16" rx="3" fill="#4b5563"/>
+  <rect x="382" y="206" width="96" height="16" rx="3" fill="#4b5563"/>
+
+  <!-- East Wing -->
+  <rect x="576" y="56" width="160" height="194" rx="3" fill="#263244" stroke="#e5e7eb" stroke-width="2.2"/>
+  <line x1="576" y1="138" x2="736" y2="138" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="656" y="76" font-size="12" font-weight="600" fill="#f3f4f6" text-anchor="middle">干洗小铺</text>
+  <text x="656" y="160" font-size="12" font-weight="600" fill="#f3f4f6" text-anchor="middle">空置穿堂 / 报刊亭</text>
+
+  <!-- 3 Breathing Pockets -->
+  <rect x="24" y="262" width="176" height="38" rx="6" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="112" y="285" font-size="12" font-weight="600" fill="#7dd3fc" text-anchor="middle">留白① 街角观察区(0怪)</text>
+  <rect x="582" y="144" width="148" height="100" rx="6" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="656" y="206" font-size="12" font-weight="600" fill="#7dd3fc" text-anchor="middle">留白② 空穿堂(0怪观察)</text>
+  <rect x="315" y="60" width="52" height="64" rx="5" fill="#0ea5e9" fill-opacity="0.18" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="341" y="102" font-size="12" font-weight="600" fill="#7dd3fc" text-anchor="middle">留白③</text>
+
+  <!-- Doors & Gating -->
+  <line x1="274" y1="250" x2="342" y2="250" stroke="#3b82f6" stroke-width="5"/>
+  <line x1="414" y1="250" x2="492" y2="250" stroke="#3b82f6" stroke-width="5"/>
+  <rect x="346" y="243" width="64" height="14" rx="2" fill="#dc2626"/>
+  <text x="378" y="254" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">✕货架堵死</text>
+
+  <rect x="216" y="244" width="44" height="12" rx="2" fill="#16a34a"/>
+  <text x="238" y="238" font-size="12" font-weight="700" fill="#4ade80" text-anchor="middle">⬇单向门</text>
+  <rect x="50" y="50" width="46" height="12" rx="2" fill="#16a34a"/>
+  <text x="132" y="68" font-size="12" font-weight="700" fill="#4ade80" text-anchor="middle">⬆单向铁门</text>
+
+  <rect x="70" y="243" width="64" height="14" rx="2" fill="#d97706"/>
+  <text x="102" y="238" font-size="12" font-weight="700" fill="#fbbf24" text-anchor="middle">⛓断线钳门</text>
+
+  <rect x="191" y="96" width="10" height="24" rx="2" fill="#9ca3af"/>
+  <rect x="308" y="88" width="8" height="24" rx="2" fill="#9ca3af"/>
+  <rect x="366" y="88" width="8" height="24" rx="2" fill="#9ca3af"/>
+  <rect x="328" y="124" width="26" height="8" rx="2" fill="#9ca3af"/>
+  <rect x="556" y="182" width="24" height="10" rx="2" fill="#14b8a6"/>
+  <rect x="636" y="244" width="40" height="11" rx="2" fill="#14b8a6"/>
+  <rect x="644" y="134" width="24" height="8" rx="2" fill="#9ca3af"/>
+
+  <!-- Spawn & Extractions -->
+  <rect x="20" y="19" width="154" height="26" rx="13" fill="#16a34a" fill-opacity="0.22" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="97" y="36" font-size="12" font-weight="700" fill="#4ade80" text-anchor="middle">▲ 西北撤离点(仅步行)</text>
+  <rect x="256" y="305" width="248" height="12" rx="3" fill="#6b7280"/>
+  <text x="380" y="315" font-size="11" fill="#ffffff" text-anchor="middle">废车掩体（出生观察盲区）</text>
+  <rect x="230" y="323" width="300" height="28" rx="14" fill="#16a34a" fill-opacity="0.22" stroke="#4ade80" stroke-width="2"/>
+  <text x="380" y="341" font-size="12" font-weight="700" fill="#4ade80" text-anchor="middle">★ 玩家出生点 / 南口主撤离(车+步行)</text>
+
+  <!-- Routes -->
+  <path d="M 492 323 Q 654 310 656 258 L 656 187 L 582 187 L 502 187 L 341 132" fill="none" stroke="#3b82f6" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arr-blue)"/>
+  <path d="M 268 323 Q 108 310 102 258 L 102 108 L 190 108" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arr-amber)"/>
+  <path d="M 238 224 L 238 266" fill="none" stroke="#22c55e" stroke-width="2.4" marker-end="url(#arr-green)"/>
+  <path d="M 102 108 L 73 64 L 73 48" fill="none" stroke="#22c55e" stroke-width="2.4" marker-end="url(#arr-green)"/>
+
+  <!-- 10 Containers -->
+  <rect x="206" y="88" width="96" height="24" rx="4" fill="#d97706" fill-opacity="0.25" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="254" y="104" font-size="11" font-weight="700" fill="#fde68a" text-anchor="middle">🔒文件柜(撬)</text>
+  <rect x="430" y="83" width="70" height="24" rx="4" fill="#0d9488" fill-opacity="0.3" stroke="#2dd4bf" stroke-width="1.5"/>
+  <text x="465" y="99" font-size="11" font-weight="700" fill="#99f6e4" text-anchor="middle">补给箱</text>
+  <g fill="#2dd4bf" font-size="11" font-weight="600">
+    <circle cx="48" cy="148" r="4.5"/><text x="58" y="152">废货车</text>
+    <circle cx="282" cy="177" r="4.5"/><circle cx="430" cy="177" r="4.5"/>
+    <text x="356" y="199" text-anchor="middle">货架×2 · 冰箱×2</text>
+    <circle cx="598" cy="106" r="4.5"/><text x="608" y="110">储物柜+外套</text>
+    <circle cx="598" cy="178" r="4.5"/><text x="608" y="182">报刊抽屉</text>
+    <circle cx="520" cy="284" r="4.5"/><text x="530" y="288">售货机+废车</text>
+  </g>
+
+  <!-- 8 Zombies & Patrols -->
+  <path d="M 240 280 L 580 280" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 3" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+  <circle cx="410" cy="280" r="5" fill="#ef4444"/>
+  <circle cx="706" cy="102" r="5" fill="#ef4444"/>
+  <path d="M 136 125 L 136 205" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 3" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+  <circle cx="136" cy="168" r="5" fill="#ef4444"/>
+  <path d="M 224 152 L 520 152" fill="none" stroke="#ef4444" stroke-width="1.7" stroke-dasharray="4 3" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+  <polygon points="376,145 383,152 376,159 369,152" fill="#ef4444"/>
+  <text x="410" y="156" font-size="11" font-weight="700" fill="#fca5a5">唯一疾行(长廊可见)</text>
+  <circle cx="280" cy="196" r="4.8" fill="#ef4444"/>
+  <circle cx="436" cy="196" r="4.8" fill="#ef4444"/>
+  <circle cx="356" cy="230" r="4.8" fill="#ef4444"/>
+  <rect x="404" y="72" width="122" height="44" rx="10" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="518" y="88" width="13" height="13" rx="2" fill="#ef4444"/>
+  <text x="536" y="99" font-size="11" font-weight="700" fill="#fca5a5">壮硕</text>
+
+  <!-- Legend -->
+  <text x="20" y="380" font-size="12" fill="#d1d5db">图例：★出生/南口撤离  ▲西北步行撤离  ▢3处零怪观察留白  ⛓1断线钳门  🔒1撬棍柜  ⬆⬇2单向捷径  ●普通(6) ◆疾行(1) ■壮硕(1)</text>
+</svg>
